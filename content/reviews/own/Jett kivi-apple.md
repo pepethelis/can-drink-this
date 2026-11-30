@@ -21,6 +21,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - red

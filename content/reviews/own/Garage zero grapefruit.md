@@ -15,6 +15,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
 manufacturer: carlsberg

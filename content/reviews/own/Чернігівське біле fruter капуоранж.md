@@ -18,6 +18,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - brown
   - orange
@@ -37,7 +40,6 @@ related:
   - "[[Lomza radler cherry]]"
   - "[[Lomza radler watermelon]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/pivo-specialne-chernigivske-bile-fruter-kapuoranzh-zi-smakom-kavi-ta-apelsinu-ua-4820034927717
 ---

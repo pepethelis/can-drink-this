@@ -21,6 +21,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - red
   - blue

@@ -17,6 +17,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - pink
@@ -33,7 +36,6 @@ related:
   - "[[content/reviews/own/Burn white gummy bear|Burn white gummy bear]]"
   - "[[content/reviews/own/Hell carnival cotton candy|Hell carnival cotton candy]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-unicorn-05-zb-ua-4820250943904
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-unicorn-033-zb-ua-4820250943928

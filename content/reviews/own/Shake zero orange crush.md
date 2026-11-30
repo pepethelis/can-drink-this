@@ -16,6 +16,9 @@ sweeteners:
   - juice/multifruit
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - yellow
@@ -27,7 +30,6 @@ caffeine: 0
 alco: 0
 availability: 3
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/sheyk-kokteyl-oranzh-krash-napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-pasterizovaniy-033-l-ua-4820252123335
 ---

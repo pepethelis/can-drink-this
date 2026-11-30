@@ -18,6 +18,9 @@ sweeteners:
   - erythritol
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
   - red
@@ -30,7 +33,6 @@ alco: 0
 availability: 3
 availability_new: 2
 tags:
-  - package/canpack
   - country/poland
 ---
 **Monster ultra fantasy ruby red**. Офіційний смак на банці не вказано, але на сайті - "Fresh Pink Pamplemousse", тобто помело або грейпфрут, тобто черговий цитрус

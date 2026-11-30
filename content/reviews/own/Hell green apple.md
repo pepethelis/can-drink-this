@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 primaryColors:
   - green
   - black
@@ -29,7 +32,6 @@ alco: 0
 availability: 2
 availability_new: 3
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-green-apple-500-ml-ua-5999571054732
 ---

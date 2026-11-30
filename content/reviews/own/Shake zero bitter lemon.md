@@ -16,6 +16,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - violet

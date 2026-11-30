@@ -19,6 +19,9 @@ sweeteners:
   - juice/apple
 container:
   - can
+fizz:
+canManufacturer:
+  - crown
 primaryColors:
   - green
 manufacturer: Brau Union Österreich AG
@@ -35,7 +38,6 @@ related:
   - "[[Lomza radler cherry]]"
   - "[[Lomza radler watermelon]]"
 tags:
-  - package/crown
 listexUrls:
   - https://listex.info/uk/product/pivo-gosser-limon-05l
 ---

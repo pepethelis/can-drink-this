@@ -17,6 +17,9 @@ sweeteners:
   - juice/multifruit
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 manufacturer: new products
 volume:
   - "0.5"
@@ -24,7 +27,6 @@ caffeine: 30
 alco: 8
 availability: 3
 tags:
-  - package/canpack
 ---
 **Who is next alco-enery pink fire**
 

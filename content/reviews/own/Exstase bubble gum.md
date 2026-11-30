@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - quality
 primaryColors:
   - green
   - pink
@@ -32,7 +35,6 @@ availability_new: 1
 favorite:
 related:
 tags:
-  - package/quality
 ---
 **Exstase bubble gum**. Офіційний смак - бубблегум
 

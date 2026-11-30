@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - purple
 manufacturer: Nestlé Waters
@@ -29,7 +32,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/amp
   - country/france
 telegram_format: html
 ---

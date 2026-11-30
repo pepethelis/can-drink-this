@@ -18,6 +18,7 @@ sweeteners:
   - juice/lemon
 container:
   - glass
+fizz:
 primaryColors:
   - blue
   - yellow

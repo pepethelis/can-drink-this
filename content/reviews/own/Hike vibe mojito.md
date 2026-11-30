@@ -18,6 +18,9 @@ sweeteners:
 container:
   - can
   - plastic
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
 manufacturer: оболонь
@@ -31,7 +34,6 @@ related:
   - "[[Garage hardcore]]"
   - "[[Garage pineberry&mint]]"
 tags:
-  - package/canpack
 ---
 Типу гараж **Hike vibe mojito**. Офіційний смак - мохіто
 

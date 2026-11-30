@@ -18,6 +18,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 primaryColors:
   - white
   - pink

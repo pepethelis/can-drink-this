@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - white
   - blue

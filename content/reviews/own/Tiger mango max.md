@@ -19,6 +19,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
   - black

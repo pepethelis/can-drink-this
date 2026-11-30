@@ -18,6 +18,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - bagpak
 primaryColors:
   - pink
   - green

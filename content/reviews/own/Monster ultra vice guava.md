@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - blue
@@ -34,7 +37,6 @@ availability_new: 2
 favorite:
 related:
 tags:
-  - package/canpack
   - country/poland
 ---
 **Monster ultra vice guava**. Офіційний смак - гуава

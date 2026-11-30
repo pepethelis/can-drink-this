@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - violet
   - silver
@@ -27,7 +30,6 @@ alco: 0
 availability: 3
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-revo-enerdzhi-vinograd-025l-ua-4820252125407
 ---

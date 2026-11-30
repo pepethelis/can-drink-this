@@ -26,6 +26,9 @@ sweeteners:
   - juice/papaya
 container:
   - can
+fizz: strong
+canManufacturer:
+  - amp
 primaryColors:
   - green
   - yellow
@@ -40,7 +43,6 @@ availability: 4
 availability_new: 5
 favorite: true
 tags:
-  - package/ag
 listexUrls:
   - https://listex.info/product/500-can-x12-monster-rio-punch-2025-ua-ua-5056784903476
 ---

@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - violet
   - white
@@ -36,7 +39,6 @@ related:
   - "[[Frugo watermelon-strawberry|Frugo watermelon-strawberry]]"
 tags:
   - country/poland
-  - package/amp
 ---
 **Komodo wild strawberry**. Офіційний смак - суниця
 

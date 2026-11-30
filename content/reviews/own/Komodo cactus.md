@@ -19,6 +19,9 @@ sweeteners:
   - juice/lime
 container:
   - can
+fizz:
+canManufacturer:
+  - bagpak
 primaryColors:
   - gray
   - white
@@ -37,7 +40,6 @@ related:
   - "[[content/reviews/own/Redbull green edition|Redbull green edition]]"
 tags:
   - country/poland
-  - package/bagpak
 ---
 **Komodo cactus**. Офіційний смак - кактус
 

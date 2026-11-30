@@ -18,6 +18,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - red
   - green
@@ -34,7 +37,6 @@ favorite:
 related:
 tags:
   - country/poland
-  - package/amp
 ---
 **Komodo juicy watermelon**. Офіційний смак - кавун
 

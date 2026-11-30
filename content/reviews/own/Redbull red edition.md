@@ -17,6 +17,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: medium
+canManufacturer:
+  - ball
 primaryColors:
   - red
 manufacturer: redbull
@@ -29,7 +32,6 @@ sponsor:
 availability: 5
 availability_new: 3
 tags:
-  - package/ball
   - country/germany
 listexUrls:
   - https://listex.info/uk/product/red-bull-red-edition-so-vkusom-arbuza-ua-90448874

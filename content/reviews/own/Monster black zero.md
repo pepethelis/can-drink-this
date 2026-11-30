@@ -21,6 +21,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - black
 manufacturer: monster energy limited
@@ -32,7 +35,6 @@ availability: 4
 availability_new: 4
 related:
 tags:
-  - package/canpack
 ---
 **Monster Energy black zero**, він же монстр чорний без цукру
 

@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - black
@@ -29,7 +32,6 @@ availability: 1
 availability_new: 0
 favorite: true
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-stalker-500-ml-zb-ua-4820252122413
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-stalker-250-ml-zb-ua-4820252122406

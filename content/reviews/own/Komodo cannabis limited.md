@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - bagpak
 primaryColors:
   - white
   - green
@@ -33,7 +36,6 @@ related:
   - "[[Energy drink mit Hanf-Kräuter Extrakt|Energy drink mit Hanf-Kräuter Extrakt]]"
 tags:
   - country/poland
-  - package/bagpak
 ---
 **Komodo cannabis limited**. Офіційний смак - трава
 

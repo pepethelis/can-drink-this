@@ -15,6 +15,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
   - silver
@@ -25,7 +28,6 @@ caffeine: 0
 alco: 0
 availability: 3
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/sheyk-indian-tonik-voter-napiy-bezalkogolniy-na-aromatizatorah-silnogazovaniy-pasterizovaniy-330-ml-ua-4820252121607
 ---

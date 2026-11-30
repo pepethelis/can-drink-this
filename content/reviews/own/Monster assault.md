@@ -18,6 +18,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - camo
   - green
@@ -32,7 +35,6 @@ sponsor:
 availability: 3
 availability_new: 2
 tags:
-  - package/canpack
   - country/germany
 ---
 **Monster Energy Assault**

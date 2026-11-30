@@ -24,6 +24,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - amp
 primaryColors:
   - orange
   - blue
@@ -34,7 +37,6 @@ caffeine: 32
 alco: 0
 availability: 3
 tags:
-  - package/ag
   - country/poland
 ---
 **Monster juiced khaotic**. Офіційний смак - "Orange Citrus", згідно з офіційним сайтом

@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - black
@@ -26,7 +29,6 @@ caffeine: 31
 alco: 0
 availability: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/250-can-x6-born-fruktoviy-punsh-ua-5060895744156
 ---

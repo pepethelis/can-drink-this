@@ -23,6 +23,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: strong
+canManufacturer:
+  - crown
 primaryColors:
   - red
   - black
@@ -35,7 +38,6 @@ alco: 8
 availability: 4
 availability_new: 4
 tags:
-  - package/crown
 listexUrls:
   - https://listex.info/uk/product/apiy-slaboalkogolniy-energetichniy-bronx-black-cherry-8-alk-ua-4820193034509
 ---

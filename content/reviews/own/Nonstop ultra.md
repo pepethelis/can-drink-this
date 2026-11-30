@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
 manufacturer: new products
@@ -28,7 +31,6 @@ alco: 0
 availability: 1
 availability_new: 0
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-ultra-ua-4820097899952
 ---

@@ -16,6 +16,9 @@ sweeteners:
   - juice
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - red
   - silver
@@ -27,7 +30,6 @@ alco: 0
 availability: 3
 availability_new: 3
 tags:
-  - package/canpack
   - country/netherlands
 ---
 **B52**, несподівана енергуйка імені легендарного бомбера. Офіційний смак - не вказано

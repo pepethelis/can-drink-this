@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - orange
   - black
@@ -34,7 +37,6 @@ related:
   - "[[Rockstar mango|Rockstar mango]]"
   - "[[content/reviews/own/Monster juiced mango loco|Monster juiced mango loco]]"
 tags:
-  - package/ball
   - country/germany
 ---
 **28 black**. Офіційний смак - **sour mango-kivi**

@@ -19,6 +19,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - peach
   - green
@@ -38,6 +41,7 @@ related:
   - "[[Happy Joe dry apple cider|Happy Joe dry apple cider]]"
 listexUrls:
   - https://listex.info/uk/product/somersby-sidr-z-grushevim-sokom-ban-05l-ua-4820250944840
+  - https://listex.info/uk/product/somersby-sidr-smak-persik-guava-pet-095l-ua-4820250944864
 ---
 **Somersby**. Офіційний смак - персик-гуава
 

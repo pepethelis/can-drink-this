@@ -22,6 +22,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - green
   - black
@@ -35,8 +38,8 @@ sponsor:
 availability: 3
 availability_new: 2
 tags:
-  - package/ag
   - country/poland
+  - gas/n2o
 ---
 **Monster nitro green**, банка, огляд на яку я мав замутити ще давно, але деякий гівнюк випив в соло і натомість підігнав мені рева. Офіційний смак - хуй зна, написано super dry. На сайті - "Refreshing Citrus"
 

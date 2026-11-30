@@ -16,6 +16,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - green
   - black
@@ -31,7 +34,6 @@ availability: 1
 availability_new: 1
 favorite: true
 tags:
-  - package/amp
 ---
 **Energy drink mit Hanf-Kräuter Extrakt**. Офіційний смак - екстракт канабісу
 

@@ -18,6 +18,9 @@ sweeteners:
 container:
   - can
   - plastic
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - silver
   - black
@@ -31,9 +34,10 @@ alco: 0
 availability: 4
 availability_new: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/pit-bul-silver-napiy-bezalkogolniy-energetichniy-silnogazovaniy-025-l-ua-4820252123533
+  - https://listex.info/uk/product/pit-bul-silver-napiy-bezalkogolniy-energetichniy-silnogazovaniy-10-l-ua-4820252123564
+  - https://listex.info/uk/product/pit-bul-silver-napiy-bezalkogolniy-energetichniy-silnogazovaniy-05-l-ua-4820252123557
 ---
 **Pitbull silver**. Офіційний смак не вказано
 

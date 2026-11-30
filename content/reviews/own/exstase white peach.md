@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - bagpak
 primaryColors:
   - pink
 manufacturer: Exstase Großhandel GmbH
@@ -30,7 +33,6 @@ availability_new: 1
 favorite:
 related:
 tags:
-  - package/bagpak
 ---
 **Exstase white peach**. Офіційний смак - білий персик
 

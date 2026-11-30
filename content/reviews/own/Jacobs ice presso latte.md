@@ -15,6 +15,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: none
+canManufacturer:
+  - amp
 primaryColors:
   - brown
   - green
@@ -29,9 +32,9 @@ related:
   - "[[Hell ice coffee latte]]"
   - "[[content/reviews/own/Hell ice coffee strawberry latte]]"
 tags:
-  - package/amp
 listexUrls:
   - https://listex.info/uk/product/napiy-molochniy-z-kavoyu-ayspresso-latte-sterilizovaniy-250mlx12-ua-8711000710227
+  - https://listex.info/uk/product/napiy-moloch-z-kavoyu-ayspresso-latte-250ml-ua-8711000511060
 ---
 **Jacobs ice presso latte**
 

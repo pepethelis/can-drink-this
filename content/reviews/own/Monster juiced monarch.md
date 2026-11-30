@@ -21,6 +21,10 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - amp
+  - bagpak
 primaryColors:
   - peach
 manufacturer: monster energy limited
@@ -30,8 +34,6 @@ caffeine: 32
 alco: 0
 availability: 3
 tags:
-  - package/bagpak
-  - package/ag
   - country/poland
 ---
 **Monster Energy Juiced Monarch**, він же монстр з метеликами

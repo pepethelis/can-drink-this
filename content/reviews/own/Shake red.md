@@ -18,6 +18,9 @@ sweeteners:
   - juice/lime
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - red
 manufacturer: new products
@@ -32,9 +35,9 @@ related:
   - "[[Nonstop ultra|Nonstop ultra]]"
   - "[[Johan Freitag gin&tonic|Johan Freitag gin&tonic]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/sheyk-kokteyl-porn-star-napiy-slaboalkogolniy-silnogazovaniy-05l-ua-4820252124448
+  - https://listex.info/uk/product/sheyk-kokteyl-pornstar-napiy-slaboalkogolniy-silnogazovaniy-033-l-ua-4820252123526
 ---
 **Shake pornstar червоний**. Офіційний смак - має бути якийсь відомий коктейль, але ми знаємо що там зазвичай хімозна параша
 

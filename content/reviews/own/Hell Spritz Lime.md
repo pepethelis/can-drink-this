@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 primaryColors:
   - green
 manufacturer: hell energy
@@ -26,7 +29,6 @@ alco: 0
 availability: 4
 favorite:
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-lime-spritz-ua-5999571055692
 ---

@@ -18,6 +18,10 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
+  - amp
 primaryColors:
   - red
 manufacturer: monster energy limited
@@ -29,7 +33,6 @@ availability: 3
 availability_new: 2
 related:
 tags:
-  - package/ball
   - country/romania
 ---
 **Monster ultra watermelon**. Офіційний смак кавун мб))

@@ -16,6 +16,7 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - plastic
+fizz:
 primaryColors:
   - orange
 manufacturer: carlsberg

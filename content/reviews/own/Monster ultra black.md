@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - black
 manufacturer: monster energy limited
@@ -28,7 +31,6 @@ alco: 0
 availability: 3
 availability_new: 2
 tags:
-  - package/canpack
   - country/poland
 ---
 **Monster ultra black**. Офіційний смак згідно сайту - "Crisp and Refreshing Black Cherry"

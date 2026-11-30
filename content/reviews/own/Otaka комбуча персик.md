@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: light
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
 manufacturer: new products
@@ -26,6 +29,8 @@ alco: 0
 availability: 3.5
 availability_new: 3
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/napiy-bezalkogolniy-slabogazovaniy-kombucha-stigliy-persik-ua-4820252124998
 ---
 **Otaka комбуча**. Офіційний смак - стиглий персик
 

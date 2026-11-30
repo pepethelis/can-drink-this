@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - glass
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
 manufacturer: оболонь
@@ -35,7 +38,6 @@ related:
   - "[[Hike vibe mojito|Hike vibe mojito]]"
   - "[[Hike vibe income tax|Hike vibe income tax]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/pivo-specialne-nefiltrovane-seor-sartel-lemo-033l-sklo-ua-4820002713786
 ---

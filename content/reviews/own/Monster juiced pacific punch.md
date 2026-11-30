@@ -19,6 +19,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - amp
 primaryColors:
   - peach
 manufacturer: monster energy limited
@@ -28,7 +31,6 @@ caffeine: 32
 alco: 0
 availability: 3
 tags:
-  - package/ag
   - country/poland
 ---
 **Monster Energy Pacific Punch**, він же монстр кремовий морський з русалкою

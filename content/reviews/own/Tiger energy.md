@@ -17,6 +17,8 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: none
+canManufacturer:
 primaryColors:
   - black
   - red

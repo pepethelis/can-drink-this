@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - gray
 manufacturer: coca cola
@@ -28,7 +31,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/amp
 ---
 **Dr Pepper energy**. Офіційний смак - доктор пеппер
 

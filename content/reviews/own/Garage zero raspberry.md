@@ -15,6 +15,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
 manufacturer: carlsberg
@@ -24,7 +27,6 @@ caffeine: 0
 alco: 0
 availability: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/pivo-spec-seth-and-rileys-garage-fun-zero-0-taste-raspberry-zb-05l-ua-4820250941917
 ---

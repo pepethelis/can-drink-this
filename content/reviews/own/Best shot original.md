@@ -18,6 +18,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: strong
+canManufacturer:
+  - amp
 primaryColors:
   - green
   - black
@@ -30,6 +33,8 @@ alco: 0
 availability: 4
 availability_new: 3
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/energetichniy-napiy-best-shot-original-025-zhb-ua-4820022693013
 ---
 **Best shot original**. Офіційний смак не вказано
 

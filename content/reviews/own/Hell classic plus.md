@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 primaryColors:
   - red
   - silver
@@ -30,7 +33,6 @@ availability: 4
 availability_new: 5
 favorite:
 tags:
-  - package/quality
 ---
 **Hell classic+**. Офіційний смак - тутті-фрутті, яке також відоме як фруктове асорті, яке також заєбало вже
 

@@ -21,6 +21,9 @@ sweeteners:
   - juice/multifruit
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
 manufacturer: new products
@@ -31,7 +34,6 @@ alco: 8.5
 availability: 4
 availability_new: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-energetichniy-silnogazovaniy-revo-mango-05-l-zb-ua-4820252124578
 ---

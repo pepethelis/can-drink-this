@@ -15,6 +15,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - bagpak
 primaryColors:
   - yellow
   - blue
@@ -27,7 +30,6 @@ caffeine: 0
 alco: 0
 availability: 3
 tags:
-  - package/bagpak
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-pasterizovaniy-sheyk-kokteyl-pina-kolada-033-ua-4820252125490
 ---

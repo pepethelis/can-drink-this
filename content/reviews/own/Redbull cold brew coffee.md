@@ -19,6 +19,8 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
 primaryColors:
   - brown
   - golden

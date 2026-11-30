@@ -18,6 +18,8 @@ sweeteners:
 container:
   - can
   - plastic
+fizz: "yes"
+canManufacturer:
 primaryColors:
   - white
   - green
@@ -34,6 +36,7 @@ related:
 tags:
 listexUrls:
   - https://listex.info/uk/product/sidr-zvichayniy-gazovaniy-suhiy-toosecco-smak-vinograd-pasterizovaniy-ua-4820196933335
+  - https://listex.info/uk/product/sidr-zvichayniy-gazovaniy-suhiy-toosecco-smak-vinograd-pasterizovaniy-ua-4820196933182
 ---
 **Сидр сухий toosecco**. Офіційний смак - виноград.
 

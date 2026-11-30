@@ -16,6 +16,7 @@ sweeteners:
   - sugar
 container:
   - plastic
+fizz: none
 manufacturer: buvette
 volume:
   - "0.5"

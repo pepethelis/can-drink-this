@@ -19,6 +19,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - gray
 manufacturer: new products
@@ -29,9 +32,9 @@ alco: 7
 availability: 5
 availability_new: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/kingz-bridzh-dzhin-z-tonikom-napiy-slaboalkogolniy-silnogazovaniy-05-l-70-ua-4820252121089
+  - https://listex.info/uk/product/napiy-slaboalkogolniy-silnogazovaniy-kingz-bridzh-dzhin-z-tonikom-ua-4820097898511
 ---
 **King’s bridge сірий**. Офіційний смак - джин-тонік, класика
 

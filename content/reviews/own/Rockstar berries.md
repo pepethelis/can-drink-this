@@ -19,6 +19,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - blue
 manufacturer: pepsi
@@ -35,7 +38,6 @@ related:
   - "[[content/reviews/own/Hell goji berry|Hell goji berry]]"
   - "[[Monster ultra blue|Monster ultra blue]]"
 tags:
-  - package/amp
   - country/germany
 ---
 **Rockstar energy, синій**. Офіційний смак - blueberry, pomegranate, acai

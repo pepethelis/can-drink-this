@@ -20,6 +20,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 primaryColors:
   - yellow
   - black
@@ -31,7 +34,6 @@ alco: 0
 availability: 4
 availability_new: 3
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-peach-lemon-500-ml-ua-5999571051878
 telegram_format: html

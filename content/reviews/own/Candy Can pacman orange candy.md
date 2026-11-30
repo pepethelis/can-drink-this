@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - orange
 manufacturer: Candy Can
@@ -32,7 +35,6 @@ favorite:
 related:
   - "[[Shake zero orange crush]]"
 tags:
-  - package/amp
 ---
 **Candy Can pacman orange candy**. Офіційний смак - апельсин, малина, ананас
 

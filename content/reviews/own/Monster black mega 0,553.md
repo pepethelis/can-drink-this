@@ -20,6 +20,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: strong
+canManufacturer:
+  - amp
 primaryColors:
   - black
 manufacturer: monster energy limited
@@ -34,7 +37,6 @@ availability_new: 2
 favorite:
 related:
 tags:
-  - package/ag
   - country/france
 ---
 **Monster black mega 0,553**. Офіційний смак згідно із сайтом - "Sweet and Salty - It tastes like Monster!"

@@ -20,6 +20,9 @@ sweeteners:
   - stevia
 container:
   - can
+fizz: none
+canManufacturer:
+  - quality
 primaryColors:
   - blue
 manufacturer: hell energy
@@ -30,6 +33,8 @@ alco: 0
 availability: 3.5
 availability_new: 3
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/energetichna-kava-z-molokom-slim-latte-ua-5999860497080
 ---
 **Hell ice coffee slim vanilla**. Офіційний смак - кава з ваніллю
 

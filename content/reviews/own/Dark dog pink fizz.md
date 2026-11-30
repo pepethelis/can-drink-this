@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
   - golden
@@ -32,7 +35,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/canpack
   - country/france
 ---
 **Dark dog pink fizz**. Офіційний смак - полуниця-кавун

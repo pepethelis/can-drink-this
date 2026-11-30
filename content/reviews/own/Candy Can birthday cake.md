@@ -19,6 +19,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 manufacturer: Candy Can
 volume:
   - "0.33"
@@ -30,7 +33,6 @@ availability: 2
 favorite:
 related:
 tags:
-  - package/amp
 ---
 **Candy Can birthday cake**. Офіційний смак - полуниця-ваніль
 

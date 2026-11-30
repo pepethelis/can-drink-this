@@ -15,6 +15,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - blue
   - black
@@ -28,7 +31,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/ball
 ---
 **Crazy wolf блакитний**. Офіційний смак - kaktusfeigen, це щось типу драконячого фрукту
 

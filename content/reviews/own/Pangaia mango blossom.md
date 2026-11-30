@@ -16,6 +16,8 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: medium
+canManufacturer:
 primaryColors:
   - orange
   - pink

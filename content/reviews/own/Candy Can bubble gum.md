@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - pink
 manufacturer: Candy Can
@@ -31,7 +34,6 @@ availability: 2
 favorite:
 related:
 tags:
-  - package/amp
 ---
 **Candy Can bubble gum**. Офіційний смак - бубблегум
 

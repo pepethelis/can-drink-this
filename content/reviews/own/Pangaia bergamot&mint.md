@@ -17,6 +17,8 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: medium
+canManufacturer:
 primaryColors:
   - green
   - blue

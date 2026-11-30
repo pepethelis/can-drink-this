@@ -17,6 +17,8 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
 primaryColors:
   - blue
 manufacturer: Роял Фрут Гарден

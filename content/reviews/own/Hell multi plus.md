@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: medium
+canManufacturer:
+  - quality
 primaryColors:
   - orange
   - gray
@@ -28,7 +31,6 @@ alco: 0
 availability: 4
 availability_new: 5
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-multi-ua-5999885747023
 ---

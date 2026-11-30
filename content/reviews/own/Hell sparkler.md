@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 primaryColors:
   - green
   - golden
@@ -35,7 +38,6 @@ related:
   - "[[Hell Summer Groovy Grapefruit|Hell Groovy Grapefruit]]"
   - "[[Hell Summer Groovy Grapefruit|Hell Groovy Grapefruit]]"
 tags:
-  - package/quality
 ---
 **Hell sparkler**. Офіційний смак - виноград
 

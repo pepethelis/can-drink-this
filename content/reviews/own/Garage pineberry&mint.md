@@ -17,6 +17,8 @@ sweeteners:
 container:
   - can
   - glass
+fizz:
+canManufacturer:
 primaryColors:
   - pink
 manufacturer: carlsberg

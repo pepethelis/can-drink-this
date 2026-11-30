@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - bagpak
 primaryColors:
   - pink
 manufacturer: NGS beverages
@@ -28,7 +31,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/bagpak
 ---
 **Effect рожевий**, лімітка. Офіційний смак - habibi berry лол. Скоріше за все тут малина, виноград та чорна смородина
 

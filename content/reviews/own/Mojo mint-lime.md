@@ -22,6 +22,9 @@ sweeteners:
   - juice/lime
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
 manufacturer: new products
@@ -35,9 +38,10 @@ availability: 5
 availability_new: 4
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-smak-myata-laym-tm-modzho-033-l-ua-4820252123199
+  - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-pasterizovaniy-smak-myata-laym-tm-modzho-05-l-ua-4820252122512
+  - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-smak-myata-laym-tm-modzho-10-l-ua-4820252122505
 ---
 **Mojo mint-lime**. Офіційний смак - м'ята та лайм
 

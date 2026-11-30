@@ -18,6 +18,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - golden
   - brown
@@ -30,7 +33,6 @@ availability: 3
 availability_new: 4
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-super-charge-banka-048l-ua-4820250945076
 ---

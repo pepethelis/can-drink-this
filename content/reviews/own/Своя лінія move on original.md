@@ -19,6 +19,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - red
   - black
@@ -32,7 +35,6 @@ availability: 4
 availability_new: 4
 favorite:
 tags:
-  - package/canpack
 ---
 **Своя лінія move on original**. Офіційний смак - класичний
 

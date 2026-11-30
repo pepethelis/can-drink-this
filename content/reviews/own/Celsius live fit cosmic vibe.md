@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - red
   - white
@@ -31,7 +34,6 @@ sponsor:
 availability: 2
 favorite:
 tags:
-  - package/ball
   - country/france
 ---
 Енергос **Celsius live fit cosmic vibe**. Офіційний смак - космік вайб, або, як сказано на сайті, "juicy fruit punch"

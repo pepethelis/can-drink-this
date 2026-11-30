@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - red
   - black
@@ -30,7 +33,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/amp
   - country/germany
 ---
 **The Real Cola by BOOSTER**. Офіційний смак - кола

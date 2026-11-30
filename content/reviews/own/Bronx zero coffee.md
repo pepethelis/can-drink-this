@@ -18,6 +18,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - bagpak
 primaryColors:
   - brown
   - golden
@@ -28,7 +31,6 @@ caffeine: 32
 alco: 0
 availability: 3
 tags:
-  - package/bagpak
 ---
 **Bronx zero**, безалкогольний коричневий бронкс. Офіційний смак - кола-кава
 

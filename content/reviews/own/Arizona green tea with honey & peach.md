@@ -21,6 +21,9 @@ sweeteners:
   - stevia
 container:
   - can
+fizz: none
+canManufacturer:
+  - amp
 primaryColors:
   - blue
   - pink
@@ -35,7 +38,6 @@ availability: 3
 favorite:
 related:
 tags:
-  - package/amp
 ---
 **Arizona green tea with honey & peach**. Офіційний смак - зелений чай з медом і зі смаком персика
 

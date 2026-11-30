@@ -20,6 +20,9 @@ sweeteners:
   - juice/orange
 container:
   - can
+fizz: medium
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - white
@@ -31,7 +34,6 @@ alco: 0
 availability: 3
 availability_new: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-sokovmisniy-serednogazovaniy-battery-juiced-exotic-fruits-banka-048l-ua-4820250945052
 ---

@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - yellow
@@ -33,6 +36,8 @@ sponsor:
 availability:
 availability_new:
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/napiy-slaboalkogolniy-gazovaniy-beton-grapefruit-45-250-ml-ua-8594405112137
 ---
 **Becherovka beton grapefruit**. Офіційний смак - тонік та грейпфрутовий лимонад
 

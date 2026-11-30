@@ -19,6 +19,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - blue
 manufacturer: bitburger graugruppe
@@ -31,7 +34,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/ball
   - country/germany
 ---
 Бірмікс пиво + енергос **X2 Ice Boost Energy**. Офіційний смак - мікс пива

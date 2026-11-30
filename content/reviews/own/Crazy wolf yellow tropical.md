@@ -16,6 +16,9 @@ sweeteners:
   - syrup/sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - yellow
   - black
@@ -29,7 +32,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/ball
 ---
 **Crazy wolf жовтий**. Офіційний смак - тропічний
 

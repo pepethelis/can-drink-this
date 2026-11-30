@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - peach
 manufacturer: monster energy limited
@@ -31,7 +34,6 @@ favorite:
 related:
 tags:
   - country/poland
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-monster-energy-peachy-keen-zb-ua-5060947546332
 ---

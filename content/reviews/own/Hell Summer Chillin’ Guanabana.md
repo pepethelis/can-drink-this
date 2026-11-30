@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 manufacturer: hell energy
 volume:
   - "0.25"
@@ -23,7 +26,6 @@ caffeine: 32
 alco: 0
 availability: 4
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-sc-chillin-guanabana-ua-5999571054176
 ---

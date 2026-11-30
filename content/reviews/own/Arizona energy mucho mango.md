@@ -20,6 +20,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 manufacturer: Arizona Europe Cooperatief
 volume:
   - "0.5"
@@ -30,7 +33,6 @@ sponsor:
 availability: 3
 favorite:
 tags:
-  - package/ball
 listexUrls:
   - https://listex.info/uk/product/napiy-energetich-arizona-energy-mucho-mango-gaz-zb-ua-613008768812
 ---

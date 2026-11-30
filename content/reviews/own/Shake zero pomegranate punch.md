@@ -16,6 +16,9 @@ sweeteners:
   - juice/apple
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
   - white
@@ -26,7 +29,6 @@ caffeine: 0
 alco: 0
 availability: 3
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/sheyk-kokteyl-granatoviy-panch-napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-pasterizovaniy-033-l-ua-4820252123328
 ---

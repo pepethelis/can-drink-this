@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: light
+canManufacturer:
+  - bagpak
 primaryColors:
   - yellow
   - white

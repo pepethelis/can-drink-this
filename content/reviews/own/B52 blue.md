@@ -16,6 +16,9 @@ sweeteners:
   - aspartame
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - silver
@@ -27,7 +30,6 @@ alco: 0
 availability: 3
 availability_new: 3
 tags:
-  - package/canpack
   - country/netherlands
 ---
 **B52 zero sugar**, варіація [[B52 red|енергуйки імені легендарного бомбера]], але без цукру. Офіційний смак - не вказано

@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - bagpak
 primaryColors:
   - orange
   - yellow
@@ -29,7 +32,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/bagpak
 ---
 **Effect помаранчево-рожевий**, лімітка. Офіційний смак - полуниця-абрикос
 

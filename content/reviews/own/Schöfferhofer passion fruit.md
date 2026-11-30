@@ -19,6 +19,9 @@ sweeteners:
   - juice/passion fruit
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - violet
 manufacturer: radeberger gruppe
@@ -30,7 +33,6 @@ availability: 3
 availability_new: 2
 favorite:
 tags:
-  - package/ball
 ---
 Радлер **Schöfferhofer passion fruit**. Офіційний смак - маракуйя
 

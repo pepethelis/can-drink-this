@@ -20,6 +20,9 @@ sweeteners:
   - juice
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - bagpak
 primaryColors:
   - pink
   - yellow
@@ -32,7 +35,6 @@ availability: 3
 availability_new: 3
 favorite: true
 tags:
-  - package/bagpak
 ---
 **Bronx zero pomegranate**. Офіційний смак - гранат
 

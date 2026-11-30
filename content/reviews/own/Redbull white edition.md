@@ -19,6 +19,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 primaryColors:
   - white
 manufacturer: redbull
@@ -34,7 +37,6 @@ favorite:
 related:
   - "[[Exstase blueberry coconut|Exstase blueberry coconut]]"
 tags:
-  - package/ball
   - country/france
 listexUrls:
   - https://listex.info/uk/product/napitok-energeticheskiy-redbull-vkus-kokos-zhb-025l-ua-90435195

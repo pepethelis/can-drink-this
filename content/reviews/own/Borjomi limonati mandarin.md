@@ -19,6 +19,9 @@ sweeteners:
 container:
   - can
   - glass
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - white
@@ -32,6 +35,9 @@ availability: 5
 availability_new: 4
 favorite:
 tags:
+listexUrls:
+  - https://listex.info/uk/product/limonad-borzhomi-033-l-zhb-zi-smakom-adzharskogo-mandarinu-z-dodavannyam-natur-min-vodi-silnogazovaniy-h12pl-ua-4860019003043
+  - https://listex.info/uk/product/napiy-bezalkogolniy-silnogazovaniy-sokoviy-pasterizovaniy-adzharskiy-mandarin-limonati-borjomi-spl-500ml-ua-4860019003302
 ---
 **Borjomi limonati mandarin**. Офіційний смак - мандарин
 

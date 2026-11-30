@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - bagpak
 primaryColors:
   - violet
   - blue
@@ -30,7 +33,6 @@ availability: 2
 availability_new: 1
 favorite: true
 tags:
-  - package/bagpak
 ---
 **Effect блактитно-фіолетовий**, лімітка. Офіційний смак - виноград-мʼята
 

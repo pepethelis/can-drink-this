@@ -17,6 +17,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - golden
 manufacturer: carlsberg

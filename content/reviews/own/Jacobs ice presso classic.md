@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: none
+canManufacturer:
+  - amp
 primaryColors:
   - brown
   - golden

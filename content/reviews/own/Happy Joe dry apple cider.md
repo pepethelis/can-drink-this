@@ -18,6 +18,9 @@ sweeteners:
   - juice/apple
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - black
 manufacturer: Oy Hartwall
@@ -34,7 +37,6 @@ related:
   - "[[Gosser natur radler]]"
   - "[[Toosecco виноград]]"
 tags:
-  - package/canpack
 ---
 **Happy Joe dry apple cider**. Офіційний смак - сухий сидр
 

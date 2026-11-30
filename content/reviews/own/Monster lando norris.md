@@ -19,6 +19,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - acid green
 manufacturer: monster energy limited
@@ -32,7 +35,6 @@ availability: 3
 availability_new: 2
 favorite:
 tags:
-  - package/canpack
   - country/poland
 ---
 **Monster lando norris**. Офіційний смак на банці не вказано, але на сайті - "Refreshing Melon with Yuzu", тобто диня з мандарино-грейпфрутом. Так, ще один монстр з оголошеним цитрусом

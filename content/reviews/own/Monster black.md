@@ -21,6 +21,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: strong
+canManufacturer:
+  - bagpak
 primaryColors:
   - black
 manufacturer: monster energy limited
@@ -31,7 +34,6 @@ alco: 0
 availability: 5
 availability_new: 5
 tags:
-  - package/bagpak
 ---
 **Monster Energy**, він же монстр чорний
 

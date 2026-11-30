@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - blue
   - white
@@ -34,7 +37,6 @@ related:
   - "[[content/reviews/own/Hell Spritz Lime|Hell Spritz Lime]]"
 tags:
   - country/poland
-  - package/amp
 ---
 **Komodo frozen mojito**. Офіційний смак - мохіто
 

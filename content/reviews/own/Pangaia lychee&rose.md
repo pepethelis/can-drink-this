@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: light
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
   - purple

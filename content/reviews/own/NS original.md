@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz:
+canManufacturer:
+  - arnest
 primaryColors:
   - blue
   - silver

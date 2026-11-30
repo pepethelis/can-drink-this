@@ -18,6 +18,9 @@ sweeteners:
   - juice/blackcurrant
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - red
   - green

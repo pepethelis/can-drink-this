@@ -20,6 +20,9 @@ sweeteners:
   - juice/grapefruit
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
 manufacturer: new products
@@ -30,9 +33,9 @@ alco: 7
 availability: 5
 availability_new: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-silnogazovaniy-kingz-bridzh-dzhin-z-greyfrutovim-sokom-05-l-ua-4820252120068
+  - https://listex.info/uk/product/napiy-slaboalkogolniy-silnogazovaniy-kingz-bridzh-z-greypfrutovim-sokom-033l-ua-4820097898146
 ---
 **King’s bridge рожевий**. Офіційний смак - джин та грейпфрут
 

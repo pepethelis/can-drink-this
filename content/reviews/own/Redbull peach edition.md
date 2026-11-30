@@ -16,6 +16,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: medium
+canManufacturer:
+  - ball
 primaryColors:
   - pink
 manufacturer: redbull
@@ -28,7 +31,6 @@ availability_new: 3
 favorite:
 related:
 tags:
-  - package/ball
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-bezalkogolniy-red-bull-white-peach-zb-250ml-ua-90493911
 ---

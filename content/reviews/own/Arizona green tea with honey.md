@@ -20,6 +20,9 @@ sweeteners:
   - stevia
 container:
   - can
+fizz: none
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
 manufacturer: Arizona Europe Cooperatief
@@ -30,7 +33,6 @@ caffeine: 0
 alco: 0
 availability: 3
 tags:
-  - package/amp
 listexUrls:
   - https://listex.info/uk/product/chay-holzelarizona-med-033l-zb-ua-613008776589
   - https://listex.info/uk/product/chay-hol-zeleniy-arizona-med-045l-pet-ua-613008776640

@@ -21,6 +21,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - cpcans
 primaryColors:
   - orange
   - yellow

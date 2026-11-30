@@ -20,6 +20,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz:
+canManufacturer:
+  - crown
 primaryColors:
   - blue
 manufacturer: OGEU
@@ -33,7 +36,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/crown
   - country/france
 ---
 **Power taurine energy regular**. Офіційний смак - regular, тому очікуємо класичний

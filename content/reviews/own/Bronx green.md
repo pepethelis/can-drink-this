@@ -22,6 +22,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - black
@@ -33,7 +36,6 @@ caffeine: 30
 alco: 8
 availability: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-kivi-yabluko-silnogazovaniy-8-05l-zhb-bronx-ua-4820193038873
 ---

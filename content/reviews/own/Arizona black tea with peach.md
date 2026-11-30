@@ -18,6 +18,9 @@ sweeteners:
   - stevia
 container:
   - can
+fizz: none
+canManufacturer:
+  - amp
 manufacturer: Arizona Europe Cooperatief
 volume:
   - "0.33"
@@ -30,7 +33,6 @@ related:
   - "[[Моршинська чай чорний - лимон-лемонграс|Моршинська чай чорний - лимон-лемонграс]]"
   - "[[Моршинська чай зелений - виноград-м'ята|Моршинська чай зелений - виноград-м'ята]]"
 tags:
-  - package/amp
 ---
 **Arizona black tea with peach**. Офіційний смак - персиковий чорний чай
 

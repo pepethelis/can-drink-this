@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: none
+canManufacturer:
+  - quality
 primaryColors:
   - orange
 manufacturer: hell energy
@@ -27,6 +30,8 @@ alco: 0
 availability: 3
 availability_new: 3
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/holodna-kava-z-molokom-ice-coffee-salted-caramel-ua-5999571050611
 ---
 **Hell ice coffee salted caramel**. Офіційний смак - кава солона карамель
 

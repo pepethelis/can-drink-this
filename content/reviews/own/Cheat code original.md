@@ -15,6 +15,8 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
 primaryColors:
   - white
   - silver

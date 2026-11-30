@@ -20,6 +20,9 @@ sweeteners:
   - juice/apple
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - bagpak
 primaryColors:
   - pink
   - green

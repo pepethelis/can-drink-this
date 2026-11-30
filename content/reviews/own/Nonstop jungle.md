@@ -20,6 +20,10 @@ sweeteners:
 container:
   - can
   - plastic
+fizz: strong
+canManufacturer:
+  - canpack
+  - bagpak
 primaryColors:
   - green
 manufacturer: new products
@@ -33,8 +37,6 @@ availability: 5
 availability_new: 5
 favorite: true
 tags:
-  - package/canpack
-  - package/bagpak
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-evolyushn-fresh-ua-4820097897224
   - https://listex.info/uk/product/napitok-energetich-non-stop-evolyushn-fresh-ba-silg-ua-4820097897217

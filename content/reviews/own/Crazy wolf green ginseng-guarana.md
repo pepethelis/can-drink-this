@@ -17,6 +17,9 @@ sweeteners:
   - syrup/sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - green
   - black
@@ -30,7 +33,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/ball
 ---
 **Crazy wolf зелений**. Офіційний смак - женьшень, гуарана
 

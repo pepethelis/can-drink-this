@@ -18,6 +18,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: medium
+canManufacturer:
+  - ball
 primaryColors:
   - yellow
 manufacturer: redbull
@@ -28,7 +31,6 @@ alco: 0
 availability: 5
 availability_new: 4
 tags:
-  - package/ball
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-red-bull-the-summer-edition-025l-ua-9002490228491
 ---

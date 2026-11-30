@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - golden
   - black
@@ -27,7 +30,6 @@ caffeine: 31
 alco: 0
 availability: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/250-can-x6-burn-temna-energiya-ua-5060608749898
 ---

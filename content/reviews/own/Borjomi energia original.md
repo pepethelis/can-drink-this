@@ -19,6 +19,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - white

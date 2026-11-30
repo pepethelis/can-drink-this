@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - violet
 manufacturer: new products
@@ -28,7 +31,6 @@ alco: 0
 availability: 5
 availability_new: 5
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-bust-ua-4820097899167
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-bust-025-ua-4820252120020

@@ -17,6 +17,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - black
@@ -27,7 +30,6 @@ caffeine: 30
 alco: 0
 availability: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-silnogazovaniy-energetichniy-burn-zi-smakom-mango-025l-ua-5060466519602
 ---

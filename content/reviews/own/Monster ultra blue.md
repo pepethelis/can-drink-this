@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - crown
 primaryColors:
   - blue
 manufacturer: monster energy limited
@@ -28,7 +31,6 @@ alco: 0
 availability: 3
 availability_new: 2
 tags:
-  - package/crown
 ---
 **Monster ultra blue**. Офіційний смак - на банці не вказано, але на сайті говорять про "Light Citrus and Berry"
 

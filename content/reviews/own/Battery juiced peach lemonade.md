@@ -19,6 +19,9 @@ sweeteners:
   - juice/lime
 container:
   - can
+fizz: medium
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
   - white
@@ -30,7 +33,6 @@ alco: 0
 availability: 5
 availability_new: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-sokoviy-serednogazovaniy-battery-juiced-peach-lemonade-ua-4820250944239
 ---

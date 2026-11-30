@@ -21,6 +21,9 @@ sweeteners:
   - juice/orange
 container:
   - can
+fizz: strong
+canManufacturer:
+  - bagpak
 primaryColors:
   - yellow
 manufacturer: monster energy limited
@@ -32,7 +35,6 @@ availability: 4
 availability_new: 5
 favorite: true
 tags:
-  - package/bagpak
 listexUrls:
   - https://listex.info/product/napiy-energetichniy-bezalkogolniy-silnogazovaniy-monster-energy-the-doctor-zb-500ml-ua-5060947547193
 ---

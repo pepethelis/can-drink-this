@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - bagpak
 primaryColors:
   - white
   - red
@@ -30,7 +33,6 @@ availability: 3
 availability_new: 3
 favorite:
 tags:
-  - package/bagpak
 listexUrls:
   - https://listex.info/uk/product/napitok-energeticheskiy-komodo-gazirovannyy-zhb-ua-5906213008275
 ---

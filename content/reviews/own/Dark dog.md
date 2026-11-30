@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - golden
 manufacturer: Brasserie Licorne
@@ -31,7 +34,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/canpack
   - country/france
 ---
 **Dark dog**. Офіційний смак не зазначено

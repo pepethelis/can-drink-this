@@ -19,6 +19,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
 manufacturer: new products
@@ -32,9 +35,10 @@ availability: 5
 availability_new: 5
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-na-aromatizatorah-silnogazovaniy-smak-chinotto-tm-modzho-033-l-ua-4820252123175
+  - https://listex.info/uk/product/napiy-bezalkogolniy-na-aromatizatorah-silnogazovaniy-pasterizovaniy-smak-chinotto-tm-modzho-05-l-ua-4820252122482
+  - https://listex.info/uk/product/napiy-bezalkogolniy-na-aromatizatorah-silnogazovaniy-smak-chinotto-tm-modzho-10-l-ua-4820252122475
 ---
 **Mojo chinotto**. Офіційний смак - чінотто (така собі апельсинова альтернативна кола)
 

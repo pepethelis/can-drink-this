@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 primaryColors:
   - red
   - green
@@ -27,7 +30,6 @@ caffeine: 30
 alco: 0
 availability: 4
 tags:
-  - package/quality
 ---
 **Hell watermelon**. Офіційний смак - кавун та тутті-фрутті
 

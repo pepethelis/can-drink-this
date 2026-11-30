@@ -20,6 +20,10 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
+  - ball
 primaryColors:
   - blue
   - yellow
@@ -36,7 +40,6 @@ availability: 4
 availability_new: 4
 favorite: false
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/monster-energy-ful-trotl-nul-cukru-napiy-bezalkogolniy-silnogazovaniy-energetichniy-ua-5056784913123
   - https://listex.info/uk/product/napiy-energetichniy-monster-hamilton-zero-ba-zb-ua-5060896625461

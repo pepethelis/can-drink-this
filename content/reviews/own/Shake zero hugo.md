@@ -17,6 +17,9 @@ sweeteners:
 container:
   - can
   - plastic
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - blue
@@ -31,7 +34,6 @@ alco: 0
 availability: 4
 availability_new: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-sheyk-kokteyl-hugo-330ml-ua-4820252120150
 ---

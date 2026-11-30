@@ -21,6 +21,9 @@ sweeteners:
   - juice/pear
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - amp
 primaryColors:
   - red
   - black
@@ -33,7 +36,6 @@ availability: 5
 availability_new: 5
 favorite: true
 tags:
-  - package/ag
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-monster-energy-bad-apple-zb-ua-5061013944830
 ---

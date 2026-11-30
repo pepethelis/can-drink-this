@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - yellow
@@ -33,7 +36,6 @@ availability: 3
 availability_new: 2
 favorite:
 tags:
-  - package/canpack
   - country/poland
 ---
 **Monster VR46 zero**. Офіційний смак на банці не вказано, але на сайті - "Light, crisp, refreshing citrus"

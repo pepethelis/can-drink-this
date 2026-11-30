@@ -17,6 +17,9 @@ sweeteners:
   - juice/multifruit
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
   - blue

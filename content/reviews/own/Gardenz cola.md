@@ -18,6 +18,9 @@ sweeteners:
   - juice/apple
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - red
   - blue
@@ -37,7 +40,6 @@ related:
   - "[[Львівське радлер яблуко]]"
   - "[[Львівське радлер лимон]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/sidr-zvichayniy-gazovaniy-solodkiysmak-kola-ua-4820196932840
 ---

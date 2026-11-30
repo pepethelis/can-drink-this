@@ -15,6 +15,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - red
   - white
@@ -28,7 +31,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/amp
 ---
 **Effect біло-червоний**. Офіційний смак - не вказано
 

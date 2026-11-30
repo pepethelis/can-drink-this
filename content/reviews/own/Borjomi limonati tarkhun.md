@@ -19,6 +19,9 @@ sweeteners:
 container:
   - can
   - glass
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - white

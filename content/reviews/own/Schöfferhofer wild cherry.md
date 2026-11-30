@@ -17,6 +17,9 @@ sweeteners:
   - juice
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - red
 manufacturer: radeberger gruppe
@@ -34,7 +37,6 @@ related:
   - "[[Zibert grapefruit|Zibert grapefruit]]"
   - "[[Gosser natur radler|Gosser natur radler]]"
 tags:
-  - package/ball
 ---
 Радлер **Schofferhofer Wild Cherry**
 

@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - green
   - yellow
@@ -32,7 +35,6 @@ availability: 2
 favorite:
 related:
 tags:
-  - package/amp
 ---
 **Candy Can toxic waste sour apple**. Офіційний смак - кисле яблуко
 

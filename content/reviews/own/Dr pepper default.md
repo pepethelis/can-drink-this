@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - amp
 primaryColors:
   - red
 manufacturer: coca cola
@@ -29,7 +32,6 @@ sponsor:
 availability: 4
 availability_new: 4
 tags:
-  - package/amp
 listexUrls:
   - https://listex.info/uk/product/napiy-drpepper-gazovaniy-energetichniy-zb-330ml-h24
 ---

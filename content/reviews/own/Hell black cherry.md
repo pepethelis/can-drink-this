@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - violet
   - black
@@ -29,7 +32,6 @@ caffeine: 30
 alco: 0
 availability: 4
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-black-cherry-500-ml-ua-5999884034346
 ---

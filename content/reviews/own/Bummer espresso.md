@@ -18,6 +18,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - brown
   - yellow
@@ -30,7 +33,6 @@ availability: 4
 availability_new: 3
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-energetichniy-silnogazovaniy-bummer-espreso-tm-bummer-033-l-zhb-ua-4820271512844
 ---

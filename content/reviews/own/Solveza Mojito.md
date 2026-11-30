@@ -16,6 +16,7 @@ sweeteners:
   - unknown
 container:
   - glass
+fizz:
 primaryColors:
   - green
 manufacturer: van pur

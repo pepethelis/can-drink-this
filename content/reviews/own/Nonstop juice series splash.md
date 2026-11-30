@@ -18,6 +18,9 @@ sweeteners:
   - juice/multifruit
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - pink
@@ -39,7 +42,6 @@ related:
   - "[[content/reviews/own/Monster juiced pacific punch|Monster juiced pacific punch]]"
   - "[[content/reviews/own/Monster juiced rio punch|Monster juiced rio punch]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-sokova-seriya-splesh-05-l-ua-4820252125759
 ---

@@ -20,6 +20,7 @@ sweeteners:
   - cyclamate
 container:
   - plastic
+fizz: strong
 primaryColors:
   - blue
 manufacturer: coca cola
@@ -36,6 +37,9 @@ related:
   - "[[content/reviews/own/Квас тарас flower power|Квас тарас flower power]]"
   - "[[Cola default|Кола звичайна]]"
 tags:
+listexUrls:
+  - https://listex.info/uk/product/napiy-silnogazovaniy-fanta-shokata-zero-05l-ua-5449000297129
+  - https://listex.info/uk/product/napiy-silnogazovaniy-125-fanta-shokata-ua-5449000323750
 ---
 **Fanta Shokata Zero Sugar**
 

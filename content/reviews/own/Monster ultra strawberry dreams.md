@@ -18,6 +18,9 @@ sweeteners:
   - erythritol
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
 manufacturer: monster energy limited

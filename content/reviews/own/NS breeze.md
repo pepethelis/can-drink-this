@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - arnest
 primaryColors:
   - green
   - silver

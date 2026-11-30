@@ -20,6 +20,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
 manufacturer: new products

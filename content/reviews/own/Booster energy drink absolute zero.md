@@ -16,6 +16,9 @@ sweeteners:
   - aspartame
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - golden
   - black
@@ -29,7 +32,6 @@ sponsor:
 availability: 2
 availability_new: 1
 tags:
-  - package/amp
   - country/germany
 ---
 **Booster energy drink absolute zero**. Офіційний смак - не вказано

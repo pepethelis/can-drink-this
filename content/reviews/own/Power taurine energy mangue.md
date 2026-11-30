@@ -17,6 +17,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - crown
 primaryColors:
   - orange
 manufacturer: Nestlé Waters
@@ -31,7 +34,6 @@ availability_new: 1
 favorite:
 related:
 tags:
-  - package/crown
   - country/france
 ---
 **Power taurine energy mangue**. Офіційний смак - mangue, тобто манго

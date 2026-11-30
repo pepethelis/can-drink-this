@@ -20,6 +20,9 @@ sweeteners:
 container:
   - can
   - glass
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - white
@@ -33,6 +36,9 @@ availability: 4
 availability_new: 4
 favorite:
 tags:
+listexUrls:
+  - https://listex.info/uk/product/limonad-borzhomi-033-l-zhb-citrus-z-dodavannyam-natur-min-vodi-silnogazovaniy-h12pl-ua-4860019003081
+  - https://listex.info/uk/product/napiy-bezalkogolniy-silnogazovaniy-sokoviy-pasterizovaniy-citrus-limonati-borjomi-spl-500ml-ua-4860019003340
 ---
 **Borjomi limonati citrus**. Офіційний смак - цитрус (або лимонний судячи з дизайну)
 

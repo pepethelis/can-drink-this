@@ -22,6 +22,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: strong
+canManufacturer:
+  - crown
 primaryColors:
   - yellow
   - black
@@ -34,7 +37,6 @@ alco: 8
 availability: 5
 availability_new: 5
 tags:
-  - package/crown
 listexUrls:
   - https://listex.info/uk/product/bronks-bronx-05-zb-ua-4820193032390
 ---

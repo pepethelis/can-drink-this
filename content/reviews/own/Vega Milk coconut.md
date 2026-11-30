@@ -17,6 +17,7 @@ sweeteners:
   - none
 container:
   - tetrapak
+fizz: none
 primaryColors:
   - blue
   - white
@@ -30,6 +31,8 @@ favorite:
 tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-kokosoviy-z-risom-ultrapasterizovaniy-vega-milk-tpa-025-l-ua-4820192263573
+  - https://listex.info/uk/product/napiy-risovo-kokosoviy-vega-milk-tpa-095-l-ua-4820192263313
+  - https://listex.info/uk/product/napiy-kokosoviy-z-risom-vega-milk-tga-05-ua-4820016254916
 ---
 Плент-бейзд дрінк **Vega Milk coconut with rice**. Офіційний смак - кокос
 

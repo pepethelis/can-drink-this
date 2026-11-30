@@ -18,6 +18,9 @@ sweeteners:
   - stevia
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - red
 manufacturer: OGEU
@@ -31,7 +34,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/amp
   - country/france
 ---
 **Power taurine energy red**. Офіційний смак не вказано, також не гуглиться. Нагадує по вайбу китайську(повстяну) вишню

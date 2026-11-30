@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - yellow
@@ -32,6 +35,8 @@ sponsor:
 availability:
 availability_new:
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/napiy-slaboalkogolniy-gazovaniy-beton-original-45-250-ml-ua-8594405112113
 ---
 **Becherovka beton original**. Офіційний смак - тонік
 

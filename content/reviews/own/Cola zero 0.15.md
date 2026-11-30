@@ -21,6 +21,9 @@ container:
   - can
   - plastic
   - glass
+fizz: strong
+canManufacturer:
+  - amp
 primaryColors:
   - red
 manufacturer: coca cola

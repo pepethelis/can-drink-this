@@ -23,6 +23,9 @@ sweeteners:
   - juice/coconut water
 container:
   - can
+fizz: none
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
   - black

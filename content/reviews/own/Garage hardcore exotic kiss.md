@@ -20,6 +20,7 @@ sweeteners:
   - juice/papaya
 container:
   - glass
+fizz:
 primaryColors:
   - orange
   - black

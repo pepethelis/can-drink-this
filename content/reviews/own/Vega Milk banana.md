@@ -17,6 +17,7 @@ sweeteners:
   - stevia
 container:
   - tetrapak
+fizz: none
 primaryColors:
   - pink
   - white

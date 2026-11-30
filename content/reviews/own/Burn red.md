@@ -18,6 +18,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - red
   - black
@@ -30,9 +33,9 @@ availability: 5
 availability_new: 5
 favorite: true
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-burn-klasichniy-05l-zhb-ua-5060466510951
+  - https://listex.info/uk/product/napiy-energetichniy-burn-klasichniy-025l-zhb-ua-5060466511019
 ---
 **Burn original**, також відомий як червоний бьорн. Офіційний смак не вказано, але зрозуміло, що класік
 

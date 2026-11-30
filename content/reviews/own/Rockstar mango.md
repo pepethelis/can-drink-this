@@ -17,6 +17,9 @@ sweeteners:
   - juice
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - blue
 manufacturer: pepsi
@@ -34,7 +37,6 @@ related:
   - "[[28 black sour mango kiwi|28 black sour mango kiwi]]"
   - "[[content/reviews/own/Monster juiced mango loco|Monster juiced mango loco]]"
 tags:
-  - package/amp
   - country/germany
 ---
 **Rockstar energy**, блакитний. Офіційний смак - манго

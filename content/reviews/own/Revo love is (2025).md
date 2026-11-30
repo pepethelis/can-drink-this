@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - gray
   - silver
@@ -28,7 +31,6 @@ availability: 4
 related:
   - "[[content/reviews/own/Bronx zero|Bronx zero]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-energetichniy-silnogazovaniy-revo-lav-iz-05l-ua-4820252124929
 ---

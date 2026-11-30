@@ -17,6 +17,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - black
 manufacturer: royal unibrew
@@ -30,7 +33,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/ball
   - country/france
 listexUrls:
 ---

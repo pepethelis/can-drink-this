@@ -19,6 +19,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - amp
 primaryColors:
   - gray
   - red
@@ -31,7 +34,6 @@ alco: 0
 availability: 4
 availability_new: 4
 tags:
-  - package/amp
 listexUrls:
   - https://listex.info/uk/product/napiy-drpepper-cherry-gazovaniy-033l-h12
 ---

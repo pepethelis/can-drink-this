@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - quality
 primaryColors:
   - pink
   - black
@@ -28,7 +31,6 @@ alco: 0
 availability: 4
 favorite:
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-strawberry-banana-500-ml-ua-5999571054718
 ---

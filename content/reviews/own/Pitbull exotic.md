@@ -19,6 +19,9 @@ sweeteners:
   - juice/apple
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - acid green
 manufacturer: new products
@@ -29,7 +32,6 @@ alco: 0
 availability: 4
 availability_new: 4
 tags:
-  - package/bagpak
 listexUrls:
   - https://listex.info/uk/product/pit-bul-ekzotik-napiy-bezalkogolniy-energetichniy-silnogazovaniy-05-l-ua-4820252123717
 ---

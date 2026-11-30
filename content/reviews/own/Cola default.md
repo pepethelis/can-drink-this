@@ -18,6 +18,9 @@ container:
   - can
   - plastic
   - glass
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - red
 manufacturer: coca cola

@@ -19,6 +19,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - silver

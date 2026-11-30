@@ -18,6 +18,9 @@ sweeteners:
   - juice/banana
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - yellow
   - green
@@ -33,7 +36,6 @@ availability_new: 3
 favorite:
 tags:
   - country/poland
-  - package/amp
 ---
 **Komodo banana**. Офіційний смак - банан
 

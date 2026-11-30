@@ -19,6 +19,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - violet
   - black
@@ -32,7 +35,6 @@ availability: 4
 availability_new: 4
 favorite:
 tags:
-  - package/canpack
 ---
 **Move on blueberry**, іншими словами чергова спроба ТМ своя лінія в енергоси. Офіційний смак - чорниця
 

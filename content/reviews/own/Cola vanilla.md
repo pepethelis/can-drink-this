@@ -16,6 +16,8 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
 primaryColors:
   - creme
 manufacturer: coca cola

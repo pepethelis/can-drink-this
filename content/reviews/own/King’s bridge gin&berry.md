@@ -19,6 +19,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
 manufacturer: new products
@@ -31,6 +34,7 @@ availability_new: 3
 tags:
 listexUrls:
   - https://listex.info/uk/product/kingz-bridzh-dzhin-berri-napiy-slaboalkogolniy-silnogazovaniy-05-l-ua-4820252123304
+  - https://listex.info/uk/product/kingz-bridzh-dzhin-berri-napiy-slaboalkogolniy-silnogazovaniy-033l-ua-4820252126947
 ---
 **King’s bridge синій**. Офіційний смак - джин та ягоди
 

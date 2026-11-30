@@ -16,6 +16,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
 manufacturer: JSC Cesu Alus
@@ -27,7 +30,6 @@ availability: 3
 related:
   - "[[King’s bridge gin&tonic]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-johfreitgintonic-05l-zhb-ua-4750142005758
 ---

@@ -17,6 +17,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: medium
+canManufacturer:
+  - ball
 primaryColors:
   - blue
   - silver
@@ -29,9 +32,10 @@ availability: 5
 availability_new: 5
 related:
 tags:
-  - package/ball
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-red-bull-025l-ua-9002490100070
+  - https://listex.info/uk/product/napitok-red-bull-energy-drink-s-taurinom-balk-zhb-0355l
+  - https://listex.info/uk/product/napitok-red-bull-energy-drink-s-taurinom-balk-zhb-0473l
 telegram_format: html
 ---
 **Redbull classic**. Офіційний смак не вказано, але ми розуміємо, що класичний

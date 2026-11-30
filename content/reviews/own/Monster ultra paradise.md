@@ -19,6 +19,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - green
 manufacturer: monster energy limited
@@ -30,7 +33,6 @@ availability: 3
 availability_new: 2
 favorite: true
 tags:
-  - package/canpack
   - country/poland
 ---
 **Monster ultra paradise**. Офіційний смак на банці не вказано, але на сайті - "Kiwi Lime with a hint of Cucumber"

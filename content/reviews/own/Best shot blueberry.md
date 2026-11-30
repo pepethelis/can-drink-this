@@ -20,6 +20,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - blue
   - black

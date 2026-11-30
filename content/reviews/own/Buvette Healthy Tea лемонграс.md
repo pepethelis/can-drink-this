@@ -14,6 +14,7 @@ taste:
 sweeteners:
   - sugar
 container:
+fizz: none
 primaryColors:
 manufacturer:
 volume:

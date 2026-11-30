@@ -17,6 +17,9 @@ sweeteners:
   - syrup/sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - red
   - blue
@@ -30,7 +33,6 @@ sponsor:
 availability: 2
 availability_new: 2
 tags:
-  - package/ball
   - country/germany
 ---
 **Organics by redbull - simply cola**

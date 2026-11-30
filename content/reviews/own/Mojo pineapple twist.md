@@ -23,6 +23,9 @@ sweeteners:
   - juice/multifruit
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - yellow
 manufacturer: new products
@@ -34,9 +37,9 @@ availability: 4
 availability_new: 4
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-pasterizovaniy-paynepl-tvist-tm-modzho-033-l-ua-4820252124646
+  - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-pasterizovaniy-paynepl-tvist-tm-modzho-10-l-ua-4820252124653
 ---
 **Mojo pineapple twist**. Офіційний смак - ананас/полуниця/лемонграс
 

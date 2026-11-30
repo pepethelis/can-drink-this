@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - green
 manufacturer: Nestlé Waters
@@ -30,7 +33,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/amp
   - country/france
 ---
 **Maison perrier energize citron & citron vert**. Офіційний смак - лимон та лайм

@@ -16,6 +16,7 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - glass
+fizz:
 primaryColors:
 manufacturer: carlsberg
 volume:

@@ -17,6 +17,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 primaryColors:
   - purple
 manufacturer: redbull
@@ -35,7 +38,6 @@ related:
   - "[[content/reviews/own/Воля синя|Воля синя]]"
   - "[[Effect habibi berry|Effect habibi berry]]"
 tags:
-  - package/ball
 ---
 **Redbull purple edition zero**. Офіційний смак - асаї
 

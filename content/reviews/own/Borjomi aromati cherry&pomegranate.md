@@ -17,6 +17,9 @@ sweeteners:
   - none
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - pink

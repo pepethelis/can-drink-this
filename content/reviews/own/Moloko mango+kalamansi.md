@@ -17,6 +17,9 @@ sweeteners:
   - juice
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - yellow
 manufacturer: Moloko Beverage GmbH
@@ -29,7 +32,6 @@ sponsor:
 availability: 2
 availability_new: 2
 tags:
-  - package/amp
 ---
 **Moloko**. Офіційний смак - **mango + kalamansi**. Не питайте, я хз що то таке
 

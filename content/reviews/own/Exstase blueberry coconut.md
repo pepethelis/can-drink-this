@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - bagpak
 primaryColors:
   - white
 manufacturer: Exstase Großhandel GmbH
@@ -31,7 +34,6 @@ availability_new: 1
 favorite:
 related:
 tags:
-  - package/bagpak
 ---
 **Exstase blueberry coconut**. Офіційний смак - чорниця та кокос
 

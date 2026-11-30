@@ -17,6 +17,8 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: "yes"
+canManufacturer:
 primaryColors:
   - camo
   - green

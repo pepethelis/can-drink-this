@@ -18,6 +18,9 @@ sweeteners:
   - juice/cherry
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - pink
   - silver
@@ -29,7 +32,6 @@ alco: 0
 availability: 3
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-revo-enerdzhi-vishnya-025l-ua-4820252125421
 ---

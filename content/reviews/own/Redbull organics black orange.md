@@ -17,6 +17,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 primaryColors:
   - orange
   - black
@@ -30,7 +33,6 @@ sponsor:
 availability: 2
 availability_new: 2
 tags:
-  - package/ball
   - country/germany
 listexUrls:
   - https://listex.info/uk/product/napiy-organics-black-orange-balk-gaz-zb-ua-90446986

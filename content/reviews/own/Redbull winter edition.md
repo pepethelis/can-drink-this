@@ -19,6 +19,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: medium
+canManufacturer:
+  - ball
 primaryColors:
   - red
   - yellow
@@ -34,9 +37,10 @@ availability_new: 2
 favorite:
 related:
 tags:
-  - package/ball
   - country/germany
 telegram_format: html
+listexUrls:
+  - https://listex.info/uk/product/napiy-energetichniy-redbull-zi-smakom-malini-zb-250-ml-ua-90446504
 ---
 **Redbull winter edition**. Офіційний смак - яблуко фуджі і імбир
 

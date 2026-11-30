@@ -17,6 +17,9 @@ sweeteners:
   - none
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - orange
   - white

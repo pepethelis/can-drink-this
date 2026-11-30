@@ -23,6 +23,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: strong
+canManufacturer:
+  - crown
 primaryColors:
   - orange
   - black
@@ -34,7 +37,6 @@ caffeine: 30
 alco: 8
 availability: 4
 tags:
-  - package/crown
 listexUrls:
   - https://listex.info/uk/product/napiy-salkenerg-bronx-chorniy-apelsin-805l-zb-ua-4820193036367
 ---

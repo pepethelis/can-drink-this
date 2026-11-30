@@ -20,6 +20,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
 manufacturer: new products
@@ -29,7 +32,6 @@ caffeine: 0
 alco: 7
 availability: 4
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/kingz-bridzh-dzhin-bezil-napiy-slaboalkogolniy-energetichniy-silnogazovaniy-70-05lzb-ua-4820252124608
 ---

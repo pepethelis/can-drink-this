@@ -19,6 +19,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - black
@@ -36,7 +39,6 @@ related:
   - "[[Nonstop original|Nonstop original]]"
   - "[[content/reviews/friendly/Sanb_s/Pulls заряд помсти|Pulls заряд помсти]]"
 tags:
-  - package/canpack
 ---
 **Pulls заряд помсти**. Офіційний смак - барбарис, гуарани та фрутміксу (єбуче тутті-фрутті😭)
 

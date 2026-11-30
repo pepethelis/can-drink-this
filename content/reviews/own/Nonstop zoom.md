@@ -17,6 +17,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - pink
@@ -30,7 +33,6 @@ availability: 5
 availability_new: 5
 favorite: true
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/non-stop-zum-napiy-bezalkogolniy-energetichniy-silnogazovaniy-05l-zb-ua-4820252124035
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-zum-025l-ua-4820252124097

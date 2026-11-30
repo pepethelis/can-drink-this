@@ -26,6 +26,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - amp
 primaryColors:
   - pink
 manufacturer: monster energy limited
@@ -39,7 +42,6 @@ availability: 2
 availability_new: 2
 favorite: true
 tags:
-  - package/ag
   - country/france
 ---
 **Monster juiced pipeline punch**. Офіційний смак - апельсин, маракуя, гуава

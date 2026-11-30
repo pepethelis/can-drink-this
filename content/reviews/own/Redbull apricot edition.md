@@ -19,6 +19,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 primaryColors:
   - orange
 manufacturer: redbull
@@ -34,7 +37,6 @@ favorite:
 related:
   - "[[Effect strawberry apricot|Effect strawberry apricot]]"
 tags:
-  - package/ball
   - country/france
 ---
 **Redbull apricot edition**. Офіційний смак - абрикос-полуниця

@@ -19,6 +19,9 @@ sweeteners:
   - aspartame
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - red
 manufacturer: coca cola
@@ -28,7 +31,6 @@ caffeine: 16
 alco: 0
 availability: 5
 tags:
-  - package/canpack
 ---
 **Cola coffee caramel**, золотисята. Офіційний смак - кола+кава+карамель
 

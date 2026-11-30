@@ -17,6 +17,9 @@ sweeteners:
   - none
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - white
@@ -29,6 +32,8 @@ alco: 0
 availability: 4
 availability_new: 4
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/voda-mineralna-borzhomi-sgaz-zhb-033l-h12-ua-4860019001810
 ---
 Вода природна мінеральна донасичена газом, біокарбонатна натрівєва **Borjomi**. Офіційний смак - мінералка лол
 

@@ -17,6 +17,9 @@ sweeteners:
   - none
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
   - yellow
@@ -30,6 +33,10 @@ alco: 0
 availability: 4
 availability_new: 3
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/napiy-ba-borzhomi-aromati-033-lzhb-z-aromatom-citrusovih-ta-korenyu-imbiru-gaz-h-12-pl-ua-4860019003388
+  - https://listex.info/uk/product/napiy-ba-borzhomi-aromati-05-lpet-z-aromatom-citrusovih-ta-korenyu-imbiru-gaz-h-12-pl-ua-4860019003180
+  - https://listex.info/uk/product/napiy-ba-borzhomi-aromati-10-lpet-z-aromatom-citrusovih-ta-korenyu-imbiru-gaz-h-6-pl-ua-4860019003203
 ---
 **Borjomi aromati citrus & ginger root**. Офіційний смак - цитрус і корень імбиря
 

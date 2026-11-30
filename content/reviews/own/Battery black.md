@@ -17,6 +17,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - black
   - golden

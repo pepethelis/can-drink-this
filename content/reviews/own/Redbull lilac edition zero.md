@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 primaryColors:
   - violet
 manufacturer: redbull
@@ -31,7 +34,6 @@ availability: 3.5
 availability_new: 2
 favorite:
 tags:
-  - package/ball
 ---
 **Redbull lilac edition zero**. Офіційний смак - рожевий грейпфрут і трав
 

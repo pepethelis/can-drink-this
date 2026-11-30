@@ -20,6 +20,9 @@ sweeteners:
   - juice/mango
 container:
   - can
+fizz: medium
+canManufacturer:
+  - quality
 primaryColors:
   - green
   - gray
@@ -31,7 +34,6 @@ alco: 0
 availability: 4
 availability_new: 5
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/uk/product/hell-energy-focus-strong-ua-5999885747733
 ---

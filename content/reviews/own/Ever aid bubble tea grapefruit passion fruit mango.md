@@ -21,6 +21,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: light
+canManufacturer:
+  - canpack
 primaryColors:
   - red
 manufacturer: волинський бровар

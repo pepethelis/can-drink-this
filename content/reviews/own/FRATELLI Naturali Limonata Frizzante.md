@@ -15,6 +15,9 @@ sweeteners:
   - syrup/glucose-fructose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - yellow
@@ -29,7 +32,6 @@ related:
   - "[[Arizona green tea with honey]]"
   - "[[Моршинська лимонад апельсин та персик]]"
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-silnogazovaniy-na-smakoaromatichnih-dobavkah-fratelli-naturali-limonata-frizzante-fratelli-naturali-limonata-frizzante-tm-fratelli-033-l-ua-4820271512592
 ---

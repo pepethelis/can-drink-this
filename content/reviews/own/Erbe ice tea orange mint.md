@@ -18,6 +18,8 @@ sweeteners:
   - juice/apple
 container:
   - can
+fizz: strong
+canManufacturer:
 primaryColors:
   - orange
   - acid green
@@ -32,6 +34,7 @@ availability_new: 3
 favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-zi-smakom-fruktovogo-chayu-apelsin-myata-tm-erbe-330-ml-ua-4820196933694
+  - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-zi-smakom-fruktovogo-chayu-apelsin-myata-07l-ua-4820196934073
 ---
 **Erbe ice tea orange mint**. Офіційний смак - "фруктовий чай апельсин-м'ята"
 

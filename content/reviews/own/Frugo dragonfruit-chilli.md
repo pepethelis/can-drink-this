@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - black
 manufacturer: foodcare

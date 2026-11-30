@@ -17,6 +17,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - golden
   - blue
@@ -29,6 +32,8 @@ alco: 0
 availability: 3
 availability_new: 3
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/napiy-energetichniy-tiger-max-classic-balk-gazov-ua-5900334014870
 ---
 **Tiger classic max**. Офіційний смак - ==СМАК==
 

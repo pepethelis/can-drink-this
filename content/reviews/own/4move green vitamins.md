@@ -18,6 +18,8 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz:
+canManufacturer:
 primaryColors:
   - green
 manufacturer: foodcare

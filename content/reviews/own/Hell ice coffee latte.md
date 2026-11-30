@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: none
+canManufacturer:
+  - quality
 primaryColors:
   - orange
 manufacturer: hell energy
@@ -25,7 +28,6 @@ caffeine: 40
 alco: 0
 availability: 3
 tags:
-  - package/quality
 listexUrls:
   - https://listex.info/uk/product/energetichna-kava-z-molokom-latte-ua-5999860497073
 ---

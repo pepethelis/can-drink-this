@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - golden
@@ -29,6 +32,8 @@ caffeine: 0
 alco: 0
 availability: 4
 favorite:
+listexUrls:
+  - https://listex.info/uk/product/napitok-canada-dry-ginger-ale-zhb-ua-8435185954954
 ---
 **Canada dry ginger ale**. Офіційний смак - імбирний ель
 

@@ -19,6 +19,9 @@ sweeteners:
   - juice
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - green
 manufacturer: Moloko Beverage GmbH
@@ -31,7 +34,6 @@ sponsor:
 availability: 2
 availability_new: 2
 tags:
-  - package/amp
 ---
 **Moloko**. Офіційний смак - **soft drink**
 

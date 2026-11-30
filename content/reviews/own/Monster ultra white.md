@@ -18,6 +18,9 @@ sweeteners:
   - acesulfame
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - white
 manufacturer: monster energy limited
@@ -28,7 +31,6 @@ alco: 0
 availability: 5
 availability_new: 5
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/napiy-energetichniy-bezalkogolniy-silnogazovaniy-monster-energy-ultra-zb-500ml-ua-5060947547162
 ---

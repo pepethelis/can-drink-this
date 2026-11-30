@@ -20,6 +20,9 @@ sweeteners:
   - juice
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - canpack
 primaryColors:
   - violet
 manufacturer: monster energy limited
@@ -31,7 +34,6 @@ availability: 3
 availability_new: 2
 favorite: true
 tags:
-  - package/canpack
   - country/poland
 ---
 **Monster ultra violet**. Офіційний смак на банці не вказано, але на сайті - "Light Citrus and Grape". Так черговий цитрусовий монстр

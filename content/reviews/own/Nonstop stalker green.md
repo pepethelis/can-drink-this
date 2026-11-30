@@ -20,6 +20,9 @@ sweeteners:
   - juice/lime
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - black

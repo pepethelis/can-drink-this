@@ -28,6 +28,9 @@ sweeteners:
   - juice/orange
 container:
   - can
+fizz: strong
+canManufacturer:
+  - bagpak
 primaryColors:
   - blue
 manufacturer: monster energy limited
@@ -39,7 +42,6 @@ availability: 4
 availability_new: 5
 related:
 tags:
-  - package/bagpak
 listexUrls:
   - https://listex.info/product/napiy-energetichniy-bezalkogolniy-silnogazovaniy-monster-energy-mango-loco-zb-500ml-ua-5060947547131
   - https://listex.info/uk/product/napiy-energetichniy-monster-mangoloco-ba-gaz-zbv-ua-5060639121700

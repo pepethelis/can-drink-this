@@ -19,6 +19,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - green
   - black
@@ -31,9 +34,9 @@ alco: 0
 availability: 5
 availability_new: 5
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/energetichniy-napiy-burn-yablukokivi-05l-ua-5060466510982
+  - https://listex.info/uk/product/energetichniy-napiy-burn-yablukkivi-025l-ua-5060466511040
 ---
 **Burn Apple-kiwi**, або ж зелений бьорн. Офіційний смак - яблуко-ківі
 

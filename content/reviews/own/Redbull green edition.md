@@ -17,6 +17,9 @@ sweeteners:
   - glucose
 container:
   - can
+fizz: "yes"
+canManufacturer:
+  - ball
 primaryColors:
   - green
 manufacturer: redbull
@@ -34,7 +37,6 @@ related:
   - "[[content/reviews/own/Своя лінія recharge wild dog cactus|Своя лінія recharge wild dog cactus]]"
   - "[[Crazy wolf blue kaktus-feigen|Crazy wolf blue kaktus-feigen]]"
 tags:
-  - package/ball
 ---
 **Redbull green edition**, тобто зелений редбул. Офіційний смак - kaktusfrucht/owoc kaktusa, а саме опунція(prickly pear) чи фрукт дракона(пітахая). Є думки, що мова саме про опунцію
 

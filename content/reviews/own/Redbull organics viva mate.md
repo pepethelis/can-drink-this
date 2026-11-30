@@ -16,6 +16,9 @@ sweeteners:
   - juice/lemon
 container:
   - can
+fizz:
+canManufacturer:
+  - ball
 primaryColors:
   - yellow
   - green
@@ -29,7 +32,6 @@ sponsor:
 availability: 2
 availability_new: 2
 tags:
-  - package/ball
   - country/germany
 ---
 **Organics by redbull - viva mate**. Найнеочікуваніший із усієї лінійки

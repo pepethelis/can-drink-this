@@ -20,6 +20,9 @@ sweeteners:
   - maltodextrin
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - blue
 manufacturer: carlsberg
@@ -31,7 +34,6 @@ availability: 4
 availability_new: 4
 favorite:
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-electric-smak-sinya-malina-ua-4820250945014
 ---

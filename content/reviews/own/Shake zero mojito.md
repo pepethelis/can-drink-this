@@ -15,6 +15,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz: strong
+canManufacturer:
+  - bagpak
 primaryColors:
   - yellow
   - orange
@@ -28,7 +31,6 @@ alco: 0
 availability: 3
 availability_new: 4
 tags:
-  - package/bagpak
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-pasterizovaniy-sheyk-kokteyl-mohito-033-ua-4820252125476
 ---

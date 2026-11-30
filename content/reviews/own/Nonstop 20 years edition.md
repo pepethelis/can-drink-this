@@ -18,6 +18,9 @@ sweeteners:
   - juice/cherry
 container:
   - can
+fizz: strong
+canManufacturer:
+  - canpack
 primaryColors:
   - silver
 manufacturer: new products
@@ -29,7 +32,6 @@ availability: 1
 availability_new: 0
 favorite: true
 tags:
-  - package/canpack
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-20-rokiv-limitovana-seriya-05-ua-4820252125636
 ---

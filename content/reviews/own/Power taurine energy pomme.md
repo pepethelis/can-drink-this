@@ -18,6 +18,9 @@ sweeteners:
   - sucralose
 container:
   - can
+fizz:
+canManufacturer:
+  - crown
 primaryColors:
   - green
 manufacturer: OGEU
@@ -31,7 +34,6 @@ availability: 2
 availability_new: 1
 favorite:
 tags:
-  - package/crown
   - country/france
 ---
 **Power taurine energy pomme**. Офіційний смак - яблуко

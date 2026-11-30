@@ -16,6 +16,9 @@ sweeteners:
   - sugar
 container:
   - can
+fizz:
+canManufacturer:
+  - amp
 primaryColors:
   - orange
 manufacturer: Nestlé Waters
@@ -30,7 +33,6 @@ availability_new: 1
 favorite:
 related:
 tags:
-  - package/amp
   - country/france
 ---
 **Maison perrier energize peche**. Офіційний смак - peche/персик
