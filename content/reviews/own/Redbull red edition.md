@@ -27,12 +27,12 @@ alco: 0
 sponsor:
   - gdgood
 availability: 5
+availability_new: 3
 tags:
   - package/ball
   - country/germany
 listexUrls:
   - https://listex.info/uk/product/red-bull-red-edition-so-vkusom-arbuza-ua-90448874
-availability_new: 3
 ---
 **Redbull red edition**, тобто червоний редбул. Офіційний смак - кавун
 

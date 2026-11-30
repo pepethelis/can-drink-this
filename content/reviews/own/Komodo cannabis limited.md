@@ -27,13 +27,13 @@ alco: 0
 sponsor:
   - ritual_huitual
 availability: 3
+availability_new: 3
 favorite:
 related:
   - "[[Energy drink mit Hanf-Kräuter Extrakt|Energy drink mit Hanf-Kräuter Extrakt]]"
 tags:
   - country/poland
   - package/bagpak
-availability_new: 3
 ---
 **Komodo cannabis limited**. Офіційний смак - трава
 

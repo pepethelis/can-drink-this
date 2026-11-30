@@ -27,12 +27,12 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 favorite:
 related:
 tags:
   - package/amp
   - country/france
-availability_new: 1
 ---
 **Maison perrier energize peche**. Офіційний смак - peche/персик
 

@@ -30,9 +30,9 @@ volume:
 caffeine: 0
 alco: 0
 availability: 5
+availability_new: 4
 favorite:
 tags:
-availability_new: 4
 ---
 **Borjomi limonati mandarin**. Офіційний смак - мандарин
 

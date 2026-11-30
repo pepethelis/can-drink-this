@@ -27,6 +27,7 @@ volume:
 caffeine: 0
 alco: 4
 availability: 4
+availability_new: 4
 related:
   - "[[Львівське радлер яблуко]]"
   - "[[Львівське радлер лимон]]"
@@ -37,7 +38,6 @@ tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/pivo-chernigivske-bile-fruter-kavun-ta-myata-05l-zb-ua-4820034927397
-availability_new: 4
 ---
 Радлер **Чернігівське біле fruter**. Офіційний смак - кавун та м'ята
 

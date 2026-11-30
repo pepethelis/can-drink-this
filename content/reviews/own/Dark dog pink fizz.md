@@ -30,11 +30,11 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 favorite:
 tags:
   - package/canpack
   - country/france
-availability_new: 1
 ---
 **Dark dog pink fizz**. Офіційний смак - полуниця-кавун
 

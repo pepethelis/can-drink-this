@@ -31,8 +31,8 @@ alco: 4.5
 sponsor:
   - olexander
 availability:
-favorite:
 availability_new:
+favorite:
 ---
 **Becherovka beton grapefruit**. Офіційний смак - тонік та грейпфрутовий лимонад
 

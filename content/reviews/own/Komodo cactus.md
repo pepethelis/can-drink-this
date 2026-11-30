@@ -33,6 +33,7 @@ alco: 0
 sponsor:
   - ritual_huitual
 availability: 3
+availability_new: 3
 favorite:
 related:
   - "[[Crazy wolf blue kaktus-feigen|Crazy wolf blue kaktus-feigen]]"
@@ -40,7 +41,6 @@ related:
 tags:
   - country/poland
   - package/bagpak
-availability_new: 3
 ---
 **Komodo cactus**. Офіційний смак - кактус
 

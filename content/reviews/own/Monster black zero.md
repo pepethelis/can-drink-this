@@ -31,10 +31,10 @@ volume:
 caffeine: 32
 alco: 0
 availability: 4
+availability_new: 4
 related:
 tags:
   - package/canpack
-availability_new: 4
 ---
 **Monster Energy black zero**, він же монстр чорний без цукру
 

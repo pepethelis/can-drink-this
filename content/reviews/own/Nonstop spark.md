@@ -28,11 +28,11 @@ volume:
 caffeine: 32
 alco: 0
 availability: 4
+availability_new: 4
 favorite:
 tags:
 listexUrls:
   - https://listex.info/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-z-pidsolodzhuvachami-non-stop-spark-bez-cukru-05-ua-4820252125612
-availability_new: 4
 ---
 **Nonstop spark**. Офіційний смак за традицією не вказано, але вірогідно, що буде ананас
 

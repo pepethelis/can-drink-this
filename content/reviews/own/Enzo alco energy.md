@@ -29,6 +29,7 @@ volume:
 caffeine: 30
 alco: 8.5
 availability: 4
+availability_new: 4
 favorite:
 related:
   - "[[Bummer]]"
@@ -41,10 +42,9 @@ related:
   - "[[Bronx green]]"
   - "[[Bronx orange]]"
 tags:
-telegram_format: html
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-energetichniy-silnogazovaniy-enzo-alko-enerdzhi-enzo-alco-energy-tm-enzo-05-l-zhb-ua-4820271513063
-availability_new: 4
+telegram_format: html
 ---
 Алко-енержи **Enzo**, фактично близнюк [[Bummer]]. Офіційний смак не вказано, але ми знаємо що там типу рево має бути. В складі є ароматизатори апельсина, малини і тутті-фрутті
 

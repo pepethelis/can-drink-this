@@ -30,12 +30,12 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 2
 favorite:
 related:
 tags:
   - package/ball
   - country/germany
-availability_new: 2
 telegram_format: html
 ---
 **Redbull winter edition**. Офіційний смак - яблуко фуджі і імбир

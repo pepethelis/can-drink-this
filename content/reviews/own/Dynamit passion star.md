@@ -33,8 +33,8 @@ alco: 0
 sponsor:
   - dggdyh
 availability: 2
-favorite: true
 availability_new: 1
+favorite: true
 ---
 **Dynamit passion star**. Офіційний смак - маракуйа, ананас, ваніль
 

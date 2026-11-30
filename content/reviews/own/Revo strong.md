@@ -26,11 +26,11 @@ volume:
 caffeine: 30
 alco: 10
 availability: 3.5
+availability_new: 3
 favorite:
 tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-energetichniy-silnogazovaniy-revo-strong-05-l-10-ua-4820252126527
-availability_new: 3
 ---
 **Revo strong**. Офіційний смак - ==СМАК==
 

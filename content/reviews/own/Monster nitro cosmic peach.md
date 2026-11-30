@@ -27,10 +27,10 @@ volume:
 caffeine: 33
 alco: 0
 availability: 3
+availability_new: 2
 tags:
   - package/ag
   - country/usa
-availability_new: 2
 ---
 **Monster nitro cosmic peach**, він же помаранчевий нітро. Офіційний смак - персик
 

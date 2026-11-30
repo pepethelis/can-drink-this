@@ -28,11 +28,11 @@ volume:
 caffeine: 15
 alco: 0
 availability: 4
+availability_new: 2
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-energ-frugo-watermelonstrawberry-gaz-ba-zb-ua-5900552087908
-availability_new: 2
 ---
 **Frugo watermelon strawberry**. Офіційний смак - кавун та полуниця
 

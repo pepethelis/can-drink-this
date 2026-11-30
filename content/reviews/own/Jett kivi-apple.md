@@ -30,8 +30,8 @@ volume:
 caffeine: 32
 alco: 0
 availability: 3
-favorite:
 availability_new: 3
+favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-jett-zi-smakom-kivi-ta-yabluka-08l-pet-ua-4820002713991
 ---

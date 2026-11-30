@@ -25,8 +25,8 @@ volume:
   - "0.5"
 alco: 0
 availability: 5
-tags:
 availability_new: 5
+tags:
 ---
 **Coca cola**, тобто звичайна кола. Офіційний смак - кола лол
 

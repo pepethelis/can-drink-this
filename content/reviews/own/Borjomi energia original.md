@@ -28,8 +28,8 @@ alco: 0
 sponsor:
   - olexander
 availability: 3.5
-favorite:
 availability_new: 3
+favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-ba-energiya-vid-borzhomi-024-l-zhb-originalniy-gazsok-h-12-pl-ua-4860019003623
 telegram_format: html

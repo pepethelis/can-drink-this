@@ -37,8 +37,8 @@ alco: 0
 sponsor:
   - olexander
 availability: 3
-favorite:
 availability_new: 2
+favorite:
 ---
 **Monster juiced viking berry**. Офіційний смак - вікінгові ягідки😋, але якщо без рофлу, то на сайті вказано «BERRY FLAVORS WITH A UNIQUE TWIST»
 

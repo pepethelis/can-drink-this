@@ -27,11 +27,11 @@ caffeine: 0
 alco: 0
 sponsor:
 availability: 4
+availability_new: 4
 tags:
   - package/amp
 listexUrls:
   - https://listex.info/uk/product/napiy-drpepper-gazovaniy-energetichniy-zb-330ml-h24
-availability_new: 4
 ---
 **Dr pepper дефолтний**. Офіційний смак не вказано
 

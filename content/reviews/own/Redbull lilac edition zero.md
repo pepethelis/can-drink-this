@@ -28,10 +28,10 @@ alco: 0
 sponsor:
   - makmed1337
 availability: 3.5
+availability_new: 2
 favorite:
 tags:
   - package/ball
-availability_new: 2
 ---
 **Redbull lilac edition zero**. Офіційний смак - рожевий грейпфрут і трав
 

@@ -24,12 +24,12 @@ volume:
 caffeine: 0
 alco: 8
 availability: 3
+availability_new: 4
 favorite:
 tags:
-telegram_format: html
 listexUrls:
   - https://listex.info/uk/product/pivo-specialne-pivo-spec-seth-and-rileys-garage-hardcore-exotic-kiss-pl044l-ua-4820250945106
-availability_new: 4
+telegram_format: html
 ---
 **Garage hardcore exotic kiss**. Офіційний смак не вказано
 

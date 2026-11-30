@@ -29,8 +29,8 @@ alco: 0
 sponsor:
   - dggdyh
 availability: 2
-favorite:
 availability_new: 1
+favorite:
 ---
 **NS breeze**. Офіційний смак не вказано
 

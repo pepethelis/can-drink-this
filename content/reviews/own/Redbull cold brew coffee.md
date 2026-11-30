@@ -29,8 +29,8 @@ volume:
 caffeine: 32
 alco: 0
 availability: 2
-favorite:
 availability_new: 2
+favorite:
 ---
 **Redbull cold brew coffee**. Офіційний смак - кава
 

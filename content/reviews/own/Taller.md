@@ -27,10 +27,10 @@ volume:
 caffeine: 0
 alco: 5
 availability: 3
+availability_new: 3
 favorite:
 listexUrls:
   - https://listex.info/uk/product/pivo-svitle-taller-taller-ua-4820034927618
-availability_new: 3
 ---
 **Taller**, пиво світле. Офіційний смак - "Original Lager" lmao)
 

@@ -29,6 +29,7 @@ volume:
 caffeine: 0
 alco: 2.5
 availability: 4
+availability_new: 4
 favorite:
 related:
   - "[[Shake red]]"
@@ -39,7 +40,6 @@ related:
   - "[[Львівське радлер лимон]]"
   - "[[Львівське радлер яблуко]]"
 tags:
-availability_new: 4
 ---
 **Beer mix coconut**. Офіційний смак - кокос
 

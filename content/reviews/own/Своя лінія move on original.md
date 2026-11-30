@@ -31,10 +31,10 @@ volume:
 caffeine: 32
 alco: 0
 availability: 4
+availability_new: 4
 favorite:
 tags:
   - package/canpack
-availability_new: 4
 ---
 **Своя лінія move on original**. Офіційний смак - класичний
 

@@ -31,12 +31,12 @@ alco: 0
 sponsor:
   - makmed1337
 availability: 3
+availability_new: 2
 favorite:
 related:
 tags:
   - package/canpack
   - country/poland
-availability_new: 2
 ---
 **Monster ultra vice guava**. Офіційний смак - гуава
 

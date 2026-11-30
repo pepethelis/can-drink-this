@@ -29,12 +29,12 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 favorite:
 tags:
   - package/ball
   - country/france
 listexUrls:
-availability_new: 1
 ---
 
 Енергос **Crazy tiger**. Офіційний смак не вказано, тому очікуємо класичний

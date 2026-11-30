@@ -29,9 +29,9 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 2
 tags:
   - package/amp
-availability_new: 2
 ---
 **Moloko**. Офіційний смак - **soft drink**
 

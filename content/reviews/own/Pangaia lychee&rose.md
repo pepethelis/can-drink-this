@@ -28,10 +28,10 @@ volume:
 caffeine: 0
 alco: 5
 availability: 4
+availability_new: 3
 favorite:
 tags:
 listexUrls:
-availability_new: 3
 ---
 **Pangaia lychee&rose**. Офіційний смак - лічі і роза
 

@@ -24,10 +24,10 @@ volume:
 caffeine: 0
 alco: 0
 availability: 3
+availability_new: 4
 tags:
 listexUrls:
   - https://listex.info/product/napiy-buvette-vitamin-water-abrikos-inzhir-aloe-vera-3h3-05l-ua-4820115401938
-availability_new: 4
 ---
 **Buvette Vitamin Water**. Офіційний смак - **абрикос, алое, інжир**
 

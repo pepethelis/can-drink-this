@@ -28,13 +28,13 @@ volume:
 caffeine:
 alco: 0
 availability: 3
+availability_new: 3
 favorite:
 related:
 tags:
-telegram_format: md
 listexUrls:
   - https://listex.info/uk/product/energetichniy-napiy-acm-tiger-250-ml-ua-8938538984955
-availability_new: 3
+telegram_format: md
 ---
 # Tiger energy
 Офіційний смак - класичний

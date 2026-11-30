@@ -32,12 +32,12 @@ alco: 0
 sponsor:
   - ritual_huitual
 availability: 3
+availability_new: 3
 favorite:
 related:
 tags:
   - country/poland
   - package/amp
-availability_new: 3
 ---
 **Komodo juicy watermelon**. Офіційний смак - кавун
 

@@ -29,11 +29,11 @@ volume:
 caffeine: 32
 alco: 0
 availability: 3
+availability_new: 4
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-sokovmisniy-serednogazovaniy-battery-juiced-exotic-fruits-banka-048l-ua-4820250945052
-availability_new: 4
 ---
 **Battery juiced exotic fruits**. Офіційний смак - екзотичні фрукти, а саме манго, маракуйя та апельсин
 

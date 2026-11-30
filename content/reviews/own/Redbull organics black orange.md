@@ -28,12 +28,12 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 2
 tags:
   - package/ball
   - country/germany
 listexUrls:
   - https://listex.info/uk/product/napiy-organics-black-orange-balk-gaz-zb-ua-90446986
-availability_new: 2
 ---
 **Organics by redbull - black orange**
 

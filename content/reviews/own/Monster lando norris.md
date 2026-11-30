@@ -30,11 +30,11 @@ alco: 0
 sponsor:
   - makmed1337
 availability: 3
+availability_new: 2
 favorite:
 tags:
   - package/canpack
   - country/poland
-availability_new: 2
 ---
 **Monster lando norris**. Офіційний смак на банці не вказано, але на сайті - "Refreshing Melon with Yuzu", тобто диня з мандарино-грейпфрутом. Так, ще один монстр з оголошеним цитрусом
 

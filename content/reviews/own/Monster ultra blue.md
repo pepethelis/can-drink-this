@@ -27,9 +27,9 @@ volume:
 caffeine: 30
 alco: 0
 availability: 3
+availability_new: 2
 tags:
   - package/crown
-availability_new: 2
 ---
 **Monster ultra blue**. Офіційний смак - на банці не вказано, але на сайті говорять про "Light Citrus and Berry"
 

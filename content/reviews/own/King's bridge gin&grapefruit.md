@@ -28,11 +28,11 @@ volume:
 caffeine: 0
 alco: 7
 availability: 5
+availability_new: 4
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-silnogazovaniy-kingz-bridzh-dzhin-z-greyfrutovim-sokom-05-l-ua-4820252120068
-availability_new: 4
 ---
 **King’s bridge рожевий**. Офіційний смак - джин та грейпфрут
 

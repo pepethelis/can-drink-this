@@ -27,10 +27,10 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 tags:
   - package/amp
   - country/germany
-availability_new: 1
 ---
 **Booster energy drink absolute zero**. Офіційний смак - не вказано
 

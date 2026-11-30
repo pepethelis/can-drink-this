@@ -28,6 +28,7 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 related:
   - "[[Burn mango|Burn mango]]"
   - "[[Frugo mango|Frugo mango]]"
@@ -36,7 +37,6 @@ related:
 tags:
   - package/ball
   - country/germany
-availability_new: 1
 ---
 **28 black**. Офіційний смак - **sour mango-kivi**
 

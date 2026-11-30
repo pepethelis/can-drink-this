@@ -28,10 +28,10 @@ volume:
 caffeine: 0
 alco: 5
 availability: 4
+availability_new: 3
 favorite:
 tags:
 listexUrls:
-availability_new: 3
 telegram_format: html
 ---
 **Pangaia strawberry&mint**. Офіційний смак - полуниця і м'ята

@@ -28,10 +28,10 @@ volume:
 caffeine: 0
 alco: 0
 availability: 3
+availability_new: 3
 favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-zi-smakom-fruktovogo-chayu-apelsin-myata-tm-erbe-330-ml-ua-4820196933694
-availability_new: 3
 ---
 **Erbe ice tea orange mint**. Офіційний смак - "фруктовий чай апельсин-м'ята"
 

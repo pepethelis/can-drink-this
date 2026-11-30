@@ -12,6 +12,7 @@ brand: квас тарас
 taste:
   - lemongrass
   - elderflower
+  - kvass
 sweeteners:
   - sugar
   - syrup/glucose-fructose
@@ -25,6 +26,7 @@ volume:
 caffeine: 0
 alco: 0
 availability: 4
+availability_new: 5
 related:
   - "[[Fanta Shokata Zero Sugar|Fanta Shokata Zero Sugar]]"
   - "[[Садочок яблуко-виноград|Садочок яблуко-виноград]]"
@@ -33,7 +35,6 @@ tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-brodinnya-pasterizovaniy-gazovaniy-kvas-hlibniy-zhivogo-brodinnya-kvas-taras-flower-power-zi-smakom-kvitiv-buzini-ta-lemongrasu-zb-05l-ua-4820250943751
   - https://listex.info/uk/product/napiy-brodinnya-pasterizovaniy-gazovaniy-kvas-hlibniy-zhivogo-brodinnya-kvas-taras-flower-power-zi-smakom-kvitiv-buzini-ta-lemongrasu-pet-15l-ua-4820250943737
-availability_new: 5
 ---
 **Квас тарас flower power** зі смаком квітів бузини та лемонграсу. По смаку мене попереджали, що воно максимально незвичне/прокляте
 

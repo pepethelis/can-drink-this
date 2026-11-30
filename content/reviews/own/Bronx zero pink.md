@@ -29,10 +29,10 @@ volume:
 caffeine: 32
 alco: 0
 availability: 3
+availability_new: 3
 favorite: true
 tags:
   - package/bagpak
-availability_new: 3
 ---
 **Bronx zero pomegranate**. Офіційний смак - гранат
 

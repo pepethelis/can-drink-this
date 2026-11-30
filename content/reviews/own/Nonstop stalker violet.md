@@ -28,12 +28,12 @@ volume:
 caffeine: 32
 alco: 0
 availability: 1
+availability_new: 0
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/non-stop-stalker-munlayt-napiy-bezalkogolniy-energetichniy-silnogazovaniy-05l-ua-4820252122901
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-stalker-munlayt-025l-ua-4820252122895
-availability_new: 0
 ---
 **Nonstop stalker moonlight**, він же фіолетовий нонстоп сталкер. Офіційний смак - манго-груша
 

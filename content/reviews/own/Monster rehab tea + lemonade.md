@@ -38,10 +38,10 @@ alco: 0
 sponsor:
   - nastya
 availability: 3
+availability_new: 2
 favorite: true
 tags:
   - country/hungary
-availability_new: 2
 ---
 Чай-енергос **Monster rehab tea + lemonade (🇭🇺)**. Офіційний смак - чай і лимонад, а на сайті - "Brewed Tea and Lemonade"
 

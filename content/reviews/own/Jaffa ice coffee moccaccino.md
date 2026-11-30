@@ -25,6 +25,7 @@ volume:
 caffeine: 0
 alco: 0
 availability: 3.5
+availability_new: 3
 favorite:
 related:
   - "[[Jacobs ice presso latte]]"
@@ -35,7 +36,6 @@ related:
 tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-kavoviy-z-molokom-mokachino-jaffa-ice-coffee-tra-025l-ua-4820264290780
-availability_new: 3
 ---
 **Jaffa ice coffee moccaccino**. Офіційний смак - мокачіно
 

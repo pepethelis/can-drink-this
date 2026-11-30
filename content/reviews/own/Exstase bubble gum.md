@@ -28,11 +28,11 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 favorite:
 related:
 tags:
   - package/quality
-availability_new: 1
 ---
 **Exstase bubble gum**. Офіційний смак - бубблегум
 

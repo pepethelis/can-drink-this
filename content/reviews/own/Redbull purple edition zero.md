@@ -27,6 +27,7 @@ alco: 0
 sponsor:
   - makmed1337
 availability: 3
+availability_new: 2
 favorite:
 related:
   - "[[Monster ultra blue|Monster ultra blue]]"
@@ -35,7 +36,6 @@ related:
   - "[[Effect habibi berry|Effect habibi berry]]"
 tags:
   - package/ball
-availability_new: 2
 ---
 **Redbull purple edition zero**. Офіційний смак - асаї
 

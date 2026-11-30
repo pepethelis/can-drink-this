@@ -27,9 +27,9 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 tags:
   - package/bagpak
-availability_new: 1
 ---
 **Effect рожевий**, лімітка. Офіційний смак - habibi berry лол. Скоріше за все тут малина, виноград та чорна смородина
 

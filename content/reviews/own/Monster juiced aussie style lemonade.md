@@ -27,12 +27,12 @@ volume:
 caffeine: 32
 alco: 0
 availability: 4
+availability_new: 4
 tags:
   - package/bagpak
   - package/ag
 listexUrls:
   - https://listex.info/product/500-can-x12-monster-aussie-lemonade-ua-ua-5061013949767
-availability_new: 4
 ---
 **Monster juiced aussie style lemonade**, він же монстер з рибами
 

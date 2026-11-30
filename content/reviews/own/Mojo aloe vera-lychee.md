@@ -29,8 +29,8 @@ volume:
 caffeine: 0
 alco: 0
 availability: 3
-favorite:
 availability_new: 3
+favorite:
 ---
 **Mojo aloe vera-lychee**. Офіційний смак - алое та лічі. Один з кількох нових смаків, що з'явилися у моджо після оновлення лінійки 
 

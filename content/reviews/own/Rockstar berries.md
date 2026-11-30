@@ -30,6 +30,7 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 related:
   - "[[content/reviews/own/Воля синя|Воля синя]]"
   - "[[content/reviews/own/Hell goji berry|Hell goji berry]]"
@@ -37,7 +38,6 @@ related:
 tags:
   - package/amp
   - country/germany
-availability_new: 1
 ---
 **Rockstar energy, синій**. Офіційний смак - blueberry, pomegranate, acai
 

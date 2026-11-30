@@ -29,6 +29,7 @@ volume:
 caffeine: 35
 alco: 0
 availability: 3
+availability_new: 3
 favorite:
 related:
   - "[[Monster black|Monster black]]"
@@ -36,7 +37,6 @@ related:
   - "[[content/reviews/friendly/Sanb_s/Pulls заряд помсти|Pulls заряд помсти]]"
 tags:
   - package/canpack
-availability_new: 3
 ---
 **Pulls заряд помсти**. Офіційний смак - барбарис, гуарани та фрутміксу (єбуче тутті-фрутті😭)
 

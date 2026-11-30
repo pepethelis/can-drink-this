@@ -27,6 +27,7 @@ volume:
 caffeine: 0
 alco: 5
 availability: 4
+availability_new: 4
 favorite:
 related:
   - "[[Pangaia mango blossom|Pangaia mango blossom]]"
@@ -35,7 +36,6 @@ related:
 tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-serednogazovaniy-nemiroff-pangaia-bergamot-mint-blyashana-banka-033-l-ua-4820291040457
-availability_new: 4
 ---
 **Pangaia bergamot&mint**. Офіційний смак - бергамот-мʼята
 

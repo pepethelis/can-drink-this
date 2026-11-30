@@ -28,6 +28,7 @@ volume:
 caffeine: 0
 alco: 4.4
 availability: 3.5
+availability_new: 3
 favorite:
 related:
   - "[[Garage mandarin|Garage mandarin]]"
@@ -37,7 +38,6 @@ related:
   - "[[Garage hardcore pomegranate fizz]]"
 listexUrls:
   - https://listex.info/uk/product/pivo-mikes-ananas-043l-spl-ua-4820034927373
-availability_new: 3
 ---
 **Mike’s hard drink pineapple**. Офіційний смак - ананас
 

@@ -29,10 +29,10 @@ volume:
 caffeine: 0
 alco: 2.5
 availability: 3
+availability_new: 2
 favorite:
 tags:
   - package/ball
-availability_new: 2
 ---
 Радлер **Schöfferhofer passion fruit**. Офіційний смак - маракуйя
 

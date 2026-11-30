@@ -26,11 +26,11 @@ volume:
 caffeine: 15
 alco: 0
 availability: 3
+availability_new: 2
 favorite:
 tags:
 listexUrls:
   - https://listex.info/uk/product/energetichniy-napiy-black-ua-5900552075769
-availability_new: 2
 ---
 **Frugo Wild Punch Black**. Офіційний смак - draginfruit & chilli
 

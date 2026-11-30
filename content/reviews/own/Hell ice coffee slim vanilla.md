@@ -26,8 +26,8 @@ volume:
 caffeine: 40
 alco: 0
 availability: 3.5
-favorite:
 availability_new: 3
+favorite:
 ---
 **Hell ice coffee slim vanilla**. Офіційний смак - кава з ваніллю
 

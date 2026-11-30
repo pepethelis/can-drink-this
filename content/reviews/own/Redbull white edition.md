@@ -29,6 +29,7 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 2
 favorite:
 related:
   - "[[Exstase blueberry coconut|Exstase blueberry coconut]]"
@@ -37,7 +38,6 @@ tags:
   - country/france
 listexUrls:
   - https://listex.info/uk/product/napitok-energeticheskiy-redbull-vkus-kokos-zhb-025l-ua-90435195
-availability_new: 2
 ---
 **Redbull white edition**. Офіційний смак - кокос-асаї
 

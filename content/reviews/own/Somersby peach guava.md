@@ -29,6 +29,7 @@ volume:
 caffeine: 0
 alco: 5.7
 availability: 4
+availability_new: 4
 favorite:
 related:
   - "[[Gosser natur radler|Gosser natur radler]]"
@@ -37,7 +38,6 @@ related:
   - "[[Happy Joe dry apple cider|Happy Joe dry apple cider]]"
 listexUrls:
   - https://listex.info/uk/product/somersby-sidr-z-grushevim-sokom-ban-05l-ua-4820250944840
-availability_new: 4
 ---
 **Somersby**. Офіційний смак - персик-гуава
 

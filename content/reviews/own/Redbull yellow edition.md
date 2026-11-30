@@ -26,11 +26,11 @@ volume:
 caffeine: 32
 alco: 0
 availability: 5
+availability_new: 4
 tags:
   - package/ball
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-red-bull-the-summer-edition-025l-ua-9002490228491
-availability_new: 4
 ---
 **Redbull yellow edition**, тобто жовтий редбул. Офіційний смак - тропічний. В деяких країнах це його офіційна назва
 

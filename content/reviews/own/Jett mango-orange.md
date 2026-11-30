@@ -30,10 +30,10 @@ volume:
 caffeine: 30
 alco: 0
 availability: 3
+availability_new: 3
 favorite:
 related:
   - "[[Shake zero orange crush|Shake zero orange crush]]"
-availability_new: 3
 listexUrls:
   - https://listex.info/uk/product/energetichniy-bezalkogolniy-napiy-dzhett-zi-smakom-mango-ta-apelsina-jett-banka-033l-ua-4820002713601
 ---

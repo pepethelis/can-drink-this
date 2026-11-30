@@ -27,6 +27,7 @@ volume:
 caffeine: 32
 alco: 0
 availability: 4
+availability_new: 5
 favorite: true
 related:
   - "[[content/reviews/own/Burn white gummy bear|Burn white gummy bear]]"
@@ -36,7 +37,6 @@ tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-unicorn-05-zb-ua-4820250943904
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-unicorn-033-zb-ua-4820250943928
-availability_new: 5
 ---
 **Battery unicorn**, енергосік від карсберг. Офіційний смак - цукрова вата, неофіційний - каєфний
 

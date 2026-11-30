@@ -28,10 +28,10 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 tags:
   - package/amp
   - country/germany
-availability_new: 1
 ---
 **The Real Cola by BOOSTER**. Офіційний смак - кола
 

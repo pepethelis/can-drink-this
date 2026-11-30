@@ -25,9 +25,9 @@ volume:
 caffeine: 0
 alco: 0
 availability: 2
+availability_new: 1
 tags:
   - country/poland
-availability_new: 1
 ---
 **LOMZA Radler зі смаком яблука та вишні**
 

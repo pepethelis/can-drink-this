@@ -27,12 +27,12 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 favorite:
 tags:
   - package/amp
   - country/france
 telegram_format: html
-availability_new: 1
 ---
 **Maison perrier energize mure**. Офіційний смак - mure/чорниця
 

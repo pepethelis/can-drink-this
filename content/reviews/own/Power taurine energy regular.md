@@ -31,11 +31,11 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 favorite:
 tags:
   - package/crown
   - country/france
-availability_new: 1
 ---
 **Power taurine energy regular**. Офіційний смак - regular, тому очікуємо класичний
 

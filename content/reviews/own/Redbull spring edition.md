@@ -29,9 +29,9 @@ alco: 0
 sponsor:
   - makmed1337
 availability: 3
+availability_new: 2
 favorite: true
 tags:
-availability_new: 2
 ---
 **Redbull wisnia sakura**. Офіційний смак - плоди сакури
 

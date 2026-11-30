@@ -29,9 +29,9 @@ alco: 0
 sponsor:
   - verfolomei
 availability: 3
+availability_new: 2
 favorite:
 tags:
-availability_new: 2
 ---
 **Monster ultra strawberry dreams**. Офіційний смак - полуниця
 

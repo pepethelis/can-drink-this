@@ -27,10 +27,10 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 2
 tags:
   - package/ball
   - country/germany
-availability_new: 2
 ---
 **Organics by redbull - easy lemon**
 

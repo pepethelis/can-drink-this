@@ -29,6 +29,7 @@ alco: 0
 sponsor:
   - ritual_huitual
 availability: 3
+availability_new: 3
 favorite:
 related:
   - "[[content/reviews/own/Hell strawberry-banana|Hell strawberry-banana]]"
@@ -37,7 +38,6 @@ related:
 tags:
   - country/poland
   - package/amp
-availability_new: 3
 ---
 **Komodo wild strawberry**. Офіційний смак - суниця
 

@@ -24,10 +24,10 @@ volume:
 caffeine: 30
 alco: 0
 availability: 3
+availability_new: 2
 favorite:
 tags:
   - package/bagpak
-availability_new: 2
 ---
 **Monster ultra fiesta mango**. Офіційний смак - манго. Про смак зазначено і на банці, і на сайті
 

@@ -26,13 +26,13 @@ volume:
 caffeine: 32
 alco: 0
 availability: 5
+availability_new: 5
 related:
 tags:
   - package/ball
-telegram_format: html
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-red-bull-025l-ua-9002490100070
-availability_new: 5
+telegram_format: html
 ---
 **Redbull classic**. Офіційний смак не вказано, але ми розуміємо, що класичний
 

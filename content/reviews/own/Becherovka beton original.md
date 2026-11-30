@@ -30,8 +30,8 @@ alco: 4.5
 sponsor:
   - olexander
 availability:
-favorite:
 availability_new:
+favorite:
 ---
 **Becherovka beton original**. Офіційний смак - тонік
 

@@ -28,6 +28,7 @@ volume:
 caffeine: 30
 alco: 8.5
 availability: 4
+availability_new: 3
 favorite:
 related:
   - "[[Revo gray]]"
@@ -40,7 +41,6 @@ related:
 tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-energetichniy-silnogazovaniy-bummer-bummer-tm-bummer-05-l-ua-4820271512554
-availability_new: 3
 ---
 Алко-енержи **Bummer**. Офіційний смак не вказано, але ми знаємо, що там типу рево має бути
 

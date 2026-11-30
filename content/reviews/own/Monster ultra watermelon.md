@@ -26,11 +26,11 @@ volume:
 caffeine: 30
 alco: 0
 availability: 3
+availability_new: 2
 related:
 tags:
   - package/ball
   - country/romania
-availability_new: 2
 ---
 **Monster ultra watermelon**. Офіційний смак кавун мб))
 Запах легкий солодкий, ніби хімозно-желейнний. [[content/reviews/own/Nonstop zoom|Nonstop zoom]] більш базовано кавунячий, більш приземлений і не такий карамельний. Монстр не для щоденного вжитку, а чисто цукерочка. Тут кому що подобається. Особисто мені обидва ці запахи норм, але вони різні між собою й загалом не автентичні

@@ -30,12 +30,12 @@ volume:
 caffeine: 31
 alco: 0
 availability: 4
+availability_new: 5
 favorite: true
 tags:
   - package/bagpak
 listexUrls:
   - https://listex.info/product/napiy-energetichniy-bezalkogolniy-silnogazovaniy-monster-energy-the-doctor-zb-500ml-ua-5060947547193
-availability_new: 5
 ---
 **Monster Energy The Doctor**. Офіційно смак на банці не вказаний, але на сайті відмічено смак - терпкий, освіжаючий, цитрусовий
 

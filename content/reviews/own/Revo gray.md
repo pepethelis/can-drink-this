@@ -28,11 +28,11 @@ volume:
 caffeine: 30
 alco: 8.5
 availability: 5
+availability_new: 5
 tags:
   - package/bagpak
 listexUrls:
   - https://listex.info/uk/product/nap-slalk-revo-energeticheskiy-85-zhb-05l
-availability_new: 5
 ---
 **Revo, також відоме як рево сіре**
 

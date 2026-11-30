@@ -3,7 +3,7 @@ aliases:
   - Borjomi energia apple-feijoa
   - Borjomi energia green
 summary:
-status: prebuild
+status: to create
 externalUrl:
 publishedAt:
 cover: "[[default.png]]"
@@ -28,11 +28,11 @@ volume:
 caffeine: 30
 alco: 0
 availability: 3.5
+availability_new: 3
 favorite:
 tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-ba-energiya-vid-borzhomi-024-l-zhb-zi-smakom-yabluka-ta-feyhoa-gaz-sok-h-12-pl-ua-4860019003722
-availability_new: 3
 ---
 **Borjomi energia apple-feijoa**. Офіційний смак - яблоко-фейхоа
 

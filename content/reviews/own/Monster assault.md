@@ -30,10 +30,10 @@ alco: 0
 sponsor:
   - gdgood
 availability: 3
+availability_new: 2
 tags:
   - package/canpack
   - country/germany
-availability_new: 2
 ---
 **Monster Energy Assault**
 

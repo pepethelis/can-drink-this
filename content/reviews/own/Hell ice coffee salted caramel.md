@@ -25,8 +25,8 @@ volume:
 caffeine: 40
 alco: 0
 availability: 3
-favorite:
 availability_new: 3
+favorite:
 ---
 **Hell ice coffee salted caramel**. Офіційний смак - кава солона карамель
 

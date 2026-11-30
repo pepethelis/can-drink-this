@@ -29,12 +29,12 @@ volume:
 caffeine: 30
 alco: 0
 availability: 4
+availability_new: 3
 tags:
   - package/quality
-telegram_format: html
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-peach-lemon-500-ml-ua-5999571051878
-availability_new: 3
+telegram_format: html
 ---
 **Hell peach-lemon**, персиковий хелл
 

@@ -29,10 +29,10 @@ volume:
 caffeine: 32
 alco: 0
 availability: 3
+availability_new: 2
 tags:
   - package/canpack
   - country/poland
-availability_new: 2
 ---
 **Monster ultra fantasy ruby red**. Офіційний смак на банці не вказано, але на сайті - "Fresh Pink Pamplemousse", тобто помело або грейпфрут, тобто черговий цитрус
 

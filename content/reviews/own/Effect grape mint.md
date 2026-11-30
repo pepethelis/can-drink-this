@@ -27,10 +27,10 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 favorite: true
 tags:
   - package/bagpak
-availability_new: 1
 ---
 **Effect блактитно-фіолетовий**, лімітка. Офіційний смак - виноград-мʼята
 

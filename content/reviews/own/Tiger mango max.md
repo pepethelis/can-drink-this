@@ -28,10 +28,10 @@ volume:
 caffeine: 48
 alco: 0
 availability: 3
+availability_new: 3
 favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-tiger-max-mango-balk-gazovaniy-ua-5900334015211
-availability_new: 3
 ---
 **Tiger mango max**. Офіційний смак - манго
 

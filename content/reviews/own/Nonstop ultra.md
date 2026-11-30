@@ -27,11 +27,11 @@ volume:
 caffeine: 32
 alco: 0
 availability: 1
+availability_new: 0
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-ultra-ua-4820097899952
-availability_new: 0
 ---
 **Nonstop ultra**, більш відомий як помаранчевий нонстоп
 

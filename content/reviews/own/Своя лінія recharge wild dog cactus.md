@@ -23,9 +23,9 @@ volume:
 caffeine: 30
 alco: 0
 availability: 4
+availability_new: 4
 favorite: true
 tags:
-availability_new: 4
 ---
 **Wild dog cactus**. Офіційний смак - кактус
 

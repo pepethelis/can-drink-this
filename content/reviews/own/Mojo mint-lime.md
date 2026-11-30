@@ -32,12 +32,12 @@ volume:
 caffeine: 0
 alco: 0
 availability: 5
+availability_new: 4
 favorite:
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-sokovmisniy-silnogazovaniy-smak-myata-laym-tm-modzho-033-l-ua-4820252123199
-availability_new: 4
 ---
 **Mojo mint-lime**. Офіційний смак - м'ята та лайм
 

@@ -25,6 +25,7 @@ volume:
 caffeine: 0
 alco: 2.5
 availability: 2
+availability_new: 2
 related:
   - "[[Львівське радлер лимон|Львівське радлер лимон]]"
   - "[[Львівське радлер яблуко|Львівське радлер яблуко]]"
@@ -34,7 +35,6 @@ related:
   - "[[Gosser natur radler|Gosser natur radler]]"
 tags:
   - package/ball
-availability_new: 2
 ---
 Радлер **Schofferhofer Wild Cherry**
 

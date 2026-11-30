@@ -30,9 +30,9 @@ volume:
 caffeine: 0
 alco: 0
 availability: 4
+availability_new: 4
 favorite:
 tags:
-availability_new: 4
 ---
 **Borjomi limonati citrus**. Офіційний смак - цитрус (або лимонний судячи з дизайну)
 

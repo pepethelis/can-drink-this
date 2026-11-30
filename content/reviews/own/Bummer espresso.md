@@ -26,12 +26,12 @@ volume:
 caffeine: 15
 alco: 7
 availability: 4
+availability_new: 3
 favorite:
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-energetichniy-silnogazovaniy-bummer-espreso-tm-bummer-033-l-zhb-ua-4820271512844
-availability_new: 3
 ---
 Кавовий алко-енержи **Bummer espresso**. Офіційний смак - еспресо
 

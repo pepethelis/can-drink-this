@@ -28,6 +28,7 @@ volume:
 caffeine: 0
 alco: 4
 availability: 4
+availability_new: 4
 related:
   - "[[Gardenz cola]]"
   - "[[Львівське радлер яблуко]]"
@@ -39,7 +40,6 @@ tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/pivo-specialne-chernigivske-bile-fruter-kapuoranzh-zi-smakom-kavi-ta-apelsinu-ua-4820034927717
-availability_new: 4
 ---
 Радлер **Чернігівське біле fruter**. Офіційний смак - капуоранж/кава-апельсин/джміль
 

@@ -28,9 +28,9 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 1
 tags:
   - package/ball
-availability_new: 1
 ---
 **Crazy wolf зелений**. Офіційний смак - женьшень, гуарана
 

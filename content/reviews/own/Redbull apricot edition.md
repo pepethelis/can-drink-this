@@ -29,13 +29,13 @@ alco: 0
 sponsor:
   - gdgood
 availability: 2
+availability_new: 2
 favorite:
 related:
   - "[[Effect strawberry apricot|Effect strawberry apricot]]"
 tags:
   - package/ball
   - country/france
-availability_new: 2
 ---
 **Redbull apricot edition**. Офіційний смак - абрикос-полуниця
 

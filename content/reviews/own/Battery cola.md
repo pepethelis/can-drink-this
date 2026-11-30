@@ -28,11 +28,11 @@ volume:
 caffeine: 32
 alco: 0
 availability: 3
+availability_new: 3
 tags:
   - package/canpack
 listexUrls:
   - https://listex.info/uk/product/napiy-energetichniy-battery-taste-cola-05l-zb-ua-4820250944628
-availability_new: 3
 ---
 **Battery cola**. Офіційний смак - кола
 

@@ -29,11 +29,11 @@ volume:
 caffeine: 0
 alco: 0
 availability: 4
+availability_new: 4
 tags:
   - package/amp
 listexUrls:
   - https://listex.info/uk/product/napiy-drpepper-cherry-gazovaniy-033l-h12
-availability_new: 4
 ---
 **Dr pepper cherry**. Офіційний смак - вишня
 
