@@ -24,8 +24,8 @@ volume:
 caffeine: 0
 alco: 0
 availability: 3.5
-availability_new: 3
 favorite:
+availability_new: 3
 ---
 **Otaka комбуча**. Офіційний смак - стиглий персик
 

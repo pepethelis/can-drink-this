@@ -5,6 +5,7 @@ summary:
 status: published
 externalUrl: https://t.me/kallection/40242
 publishedAt: 2026-11-21
+updatedAt: 2026-11-21
 createdAt: 2026-11-01
 cover: "[[IMG_9420.jpeg]]"
 types:
@@ -36,7 +37,6 @@ tags:
   - country/germany
 availability_new: 2
 telegram_format: html
-updatedAt: 2026-11-21
 ---
 **Redbull winter edition**. Офіційний смак - яблуко фуджі і імбир
 

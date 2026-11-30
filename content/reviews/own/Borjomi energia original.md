@@ -25,13 +25,13 @@ volume:
   - "0.24"
 caffeine: 30
 alco: 0
+sponsor:
+  - olexander
 availability: 3.5
 favorite:
 availability_new: 3
 listexUrls:
   - https://listex.info/uk/product/napiy-ba-energiya-vid-borzhomi-024-l-zhb-originalniy-gazsok-h-12-pl-ua-4860019003623
-sponsor:
-  - olexander
 telegram_format: html
 ---
 **Borjomi energia original**. Офіційний смак - тутті-фрутті

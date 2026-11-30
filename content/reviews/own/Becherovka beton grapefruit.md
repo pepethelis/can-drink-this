@@ -2,7 +2,7 @@
 aliases:
   - Becherovka beton grapefruit
 summary:
-status: to enrich
+status: to publish
 externalUrl:
 publishedAt:
 createdAt: 2026-11-22
@@ -28,11 +28,11 @@ volume:
   - "0.25"
 caffeine: 0
 alco: 4.5
-availability:
-availability_new:
-favorite:
 sponsor:
   - olexander
+availability:
+favorite:
+availability_new:
 ---
 **Becherovka beton grapefruit**. Офіційний смак - тонік та грейпфрутовий лимонад
 
@@ -45,7 +45,7 @@ sponsor:
 З нового: тодалося трішки цитрусового вайбу. Тобто формально все дійсно так: бехеровка з тоніком і грейпфрутом. Все чесно і ніхто не наєбав
 
 
-==Дизайн==
+Дизайн тут достатньо експресивний і доволі якісний як на мене. Хз що тут ще сказати - дизайн добрий та самобутній. Щось схожого я і не згадаю ні в кого. Єдине що, то на зворотній стороні могли б і не додавати контур бокала, в який намагалися вписати текст. Зазвичай це не [[content/reviews/own/Cheat code ultra|надто добре закінчується]]
 
 Кольорове кодування в лінійці наявне, банки відрізняються по кольору. Наразі відомо про зелену та помаранчеву
 

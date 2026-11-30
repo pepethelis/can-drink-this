@@ -28,8 +28,8 @@ volume:
 caffeine: 30
 alco: 0
 availability: 4
-availability_new: 3
 favorite:
+availability_new: 3
 ---
 **Best shot original**. Офіційний смак не вказано
 

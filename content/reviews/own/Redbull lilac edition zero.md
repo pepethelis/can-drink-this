@@ -5,6 +5,7 @@ summary:
 status: to publish
 externalUrl:
 publishedAt:
+createdAt: 2026-11-08
 cover: "[[IMG_9674.jpeg]]"
 types:
   - energy
@@ -31,7 +32,6 @@ favorite:
 tags:
   - package/ball
 availability_new: 2
-createdAt: 2026-11-08
 ---
 **Redbull lilac edition zero**. Офіційний смак - рожевий грейпфрут і трав
 
