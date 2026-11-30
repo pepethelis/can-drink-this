@@ -44,6 +44,9 @@ views:
     filters:
       and:
         - status == "to enrich"
+    order:
+      - file.name
+      - createdAt
   - type: table
     name: Needs update
     filters:
