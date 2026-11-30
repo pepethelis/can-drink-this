@@ -18,7 +18,9 @@ sweeteners:
   - glucose
 container:
   - can
-fizz:
+gas:
+  - co2
+  - n2
 canManufacturer:
   - amp
 primaryColors:
@@ -33,7 +35,6 @@ availability: 3
 availability_new: 2
 tags:
   - country/usa
-  - gas/n2o
 ---
 **Monster nitro cosmic peach**, він же помаранчевий нітро. Офіційний смак - персик
 

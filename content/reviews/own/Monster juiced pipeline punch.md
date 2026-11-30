@@ -26,7 +26,8 @@ sweeteners:
   - sucralose
 container:
   - can
-fizz: "yes"
+gas:
+  - co2
 canManufacturer:
   - amp
 primaryColors:

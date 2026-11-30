@@ -23,7 +23,8 @@ sweeteners:
   - juice/coconut water
 container:
   - can
-fizz: none
+gas:
+  - none
 canManufacturer:
   - canpack
 primaryColors:

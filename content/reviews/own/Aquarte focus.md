@@ -16,7 +16,8 @@ sweeteners:
   - fructose
 container:
   - plastic
-fizz: none
+gas:
+  - none
 primaryColors:
   - green
 manufacturer: vitmark

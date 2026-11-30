@@ -20,7 +20,7 @@ sweeteners:
   - acesulfame
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - crown
 primaryColors:

@@ -20,7 +20,8 @@ sweeteners:
   - juice/mango
 container:
   - can
-fizz: medium
+gas:
+  - co2
 canManufacturer:
   - quality
 primaryColors:

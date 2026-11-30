@@ -17,7 +17,7 @@ sweeteners:
   - sugar
 container:
   - can
-fizz:
+gas:
 canManufacturer:
 primaryColors:
   - red

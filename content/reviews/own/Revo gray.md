@@ -19,7 +19,8 @@ sweeteners:
   - juice/multifruit
 container:
   - can
-fizz: strong
+gas:
+  - co2
 canManufacturer:
   - bagpak
 primaryColors:

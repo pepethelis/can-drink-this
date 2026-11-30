@@ -20,7 +20,8 @@ sweeteners:
   - cyclamate
 container:
   - plastic
-fizz: strong
+gas:
+  - co2
 primaryColors:
   - blue
 manufacturer: coca cola

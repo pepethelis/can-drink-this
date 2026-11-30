@@ -17,7 +17,8 @@ sweeteners:
   - sugar
 container:
   - can
-fizz: light
+gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

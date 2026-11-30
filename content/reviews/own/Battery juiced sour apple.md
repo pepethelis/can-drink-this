@@ -19,7 +19,8 @@ sweeteners:
   - juice/apple
 container:
   - can
-fizz: medium
+gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

@@ -83,12 +83,11 @@ postedAt: [Date]
 favorite: [true/false]
 container: [Volume, e.g., "0.5L"]
 sweeteners: [List of sweetening agents]
-fizz: [none | yes | light | medium | strong]
+gas: [List: none | co2 | n2]
 canManufacturer: [List, e.g. canpack, ball, amp, bagpak, quality, crown]
 ```
 
-- `fizz` — carbonation as stated in the product name / on the label, never from subjective impressions: `none` (негазований), `light` / `medium` / `strong` (слабо- / середньо- / сильногазований), `"yes"` (газований, level not stated; keep the quotes — unquoted yes is a boolean in YAML 1.1). Leave the field empty when nothing is known; never write `none` for "unknown".
-- Non-CO₂ gas is marked with a tag, e.g. `gas/n2o` (Monster Nitro). CO₂ is the default and is not tagged.
+- `gas` — which gases the drink is saturated with, as stated in the product name / on the label (never from subjective impressions): `co2` (газований / carbonated / вуглецю двоокис), `n2` (nitrogenated, e.g. Monster Nitro has both `co2` and `n2`), `none` (негазований). Carbonation levels (слабо- / середньо- / сильногазований) are not recorded. Leave the field empty when nothing is known; never write `none` for "unknown". Add `n2o` only if the label lists nitrous oxide / E942.
 - `canManufacturer` — list, because different batches/markets may use different can makers. AG and AMP are the same company (Ardagh Metal Packaging) → use `amp`. Only for cans; leave empty when the maker is not marked on the can.
 - `listexUrls` — links to the same product on listex.info, including other packaging and volumes (e.g. a 0.5 l can review may also link the 1.5 l PET bottle). Do not link a different line of the same brand (e.g. regular vs premium water) or a different recipe (e.g. with/without sweeteners).
 

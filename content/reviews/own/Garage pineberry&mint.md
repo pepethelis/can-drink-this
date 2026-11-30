@@ -17,7 +17,7 @@ sweeteners:
 container:
   - can
   - glass
-fizz:
+gas:
 canManufacturer:
 primaryColors:
   - pink

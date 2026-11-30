@@ -16,7 +16,7 @@ sweeteners:
   - juice/lemon
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - ball
 primaryColors:

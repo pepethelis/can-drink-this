@@ -19,7 +19,8 @@ sweeteners:
   - sucralose
 container:
   - can
-fizz: strong
+gas:
+  - co2
 canManufacturer:
   - bagpak
   - amp

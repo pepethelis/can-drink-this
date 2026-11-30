@@ -18,7 +18,8 @@ sweeteners:
   - juice/mango
 container:
   - plastic
-fizz: none
+gas:
+  - none
 primaryColors:
 manufacturer: ТОВ "Ізумруд ЛТД"
 volume:

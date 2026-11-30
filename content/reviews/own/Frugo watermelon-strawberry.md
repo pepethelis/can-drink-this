@@ -19,7 +19,8 @@ sweeteners:
   - aspartame
 container:
   - can
-fizz: "yes"
+gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

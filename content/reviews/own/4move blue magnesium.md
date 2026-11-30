@@ -16,7 +16,7 @@ sweeteners:
   - acesulfame
 container:
   - can
-fizz:
+gas:
 canManufacturer:
 primaryColors:
   - blue

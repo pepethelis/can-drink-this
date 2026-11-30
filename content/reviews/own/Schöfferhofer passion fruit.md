@@ -19,7 +19,7 @@ sweeteners:
   - juice/passion fruit
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - ball
 primaryColors:

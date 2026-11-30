@@ -18,7 +18,8 @@ sweeteners:
   - stevia
 container:
   - can
-fizz: none
+gas:
+  - none
 canManufacturer:
   - amp
 manufacturer: Arizona Europe Cooperatief

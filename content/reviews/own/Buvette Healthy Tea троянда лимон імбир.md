@@ -17,7 +17,8 @@ sweeteners:
   - sugar
 container:
   - plastic
-fizz: none
+gas:
+  - none
 primaryColors:
   - pink
 manufacturer: buvette

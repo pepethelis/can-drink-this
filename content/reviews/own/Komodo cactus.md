@@ -19,7 +19,7 @@ sweeteners:
   - juice/lime
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - bagpak
 primaryColors:

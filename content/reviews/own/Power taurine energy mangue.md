@@ -17,7 +17,7 @@ sweeteners:
   - sucralose
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - crown
 primaryColors:

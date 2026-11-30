@@ -18,7 +18,8 @@ sweeteners:
 container:
   - can
   - plastic
-fizz: "yes"
+gas:
+  - co2
 canManufacturer:
 primaryColors:
   - white

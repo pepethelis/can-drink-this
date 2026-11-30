@@ -20,7 +20,8 @@ sweeteners:
   - juice/lemon
 container:
   - plastic
-fizz: none
+gas:
+  - none
 manufacturer: buvette
 volume:
   - "0.5"

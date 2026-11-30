@@ -16,7 +16,8 @@ sweeteners:
   - none
 container:
   - tetrapak
-fizz: none
+gas:
+  - none
 primaryColors:
   - brown
 manufacturer: vitmark

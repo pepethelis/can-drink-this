@@ -16,7 +16,7 @@ sweeteners:
   - juice
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - canpack
 primaryColors:

@@ -21,7 +21,8 @@ sweeteners:
   - stevia
 container:
   - can
-fizz: none
+gas:
+  - none
 canManufacturer:
   - amp
 primaryColors:

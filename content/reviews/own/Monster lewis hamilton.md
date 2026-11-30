@@ -20,7 +20,8 @@ sweeteners:
   - acesulfame
 container:
   - can
-fizz: strong
+gas:
+  - co2
 canManufacturer:
   - canpack
   - ball

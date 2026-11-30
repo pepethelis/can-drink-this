@@ -19,7 +19,7 @@ sweeteners:
   - juice/apple
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - crown
 primaryColors:

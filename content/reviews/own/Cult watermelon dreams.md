@@ -18,7 +18,8 @@ sweeteners:
   - juice/blackcurrant
 container:
   - can
-fizz: "yes"
+gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

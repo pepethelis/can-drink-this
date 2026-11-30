@@ -17,7 +17,8 @@ sweeteners:
 container:
   - can
   - plastic
-fizz: strong
+gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

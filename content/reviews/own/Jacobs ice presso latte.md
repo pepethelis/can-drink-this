@@ -15,7 +15,8 @@ sweeteners:
   - sugar
 container:
   - can
-fizz: none
+gas:
+  - none
 canManufacturer:
   - amp
 primaryColors:

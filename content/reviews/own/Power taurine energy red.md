@@ -18,7 +18,7 @@ sweeteners:
   - stevia
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - amp
 primaryColors:

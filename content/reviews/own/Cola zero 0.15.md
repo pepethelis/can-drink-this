@@ -21,7 +21,8 @@ container:
   - can
   - plastic
   - glass
-fizz: strong
+gas:
+  - co2
 canManufacturer:
   - amp
 primaryColors:

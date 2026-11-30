@@ -26,7 +26,8 @@ sweeteners:
   - juice/papaya
 container:
   - can
-fizz: strong
+gas:
+  - co2
 canManufacturer:
   - amp
 primaryColors:

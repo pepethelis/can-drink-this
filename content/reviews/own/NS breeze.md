@@ -18,7 +18,7 @@ sweeteners:
   - sucralose
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - arnest
 primaryColors:

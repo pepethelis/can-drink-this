@@ -15,7 +15,8 @@ sweeteners:
   - none
 container:
   - plastic
-fizz: light
+gas:
+  - co2
 manufacturer: buvette
 volume:
   - "0.5"

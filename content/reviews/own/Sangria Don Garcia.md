@@ -16,7 +16,7 @@ sweeteners:
   - sugar
 container:
   - plastic
-fizz:
+gas:
 primaryColors:
   - red
   - black

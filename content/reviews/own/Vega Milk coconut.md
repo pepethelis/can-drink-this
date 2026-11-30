@@ -17,7 +17,8 @@ sweeteners:
   - none
 container:
   - tetrapak
-fizz: none
+gas:
+  - none
 primaryColors:
   - blue
   - white

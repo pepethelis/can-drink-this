@@ -19,7 +19,7 @@ sweeteners:
   - acesulfame
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - amp
 primaryColors:

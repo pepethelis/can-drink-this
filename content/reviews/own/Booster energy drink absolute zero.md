@@ -16,7 +16,7 @@ sweeteners:
   - aspartame
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - amp
 primaryColors:

@@ -16,7 +16,8 @@ sweeteners:
   - glucose
 container:
   - can
-fizz: medium
+gas:
+  - co2
 canManufacturer:
   - ball
 primaryColors:

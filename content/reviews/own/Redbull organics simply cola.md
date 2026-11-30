@@ -17,7 +17,7 @@ sweeteners:
   - syrup/sugar
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - ball
 primaryColors:

@@ -21,7 +21,7 @@ sweeteners:
   - sugar
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - cpcans
 primaryColors:

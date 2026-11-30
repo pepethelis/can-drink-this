@@ -23,7 +23,8 @@ sweeteners:
   - maltodextrin
 container:
   - can
-fizz: "yes"
+gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

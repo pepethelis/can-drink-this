@@ -17,7 +17,7 @@ sweeteners:
   - juice/multifruit
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - canpack
 manufacturer: new products

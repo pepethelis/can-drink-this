@@ -17,7 +17,7 @@ sweeteners:
   - none
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - canpack
 primaryColors:

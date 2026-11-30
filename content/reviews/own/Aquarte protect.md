@@ -17,7 +17,8 @@ sweeteners:
   - fructose
 container:
   - plastic
-fizz: none
+gas:
+  - none
 primaryColors:
   - orange
   - white

@@ -20,7 +20,8 @@ sweeteners:
   - sugar
 container:
   - can
-fizz: "yes"
+gas:
+  - co2
 canManufacturer:
   - quality
 primaryColors:

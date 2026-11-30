@@ -22,7 +22,8 @@ sweeteners:
   - juice/lemon
 container:
   - can
-fizz: strong
+gas:
+  - co2
 canManufacturer:
   - crown
 primaryColors:

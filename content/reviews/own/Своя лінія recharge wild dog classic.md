@@ -15,7 +15,7 @@ sweeteners:
   - sugar
 container:
   - plastic
-fizz:
+gas:
 primaryColors:
   - orange
 manufacturer: ОРЛАН

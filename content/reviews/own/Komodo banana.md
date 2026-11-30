@@ -18,7 +18,7 @@ sweeteners:
   - juice/banana
 container:
   - can
-fizz:
+gas:
 canManufacturer:
   - amp
 primaryColors:
