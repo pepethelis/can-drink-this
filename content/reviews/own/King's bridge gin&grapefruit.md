@@ -17,7 +17,7 @@ taste:
   - grapefruit
 sweeteners:
   - sugar
-  - juice
+  - juice/grapefruit
 container:
   - can
 primaryColors:

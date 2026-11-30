@@ -14,7 +14,6 @@ taste:
   - ORIGINAL
 sweeteners:
   - sugar
-  - inositol
 container:
   - can
 primaryColors:
@@ -59,7 +58,7 @@ tags:
 
 Вуглеводів 11г, з них цукрів 11г /100мл
 
-Підсолоджувач: цукор, інозитол👀
+Підсолоджувач: цукор
 
 Виробник бляшанки - bagpak
 

@@ -13,6 +13,9 @@ brand: arizona
 taste:
   - peach
 sweeteners:
+  - sugar
+  - juice/peach
+  - stevia
 container:
   - can
 manufacturer: Arizona Europe Cooperatief

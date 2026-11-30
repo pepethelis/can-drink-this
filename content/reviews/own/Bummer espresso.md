@@ -15,6 +15,7 @@ brand: bummer
 taste:
   - espresso
 sweeteners:
+  - syrup/glucose-fructose
 container:
   - can
 primaryColors:

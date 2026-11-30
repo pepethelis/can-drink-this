@@ -12,6 +12,7 @@ brand: cheat code
 taste:
   - CLASSIC
 sweeteners:
+  - sugar
 container:
   - can
 primaryColors:

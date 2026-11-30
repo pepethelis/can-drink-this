@@ -16,7 +16,8 @@ taste:
   - tutti-frutti
 sweeteners:
   - sugar
-  - juice
+  - juice/orange
+  - juice/mango
 container:
   - can
 primaryColors:

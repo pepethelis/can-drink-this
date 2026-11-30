@@ -18,7 +18,9 @@ taste:
 sweeteners:
   - sugar
   - syrup/glucose-fructose
-  - juice
+  - juice/apple
+  - juice/grape
+  - juice/lemon
 container:
   - can
 primaryColors:

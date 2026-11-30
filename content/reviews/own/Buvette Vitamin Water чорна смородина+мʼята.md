@@ -14,8 +14,9 @@ taste:
   - mint
 sweeteners:
   - sugar
-  - juice
-  - extract
+  - juice/apple
+  - juice/grape
+  - juice/lemon
 container:
   - plastic
 manufacturer: buvette
@@ -49,7 +50,7 @@ listexUrls:
 
 Вуглеводів 4,0г, з них цукрів 4,0г /100г
 
-Підсолоджувач: цукор, концентровані соки, екстракти
+Підсолоджувач: цукор, концентровані соки
 
 
 Не імпорт, вироблено у полтавській області

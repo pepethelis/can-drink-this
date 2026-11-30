@@ -13,7 +13,7 @@ brand: dr pepper
 taste:
   - blackberry
 sweeteners:
-  - syrup/corn
+  - syrup/glucose-fructose
 container:
   - can
 primaryColors:

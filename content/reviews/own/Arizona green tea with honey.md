@@ -17,7 +17,7 @@ sweeteners:
   - juice/peach
   - honey
   - juice/pear
-  - extract/stevia
+  - stevia
 container:
   - can
 primaryColors:

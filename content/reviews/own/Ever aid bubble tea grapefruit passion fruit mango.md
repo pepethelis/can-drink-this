@@ -19,7 +19,6 @@ sweeteners:
   - juice/grapefruit
   - juice/passion fruit
   - sugar
-  - extract/green tea
 container:
   - can
 primaryColors:

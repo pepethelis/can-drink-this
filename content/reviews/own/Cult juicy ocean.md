@@ -14,7 +14,7 @@ taste:
   - ORIGINAL
 sweeteners:
   - sugar
-  - dextrose
+  - glucose
   - sucralose
   - juice/grape
   - juice/mango

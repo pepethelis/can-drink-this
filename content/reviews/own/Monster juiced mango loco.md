@@ -16,7 +16,6 @@ sweeteners:
   - sugar
   - glucose
   - sucralose
-  - concentrate
   - juice/guava
   - juice/grape
   - juice/apricot

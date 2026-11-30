@@ -17,7 +17,7 @@ taste:
   - basil
 sweeteners:
   - sugar
-  - juice
+  - juice/lemon
 container:
   - can
 primaryColors:

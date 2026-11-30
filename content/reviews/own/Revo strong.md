@@ -15,6 +15,7 @@ brand: revo
 taste:
   - ORIGINAL
 sweeteners:
+  - sugar
 container:
   - can
 primaryColors:

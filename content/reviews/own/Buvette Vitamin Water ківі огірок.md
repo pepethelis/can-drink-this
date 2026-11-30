@@ -14,8 +14,9 @@ taste:
   - cucumber
 sweeteners:
   - sugar
-  - juice
-  - extract
+  - juice/apple
+  - juice/grape
+  - juice/lemon
 container:
   - plastic
 manufacturer: buvette
@@ -48,7 +49,7 @@ listexUrls:
 
 Вуглеводів 4г, з них цукрів 4г /100мл
 
-Підсолоджувач: цукор, концентровані соки, екстракти
+Підсолоджувач: цукор, концентровані соки
 
 
 Не імпорт, вироблено у полтавській області

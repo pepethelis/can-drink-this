@@ -17,7 +17,8 @@ taste:
   - cherry
 sweeteners:
   - sugar
-  - juice
+  - juice/apple
+  - juice/cherry
 container:
   - can
 primaryColors:

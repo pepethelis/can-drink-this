@@ -17,7 +17,7 @@ taste:
   - blueberry
 sweeteners:
   - sugar
-  - dextrose
+  - glucose
 container:
   - can
 primaryColors:

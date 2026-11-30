@@ -14,7 +14,7 @@ taste:
   - coffee
 sweeteners:
   - sugar
-  - juice
+  - juice/orange
 container:
   - plastic
 manufacturer: buvette

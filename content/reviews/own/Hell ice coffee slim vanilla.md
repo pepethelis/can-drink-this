@@ -16,6 +16,8 @@ taste:
   - coffee
 sweeteners:
   - dextrin/corn
+  - sucralose
+  - stevia
 container:
   - can
 primaryColors:

@@ -16,7 +16,7 @@ sweeteners:
   - sugar
   - juice/lemon
   - juice/lime
-  - juice/tangerine
+  - juice/mandarin
 container:
   - can
   - glass

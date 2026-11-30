@@ -14,7 +14,6 @@ taste:
   - barberry
 sweeteners:
   - sugar
-  - juice/black carrot
 container:
   - can
 manufacturer: new products
@@ -52,7 +51,7 @@ tags:
 
 Вуглеводів 9,1г, серед них цукрів 9г /100мл
 
-Підсолоджувач: цукор, сік концентрований чорної моркви
+Підсолоджувач: цукор
 
 
 Не імпорт, нью продуктс, черкащина

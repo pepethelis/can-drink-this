@@ -14,6 +14,7 @@ taste:
   - cherry
   - pomegranate
 sweeteners:
+  - none
 container:
   - can
 primaryColors:

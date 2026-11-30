@@ -16,7 +16,6 @@ taste:
 sweeteners:
   - sugar
   - juice/lime
-  - extract/grape
 container:
   - can
 primaryColors:
@@ -67,7 +66,7 @@ listexUrls:
 
 Вуглеводів 8,7г, серед них цукрів 8,5г /100мл
 
-Підсолоджувач: цукор, сік лайма, екстракт винограду
+Підсолоджувач: цукор, сік лайма
 
 🔻
 

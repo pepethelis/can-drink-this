@@ -15,7 +15,6 @@ taste:
   - orange
 sweeteners:
   - fructose
-  - extract/acerola
 container:
   - plastic
 primaryColors:

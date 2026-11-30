@@ -12,6 +12,7 @@ brand: buevette
 taste:
   - lemongrass
 sweeteners:
+  - sugar
 container:
 primaryColors:
 manufacturer:

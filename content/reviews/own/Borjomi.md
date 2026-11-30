@@ -14,6 +14,7 @@ brand: borjomi
 taste:
   - clear
 sweeteners:
+  - none
 container:
   - can
 primaryColors:

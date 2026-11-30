@@ -14,8 +14,8 @@ taste:
   - watermelon
 sweeteners:
   - sugar
-  - dextrose
-  - juice
+  - glucose
+  - juice/blackcurrant
 container:
   - can
 primaryColors:

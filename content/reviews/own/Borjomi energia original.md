@@ -15,6 +15,8 @@ taste:
   - tutti-frutti
   - ORIGINAL
 sweeteners:
+  - juice/apple
+  - juice/lemon
 container:
   - can
 primaryColors:

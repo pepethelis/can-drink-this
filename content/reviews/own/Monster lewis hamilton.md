@@ -15,10 +15,9 @@ taste:
   - peach
   - nectarine
 sweeteners:
-  - sugar
-  - syrup/glucose
+  - maltodextrin
   - sucralose
-  - erythritol
+  - acesulfame
 container:
   - can
 primaryColors:
@@ -66,7 +65,7 @@ listexUrls:
 
 Вуглеводів 0,8г, з них цукрів 0 /100мл
 
-Підсолоджувач: мальтодекстрин, сукралоза, ацесульфам калію, інозитол
+Підсолоджувач: мальтодекстрин, сукралоза, ацесульфам калію
 
 
 Імпорт з Бельгії, вся пляшка оформлена польською. Імпортер - фоззі, тобто сільпо

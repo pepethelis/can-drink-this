@@ -14,7 +14,7 @@ taste:
   - banana
   - oat
 sweeteners:
-  - extract/stevia
+  - stevia
 container:
   - tetrapak
 primaryColors:
