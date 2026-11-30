@@ -2,7 +2,7 @@
 aliases:
   - Tiger classic max
 summary:
-status: prebuild
+status: to create
 externalUrl:
 publishedAt:
 createdAt:
