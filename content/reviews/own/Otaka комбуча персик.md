@@ -1,4 +1,8 @@
 ---
+telegraph_page_url: https://telegra.ph/Otaka-kombucha-persik-11-30
+telegraph_page_path: Otaka-kombucha-persik-11-30
+---
+---
 aliases:
   - Otaka комбуча персик
 summary:
