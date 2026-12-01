@@ -5,17 +5,15 @@ summary: Тут є все (але здебільшого це для телег�
 publishedAt: 2025-12-20
 pinned: true
 ---
-Рубрика оглядів продовжує рости, і вже навіть переросла можливості минулого майстер-посту. Тому новий рік - кращий час зібрати новий
-Окрім того, з'явилася змога затестити однакові смаки, але з різних ринків/регіонів, тому біля назви буде позначка з регіоном
+Рубрика оглядів продовжує рости, і вже навіть переросла можливості двух минулих майстер-постів. Тому новий рік - кращий час для оновлень
 
-
-Хештеги:
+# Хештеги:
 #огляди - власне огляди
 #огляди_від_підписників - теж огляди, але від підписників
 #incident16 - тег для пов'язаного контенту. Раніше за цим тегом були огляди у старому міні-форматі
 
 
-Спонсори:
+# Спонсори:
 Хочу відмітити спонсорів оглядів. За 2025 додалося двоє. А зважаючи, що до того не було жодного, то колосальне це зростання. Отже, зустрічайте:
 - [@gdgood](https://t.me/dekanat_tef) - 10 рівень спонсора
 - [@makmed1337](https://t.me/ed_shitpost) - 6 рівень спонсора
@@ -25,8 +23,9 @@ pinned: true
 Рівень рахуємо за формулою `level = floor((sqrt(8 * S + 1) - 1) / 2)`, де S - кількість айтемів на огляд
 
 
-Дружні огляди:
-Маю цікаві огляди, які я сам навряд чи зроблю, а якщо і зроблю, то не скоро:
+# Дружні огляди:
+Маю цікаві огляди, які я сам навряд чи зроблю, а якщо і зроблю, то не скоро
+
 ***Сатана:***
 - [[Pitbull army|PITBULL ARMY]]
 - [[Своя лінія reCharge|Своя лінія reCharge]]
@@ -37,11 +36,13 @@ pinned: true
 - [[Cult bubble gum|Cult bubble gum]]
 - [[content/reviews/friendly/Sanb_s/Monster Lando Norris|Monster Lando Norris]]
 - [[Arizona energy watermelon|Arizona energy watermelon]]
+
 ***Super_skrulling:***
 - [[content/reviews/friendly/Super_skrull/Monster juiced pipeline punch|Monster juiced pipeline punch]]
 - [[Monster ultra rosa|Monster ultra rosa]]
 - [[Monster java 300 french vanilla]]
 - [[Monster reserve orange dreamsicle|Monster reserve orange dreamsicle]]
+
 ***Сонічка:***
 - [[Monster java 300 mocha]]
 - [[Oshee cyberpunk lychee-jasmine]]
@@ -53,18 +54,14 @@ pinned: true
 - [[Jett green|Jett green]]
 
 
-Дописи з роздумами щодо теми:
+# Дописи з роздумами щодо теми:
 - [[Неочікуваний ідеал дизайну у кави хелл]]
 - [[Загальний огляд лінійок редбула]]
 - [[Порівняння коли, монстра із смаком коли, коли від редбула, та нонейм енергетик із смаком коли]]
 - [[По виробниках банок для напоїв]]
 
 
-Курва тг не дає все вмістити в один пост, тому буде декілька⤵️
-
----
-
-Українські енергосні напої:
+# Українські енергосні напої:
 
 
 ◾️Nonstop:
@@ -164,9 +161,8 @@ Battery juiced:
 - [[Двіж чайний|Двіж чайний]]
 - [[content/reviews/own/Pulls заряд помсти|Pulls заряд помсти]]
 
----
 
-Закордонні енергосні напої:
+# Закордонні енергосні напої:
 
 
 ◾️Monster:
@@ -296,11 +292,6 @@ Hell ice coffee:
 - [[Borjomi energia apple-feijoa|apple-feijoa]]
 - [[Borjomi energia cherry|cherry]]
 
----
-
-Закордонні енергосні напої (продовження):
-
-
 ◾️Cult:
 - [[content/reviews/own/Cult juicy ocean|juicy ocean]]
 - [[content/reviews/own/Cult watermelon dreams|watermelon dreams]]
@@ -375,7 +366,7 @@ Hell ice coffee:
 - [[Dynamit passion star]] - білоруська банка
 
 
-Alco-energy:
+# Alco-energy:
 
 
 ◾️Revo:
@@ -402,7 +393,7 @@ Alco-energy:
 - [[Enzo alco energy|Enzo alco energy]]
 
 
-Алкогольні напої:
+# Алкогольні напої:
 
 
 ◾️Львівське Radler:
@@ -469,19 +460,13 @@ Alco-energy:
 - [[Mike’s hard drink pineapple|Mike’s hard drink pineapple]]
 - [[Taller|Taller]] - пиво
 
----
-
-Безалкогольні радлери:
-
-
+# Безалкогольні радлери:
 - [[Lomza radler watermelon|LOMZA Radler 0% кавун]]
 - [[Lomza radler cherry|LOMZA Radler 0% вишня]]
 - [[Zibert grapefruit|Zibert 0% grapefruit]]
 
 
-Гламурна вода:
-
-
+# Гламурна вода:
 ◾️Borjomi:
 - [[Borjomi]], звичайна вода
 - [[Borjomi aromati citrus|aromati citrus]]

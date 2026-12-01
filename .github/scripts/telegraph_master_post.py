@@ -177,6 +177,21 @@ class Converter:
                 items.append({"tag": "li", "children": self.inline(s[2:])})
                 prev_kind = "list"
                 continue
+            md_heading = re.match(r"^(#{1,6})\s+(.+?)\s*#*$", s)
+            if md_heading:
+                # Telegraph has only h3/h4: #/## -> h3, ### -> h4, deeper -> bold line.
+                flush()
+                level = len(md_heading.group(1))
+                title = md_heading.group(2).lstrip("◾️").strip()
+                if level <= 2:
+                    nodes.append({"tag": "h3", "children": self.inline(title)})
+                elif level == 3:
+                    nodes.append({"tag": "h4", "children": self.inline(title)})
+                else:
+                    para.append(title if title.startswith("*") else f"**{title}**")
+                    flush()
+                prev_kind = "heading"
+                continue
             if s.startswith(BRAND_MARK) or s.startswith("◾"):
                 flush()
                 title = s.lstrip("◾️").strip()
