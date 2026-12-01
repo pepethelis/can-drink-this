@@ -83,6 +83,7 @@ Astro 7's default Markdown processor is Sätteri, which ignores `remarkPlugins`/
 ### Astro 7 compatibility notes
 
 - `compressHTML: true` is set explicitly to keep Astro 5 whitespace handling; Astro 7's default `"jsx"` would drop spaces between inline elements on separate lines
+- The Fira Code font (`fonts` in `astro.config.ts`) sets `subsets: ["latin", "cyrillic"]`: Astro 7 defaults to Latin only, and Ukrainian text then falls back to Courier New. `Layout.astro` preloads both subsets
 - `z` is imported from `astro/zod` (the `astro:content` re-export is deprecated)
 - Astro 7 puts `<Image>` responsive styles in `@layer astro.images`; `global.css` re-declares them unlayered so Tailwind height utilities on images don't override `height: auto` (keeps the pre-upgrade look)
 - Satori 0.63 defaults to `box-sizing: content-box` and paints later absolute siblings on top: OG templates set `boxSizing: "border-box"` on every style and `position: "relative"` on the site card's front panel

@@ -338,6 +338,9 @@ export default defineConfig({
       provider: fontProviders.google(),
       fallbacks: ["monospace"],
       weights: [300, 400, 500, 600, 700],
+      // Astro 7 defaults to ["latin"] only; without "cyrillic" Ukrainian text
+      // falls back to Courier New and looks different from Latin text.
+      subsets: ["latin", "cyrillic"],
     },
   ],
   experimental: {
