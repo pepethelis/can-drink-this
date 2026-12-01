@@ -83,11 +83,11 @@ postedAt: [Date]
 favorite: [true/false]
 container: [Volume, e.g., "0.5L"]
 sweeteners: [List of sweetening agents]
-gas: [List: none | co2 | n2]
+gas: [List: none | co2 | n2 | n2o]
 canManufacturer: [List, e.g. canpack, ball, amp, bagpak, quality, crown]
 ```
 
-- `gas` — which gases the drink is saturated with, as stated in the product name / on the label (never from subjective impressions): `co2` (газований / carbonated / вуглецю двоокис), `n2` (nitrogenated, e.g. Monster Nitro has both `co2` and `n2`), `none` (негазований). Carbonation levels (слабо- / середньо- / сильногазований) are not recorded. Leave the field empty when nothing is known; never write `none` for "unknown". Add `n2o` only if the label lists nitrous oxide / E942.
+- `gas` — which gases the drink is saturated with, as stated in the product name / on the label (never from subjective impressions): `co2` (газований / carbonated / вуглецю двоокис), `n2` (nitrogenated / азот), `n2o` (nitrous oxide / закис азоту / E942), `none` (негазований). The second gas depends on the market: e.g. the UK Monster Nitro label says "Carbonated and Nitrogenated Water" (`co2` + `n2`), while the Polish-made cans imported to Ukraine list "закис азоту" (`co2` + `n2o`) — use what the label of the reviewed can says. Carbonation levels (слабо- / середньо- / сильногазований) are not recorded. Leave the field empty when nothing is known; never write `none` for "unknown". Exception: beer, radlers, ciders and beer-based mixes get `co2` by type — their CO₂ comes from fermentation and is usually not listed on the label.
 - `canManufacturer` — list, because different batches/markets may use different can makers. AG and AMP are the same company (Ardagh Metal Packaging) → use `amp`. Only for cans; leave empty when the maker is not marked on the can.
 - `listexUrls` — links to the same product on listex.info, including other packaging and volumes (e.g. a 0.5 l can review may also link the 1.5 l PET bottle). Do not link a different line of the same brand (e.g. regular vs premium water) or a different recipe (e.g. with/without sweeteners).
 
