@@ -1,13 +1,17 @@
 name: Publish site
 
-# Runs on a schedule (04:00 Europe/Kyiv) or when manually triggered from the
+# Runs on a schedule (~04:23 Europe/Kyiv) or when manually triggered from the
 # Actions tab ("Run workflow" — the "publish" button). Never runs on push,
 # so editing content on `main` does not by itself trigger a rebuild.
 on:
   schedule:
     # GitHub Actions cron runs in UTC, so one daily trigger near the DST shift is
-    # enough: 02:00 UTC = 04:00 Kyiv in winter and 05:00 Kyiv in summer.
-    - cron: "0 2 * * *" # 04:00/05:00 Kyiv time (winter/summer)
+    # enough: 02:23 UTC = 04:23 Kyiv in winter and 05:23 Kyiv in summer.
+    #
+    # Not at :00 on purpose: GitHub queues scheduled runs and the top of the hour
+    # is the most congested slot. With "0 2" runs started 6–9 hours late
+    # (09:00–11:00 UTC in Nov 2026). An off-peak minute shortens the queue.
+    - cron: "23 2 * * *" # ~04:23/05:23 Kyiv time (winter/summer), plus queue delay
   workflow_dispatch: {}
 
 concurrency:
