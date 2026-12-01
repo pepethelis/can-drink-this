@@ -584,7 +584,7 @@ const ALL_FILTER_KEYS = [
     const panel = document.getElementById("more-filters");
     if (!panel) return;
     closeAllDropdowns();
-    setMoreOpen(panel.hidden);
+    setMoreOpen(panel.hidden !== false);
   });
 
   document.getElementById("filter-bar")?.addEventListener("click", e => {
