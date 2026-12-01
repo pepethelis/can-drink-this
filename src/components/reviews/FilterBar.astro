@@ -312,7 +312,7 @@ const ALL_FILTER_KEYS = [
       );
       const labelText =
         active && activeOpt
-          ? (activeOpt.childNodes[0] as Text)?.data?.trim() || active
+          ? activeOpt.dataset.label || active
           : "All";
       if (label) label.textContent = labelText;
       if (trigger) trigger.toggleAttribute("data-active", !!active);

@@ -26,7 +26,12 @@ const {
       <button type="button" class="dd-option" data-value="">All</button>
       {
         options.map(([name, count]) => (
-          <button type="button" class="dd-option" data-value={name}>
+          <button
+            type="button"
+            class="dd-option"
+            data-value={name}
+            data-label={optionLabel(name)}
+          >
             <div class="dd-option-inner">
               {optionLabel(name)} <span class="dd-count">({count})</span>
             </div>
