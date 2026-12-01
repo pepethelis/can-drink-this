@@ -22,6 +22,12 @@ import { normalizeMediaLink, resolveImageAsset } from "@/utils";
 import getTitleFormAliases from "@/utils/getTitleFormAliases";
 import ReadingProgress from "@/components/ReadingProgress.astro";
 import LinkPreviewCard from "@/components/LinkPreviewCard.astro";
+import {
+  canManufacturerLabel,
+  formatAmount,
+  gasLabel,
+  perContainer,
+} from "@/utils/drinkFacts";
 
 type Props = {
   post: CollectionEntry<"reviews">;
@@ -61,9 +67,34 @@ const {
   manufacturer,
   volume,
   packager,
+  gas,
+  canManufacturer,
+  kcal,
+  carbs,
+  sugars,
 } = post.data;
 
 const title = getTitleFormAliases(aliases);
+
+// Nutrition rows (per 100 ml). A missing value means "not on the label", so
+// the row is skipped rather than shown as 0. The per-container figure only
+// appears when the review lists exactly one volume.
+const nutritionRows = [
+  { label: "Energy", value: kcal, unit: "kcal", decimals: 0 },
+  { label: "Carbs", value: carbs, unit: "g", decimals: 1 },
+  { label: "Sugars", value: sugars, unit: "g", decimals: 1 },
+]
+  .filter((row): row is typeof row & { value: number } => row.value != null)
+  .map(row => {
+    const whole = perContainer(row.value, volume);
+    return {
+      label: row.label,
+      per100: `${formatAmount(row.value)} ${row.unit}/100ml`,
+      perContainer: whole
+        ? `≈ ${formatAmount(whole.amount, row.decimals)} ${row.unit} / ${whole.volume}L`
+        : null,
+    };
+  });
 
 const { Content, remarkPluginFrontmatter, headings } = await render(post);
 
@@ -346,6 +377,36 @@ const nextPost =
           )
         }
         {
+          nutritionRows.map(row => (
+            <div class="taxonomy-row">
+              <dt>{row.label}</dt>
+              <dd class="taxonomy-chips">
+                <span class="taxonomy-tag">{row.per100}</span>
+                {row.perContainer && (
+                  <span class="taxonomy-tag">{row.perContainer}</span>
+                )}
+              </dd>
+            </div>
+          ))
+        }
+        {
+          gas && gas.length > 0 && (
+            <div class="taxonomy-row">
+              <dt>Gas</dt>
+              <dd class="taxonomy-chips">
+                {gas.map(g => (
+                  <a
+                    href={`/reviews?gas=${encodeURIComponent(g)}`}
+                    class="taxonomy-link"
+                  >
+                    {gasLabel(g)}
+                  </a>
+                ))}
+              </dd>
+            </div>
+          )
+        }
+        {
           alco != null && alco !== 0 && (
             <div class="taxonomy-row">
               <dt>Alcohol</dt>
@@ -403,6 +464,23 @@ const nextPost =
               <dt>Packager</dt>
               <dd>
                 <span class="taxonomy-tag">{packager}</span>
+              </dd>
+            </div>
+          )
+        }
+        {
+          canManufacturer && canManufacturer.length > 0 && (
+            <div class="taxonomy-row">
+              <dt>Can maker</dt>
+              <dd class="taxonomy-chips">
+                {canManufacturer.map(m => (
+                  <a
+                    href={`/reviews?canmaker=${encodeURIComponent(m)}`}
+                    class="taxonomy-link"
+                  >
+                    {canManufacturerLabel(m)}
+                  </a>
+                ))}
               </dd>
             </div>
           )

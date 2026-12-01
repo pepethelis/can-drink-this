@@ -4,8 +4,16 @@ interface Props {
   label: string;
   tooltip?: string;
   options: [string, number][];
+  /** Optional display name per option value; the value stays in the URL. */
+  optionLabel?: (value: string) => string;
 }
-const { filterKey, label, tooltip, options } = Astro.props;
+const {
+  filterKey,
+  label,
+  tooltip,
+  options,
+  optionLabel = (v: string) => v,
+} = Astro.props;
 ---
 
 <div class="filter-field" data-tooltip={tooltip}>
@@ -20,7 +28,7 @@ const { filterKey, label, tooltip, options } = Astro.props;
         options.map(([name, count]) => (
           <button type="button" class="dd-option" data-value={name}>
             <div class="dd-option-inner">
-              {name} <span class="dd-count">({count})</span>
+              {optionLabel(name)} <span class="dd-count">({count})</span>
             </div>
           </button>
         ))

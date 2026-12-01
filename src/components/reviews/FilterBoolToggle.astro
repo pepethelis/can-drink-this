@@ -3,9 +3,21 @@ interface Props {
   filterKey: string;
   label: string;
   tooltip?: string;
-  icon?: string;
+  /** Symbol shown before the button text; pass null for a text-only button. */
+  icon?: string | null;
+  /** Button text while the toggle is on. */
+  activeLabel?: string;
+  /** Value shown in the active-filter chip; defaults to the icon. */
+  badge?: string;
 }
-const { filterKey, label, tooltip, icon = "★" } = Astro.props;
+const {
+  filterKey,
+  label,
+  tooltip,
+  icon = "★",
+  activeLabel = "Only",
+  badge = icon ?? "on",
+} = Astro.props;
 ---
 
 <div class="filter-field" data-tooltip={tooltip}>
@@ -14,9 +26,17 @@ const { filterKey, label, tooltip, icon = "★" } = Astro.props;
     type="button"
     class="bool-toggle"
     data-bool-key={filterKey}
+    data-active-label={activeLabel}
+    data-badge={badge}
     aria-pressed="false"
   >
-    <span class="bool-toggle-icon" aria-hidden="true">{icon}</span>
+    {
+      icon && (
+        <span class="bool-toggle-icon" aria-hidden="true">
+          {icon}
+        </span>
+      )
+    }
     <span class="bool-toggle-label">All</span>
   </button>
 </div>

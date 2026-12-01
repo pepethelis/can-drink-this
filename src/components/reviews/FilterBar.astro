@@ -4,6 +4,7 @@ import FilterDropdown from "./FilterDropdown.astro";
 import FilterBrandDropdown from "./FilterBrandDropdown.astro";
 import FilterMultiSelect from "./FilterMultiSelect.astro";
 import FilterBoolToggle from "./FilterBoolToggle.astro";
+import { canManufacturerLabel, gasLabel } from "@/utils/drinkFacts";
 
 interface Props {
   categories: [string, number][];
@@ -12,6 +13,8 @@ interface Props {
   containers: [string, number][];
   tastes: [string, number][];
   colors: [string, number][];
+  gases: [string, number][];
+  canMakers: [string, number][];
   sponsors: [string, number][];
   brandGroups: BrandGroup[];
   availValues: [string, number][];
@@ -24,9 +27,11 @@ const {
   containers,
   tastes,
   colors,
+  gases,
+  canMakers,
   sponsors,
   brandGroups,
-  availValues,
+  // availValues — unused while the Availability filter is hidden
 } = Astro.props;
 
 const SINGLE_KEYS = [
@@ -35,10 +40,17 @@ const SINGLE_KEYS = [
   "type",
   "brand",
   "container",
+  "gas",
+  "canmaker",
   "sponsor",
 ] as const;
 const MULTI_KEYS = ["taste", "color", "availability"] as const;
-const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
+const ALL_FILTER_KEYS = [
+  ...SINGLE_KEYS,
+  ...MULTI_KEYS,
+  "favorite",
+  "sugarfree",
+] as const;
 ---
 
 <!-- Filter bar -->
@@ -73,6 +85,20 @@ const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
     options={containers}
   />
   <FilterDropdown
+    filterKey="gas"
+    label="Gas"
+    tooltip="Газ, яким насичений напій (за етикеткою). still — негазований"
+    options={gases}
+    optionLabel={gasLabel}
+  />
+  <FilterDropdown
+    filterKey="canmaker"
+    label="Can maker"
+    tooltip="Виробник алюмінієвої банки"
+    options={canMakers}
+    optionLabel={canManufacturerLabel}
+  />
+  <FilterDropdown
     filterKey="sponsor"
     label="Sponsor"
     tooltip="Спонсор огляду"
@@ -90,17 +116,32 @@ const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
     tooltip="Основний колір упаковки"
     options={colors}
   />
-  <FilterMultiSelect
-    filterKey="availability"
-    label="Availability"
-    tooltip="Оцінка доступності напою у місцевих магазинах (0–5)"
-    options={availValues}
-  />
+  {
+    /* Availability filter temporarily hidden. Filtering logic is kept, so
+       old ?availability= links still apply (and show a removable chip).
+       To restore, uncomment:
+    <FilterMultiSelect
+      filterKey="availability"
+      label="Availability"
+      tooltip="Оцінка доступності напою у місцевих магазинах (0–5)"
+      options={Astro.props.availValues}
+    />
+    */
+  }
   <FilterBoolToggle
     filterKey="favorite"
     label="Favorites"
     tooltip="Тільки улюблені напої"
     icon="★"
+    activeLabel="Favorites only"
+  />
+  <FilterBoolToggle
+    filterKey="sugarfree"
+    label="Sugar-free"
+    tooltip="Тільки напої з 0 г цукрів на 100 мл. Огляди, де цукри не вказані, не враховуються"
+    icon={null}
+    activeLabel="Sugar-free only"
+    badge="0 g"
   />
 </div>
 
@@ -145,10 +186,12 @@ const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
     "type",
     "brand",
     "container",
+    "gas",
+    "canmaker",
     "sponsor",
   ] as const;
   const MULTI_KEYS = ["taste", "color", "availability"] as const;
-  const BOOL_KEYS = ["favorite"] as const;
+  const BOOL_KEYS = ["favorite", "sugarfree"] as const;
   type SingleKey = (typeof SINGLE_KEYS)[number];
   type MultiKey = (typeof MULTI_KEYS)[number];
 
@@ -198,6 +241,11 @@ const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
     if (brand && !matchesBrand(item, brand)) return false;
     if (container && !parseArr(item.dataset.containers).includes(container))
       return false;
+    const gas = params.get("gas");
+    if (gas && !parseArr(item.dataset.gas).includes(gas)) return false;
+    const canmaker = params.get("canmaker");
+    if (canmaker && !parseArr(item.dataset.canmakers).includes(canmaker))
+      return false;
     if (sponsor && !parseArr(item.dataset.sponsors).includes(sponsor))
       return false;
     if (
@@ -217,6 +265,8 @@ const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
     )
       return false;
     if (params.get("favorite") === "1" && item.dataset.favorite !== "1")
+      return false;
+    if (params.get("sugarfree") === "1" && item.dataset.sugarfree !== "1")
       return false;
     return true;
   }
@@ -283,7 +333,10 @@ const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
       btn.toggleAttribute("data-active", active);
       btn.setAttribute("aria-pressed", String(active));
       const label = btn.querySelector<HTMLElement>(".bool-toggle-label");
-      if (label) label.textContent = active ? "Favorites only" : "All";
+      if (label)
+        label.textContent = active
+          ? (btn.dataset.activeLabel ?? "Only")
+          : "All";
     });
 
     MULTI_KEYS.forEach(key => {
@@ -396,7 +449,11 @@ const ALL_FILTER_KEYS = [...SINGLE_KEYS, ...MULTI_KEYS, "favorite"] as const;
       const active = params.get(key) === "1";
       const chip = document.getElementById(`active-${key}-chip`);
       const labelEl = document.getElementById(`active-${key}-label`);
-      if (labelEl) labelEl.textContent = active ? "★" : "";
+      const btn = document.querySelector<HTMLElement>(
+        `[data-bool-key="${key}"]`
+      );
+      if (labelEl)
+        labelEl.textContent = active ? (btn?.dataset.badge ?? "on") : "";
       if (chip) {
         chip.classList.toggle("hidden", !active);
         chip.classList.toggle("inline-flex", active);

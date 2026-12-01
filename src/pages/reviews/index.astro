@@ -26,6 +26,8 @@ const typeMap = new Map<string, number>();
 const containerMap = new Map<string, number>();
 const tasteMap = new Map<string, number>();
 const colorMap = new Map<string, number>();
+const gasMap = new Map<string, number>();
+const canMakerMap = new Map<string, number>();
 const brandGroupMap = new Map<string, BrandGroup>();
 
 for (const r of sorted) {
@@ -54,6 +56,9 @@ for (const r of sorted) {
     tasteMap.set(t, (tasteMap.get(t) ?? 0) + 1);
   for (const col of r.data.primaryColors ?? [])
     colorMap.set(col, (colorMap.get(col) ?? 0) + 1);
+  for (const g of r.data.gas ?? []) gasMap.set(g, (gasMap.get(g) ?? 0) + 1);
+  for (const m of r.data.canManufacturer ?? [])
+    canMakerMap.set(m, (canMakerMap.get(m) ?? 0) + 1);
 }
 
 const categories = [...catMap.entries()].sort((a, b) => b[1] - a[1]);
@@ -62,6 +67,8 @@ const types = [...typeMap.entries()].sort((a, b) => b[1] - a[1]);
 const containers = [...containerMap.entries()].sort((a, b) => b[1] - a[1]);
 const tastes = [...tasteMap.entries()].sort((a, b) => b[1] - a[1]);
 const colors = [...colorMap.entries()].sort((a, b) => b[1] - a[1]);
+const gases = [...gasMap.entries()].sort((a, b) => b[1] - a[1]);
+const canMakers = [...canMakerMap.entries()].sort((a, b) => b[1] - a[1]);
 const brandGroups = [...brandGroupMap.values()]
   .sort((a, b) => a.base.localeCompare(b.base))
   .map(g => ({ ...g, subs: g.subs.sort((a, b) => b.count - a.count) }));
@@ -103,6 +110,8 @@ const sponsors = [...sponsorMap.entries()].sort((a, b) => b[1] - a[1]);
       containers={containers}
       tastes={tastes}
       colors={colors}
+      gases={gases}
+      canMakers={canMakers}
       sponsors={sponsors}
       brandGroups={brandGroups}
       availValues={availValues}
@@ -125,6 +134,8 @@ const sponsors = [...sponsorMap.entries()].sort((a, b) => b[1] - a[1]);
               data-containers={JSON.stringify(review.data.container ?? [])}
               data-tastes={JSON.stringify(review.data.taste ?? [])}
               data-colors={JSON.stringify(review.data.primaryColors ?? [])}
+              data-gas={JSON.stringify(review.data.gas ?? [])}
+              data-canmakers={JSON.stringify(review.data.canManufacturer ?? [])}
               data-availability={JSON.stringify(
                 review.data.availability != null
                   ? [String(review.data.availability)]
@@ -132,6 +143,7 @@ const sponsors = [...sponsorMap.entries()].sort((a, b) => b[1] - a[1]);
               )}
               data-sponsors={JSON.stringify(review.data.sponsor ?? [])}
               data-favorite={review.data.favorite ? "1" : ""}
+              data-sugarfree={review.data.sugars === 0 ? "1" : ""}
             >
               <CardReview {...review} />
             </div>
