@@ -29,6 +29,9 @@ manufacturer: tairovo
 volume:
   - "0.5"
 caffeine: 30
+kcal: 84
+carbs:
+sugars: 9.7
 alco: 8.5
 availability: 4
 availability_new: 4

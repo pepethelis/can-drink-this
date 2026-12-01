@@ -28,6 +28,9 @@ manufacturer: energy beverages
 volume:
   - "0.25"
 caffeine: 32
+kcal: 63
+carbs: 16
+sugars: 15
 alco: 0
 availability: 3
 availability_new: 3
@@ -56,7 +59,7 @@ listexUrls:
 
 Кофеїну 32мг/100мл
 
-178кДж або ж 42ккал /100мл
+264кДж або ж 63ккал /100мл
 
 Вуглеводів 16г, серед них цукрів 15г /100мл
 

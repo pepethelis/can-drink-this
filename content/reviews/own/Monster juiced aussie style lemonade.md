@@ -30,6 +30,9 @@ manufacturer: monster energy limited
 volume:
   - "0.5"
 caffeine: 32
+kcal: 42
+carbs: 11
+sugars: 9.4
 alco: 0
 availability: 4
 availability_new: 4

@@ -26,6 +26,9 @@ manufacturer: hell energy
 volume:
   - "0.25"
 caffeine: 32
+kcal: 46
+carbs: 11
+sugars: 11
 alco: 0
 availability: 4
 favorite:

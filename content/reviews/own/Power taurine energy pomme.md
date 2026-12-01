@@ -28,6 +28,9 @@ manufacturer: OGEU
 volume:
   - "0.5"
 caffeine: 21
+kcal: 25
+carbs: 5.4
+sugars: 5.4
 alco: 0
 sponsor:
   - gdgood

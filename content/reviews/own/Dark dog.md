@@ -28,6 +28,9 @@ manufacturer: Brasserie Licorne
 volume:
   - "0.5"
 caffeine: 32
+kcal: 42
+carbs: 8.7
+sugars: 8.5
 alco: 0
 sponsor:
   - gdgood

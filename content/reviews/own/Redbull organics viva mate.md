@@ -27,6 +27,9 @@ manufacturer: redbull
 volume:
   - "0.25"
 caffeine: 0
+kcal: 29
+carbs: 6.8
+sugars: 6.8
 alco: 0
 sponsor:
   - gdgood

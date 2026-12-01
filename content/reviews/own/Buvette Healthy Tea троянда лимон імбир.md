@@ -25,6 +25,9 @@ manufacturer: buvette
 volume:
   - "0.5"
 caffeine: 0
+kcal: 29
+carbs: 7.5
+sugars: 7.5
 alco: 0
 availability: 3
 tags:

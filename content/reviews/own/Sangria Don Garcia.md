@@ -25,6 +25,9 @@ manufacturer:
 volume:
   - "1.5"
 caffeine: 0
+kcal:
+carbs:
+sugars:
 alco: 7
 availability: 3
 availability_new: 4

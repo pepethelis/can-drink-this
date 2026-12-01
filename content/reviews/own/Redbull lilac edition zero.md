@@ -28,6 +28,9 @@ manufacturer: redbull
 volume:
   - "0.25"
 caffeine: 32
+kcal: 3
+carbs: 0
+sugars: 0
 alco: 0
 sponsor:
   - makmed1337

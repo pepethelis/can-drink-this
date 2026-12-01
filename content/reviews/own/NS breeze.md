@@ -29,6 +29,9 @@ manufacturer: ООО "здоровьіе продуктьі"
 volume:
   - "0.45"
 caffeine: 33
+kcal: 19
+carbs: 4.6
+sugars:
 alco: 0
 sponsor:
   - dggdyh

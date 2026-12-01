@@ -29,6 +29,9 @@ manufacturer: T. C. Pharmaceutical Industries
 volume:
   - "0.25"
 caffeine: 32
+kcal: 57
+carbs: 13.9
+sugars: 13.4
 alco: 0
 availability: 2
 availability_new: 2

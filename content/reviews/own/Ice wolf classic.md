@@ -26,6 +26,9 @@ manufacturer: Роял Фрут Гарден
 volume:
   - "0.33"
 caffeine: 24
+kcal: 36
+carbs: 10
+sugars:
 alco: 0
 availability: 2
 availability_new: 2

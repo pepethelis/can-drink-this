@@ -28,6 +28,9 @@ manufacturer: квас бевериджиз
 volume:
   - "0.33"
 caffeine: 0
+kcal: 35.5
+carbs:
+sugars:
 alco: 5
 availability: 3
 related:

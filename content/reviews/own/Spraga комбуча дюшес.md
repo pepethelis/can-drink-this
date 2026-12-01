@@ -28,6 +28,9 @@ manufacturer: ТОВ "Спрага дистриб'юшн"
 volume:
   - "0.33"
 caffeine: 0
+kcal: 19
+carbs: 4.9
+sugars: 4.9
 alco: 0
 availability: 3.5
 availability_new: 3

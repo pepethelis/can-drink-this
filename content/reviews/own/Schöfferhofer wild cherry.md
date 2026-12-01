@@ -27,6 +27,9 @@ manufacturer: radeberger gruppe
 volume:
   - "0.33"
 caffeine: 0
+kcal: 39
+carbs: 5.1
+sugars: 3.6
 alco: 2.5
 availability: 2
 availability_new: 2

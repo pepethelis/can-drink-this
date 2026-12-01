@@ -27,6 +27,9 @@ manufacturer: Nestlé Waters
 volume:
   - "0.5"
 caffeine: 21
+kcal: 24
+carbs: 5.4
+sugars: 5.4
 alco: 0
 sponsor:
   - gdgood

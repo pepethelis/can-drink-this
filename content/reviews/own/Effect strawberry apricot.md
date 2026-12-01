@@ -27,6 +27,9 @@ manufacturer: NGS beverages
 volume:
   - "0.33"
 caffeine: 32
+kcal: 42
+carbs: 10
+sugars: 10
 alco: 0
 sponsor:
   - gdgood

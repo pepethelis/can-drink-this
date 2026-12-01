@@ -25,6 +25,9 @@ manufacturer: ТОВ "Ізумруд ЛТД"
 volume:
   - "0.5"
 caffeine: 0
+kcal: 31
+carbs: 8
+sugars: 8
 alco: 0
 availability: 3.5
 availability_new: 4

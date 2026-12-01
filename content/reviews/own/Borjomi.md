@@ -29,6 +29,9 @@ manufacturer: IDS Borjomi Beverages Co. N.V.
 volume:
   - "0.33"
 caffeine: 0
+kcal:
+carbs:
+sugars:
 alco: 0
 availability: 4
 availability_new: 4

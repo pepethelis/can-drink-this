@@ -28,6 +28,9 @@ manufacturer: Oy Hartwall
 volume:
   - "0.33"
 caffeine: 0
+kcal: 46
+carbs:
+sugars:
 alco: 4.7
 availability: 3
 favorite:

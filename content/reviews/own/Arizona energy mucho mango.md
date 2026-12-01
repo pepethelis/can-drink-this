@@ -28,6 +28,9 @@ manufacturer: Arizona Europe Cooperatief
 volume:
   - "0.5"
 caffeine: 15
+kcal: 41
+carbs: 10
+sugars: 10
 alco: 0
 sponsor:
   - ritual_huitual

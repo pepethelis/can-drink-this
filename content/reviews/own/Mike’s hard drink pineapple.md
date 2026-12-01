@@ -27,6 +27,9 @@ manufacturer: ПРАТ "Абінбев Ефес Україна"
 volume:
   - "0.43"
 caffeine: 0
+kcal: 58
+carbs: 8.4
+sugars: 7.9
 alco: 4.4
 availability: 3.5
 availability_new: 3

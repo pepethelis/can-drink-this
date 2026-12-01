@@ -28,6 +28,9 @@ manufacturer: ACM Food company
 volume:
   - "0.25"
 caffeine:
+kcal: 48
+carbs: 12
+sugars: 12
 alco: 0
 availability: 3
 availability_new: 3

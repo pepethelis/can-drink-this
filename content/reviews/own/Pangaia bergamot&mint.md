@@ -28,6 +28,9 @@ manufacturer: ТОВ "ЛВН Лімітед"
 volume:
   - "0.33"
 caffeine: 0
+kcal: 47
+carbs: 5
+sugars:
 alco: 5
 availability: 4
 availability_new: 4

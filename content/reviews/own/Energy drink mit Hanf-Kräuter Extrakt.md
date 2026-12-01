@@ -28,6 +28,9 @@ manufacturer: Egger Getränke GmbH & Co OG
 volume:
   - "0.25"
 caffeine: 30
+kcal: 51
+carbs: 12
+sugars: 12
 alco: 0
 sponsor:
   - gdgood

@@ -33,6 +33,9 @@ manufacturer: лидскае пиво
 volume:
   - "0.45"
 caffeine:
+kcal: 50
+carbs: 12
+sugars:
 alco: 0
 sponsor:
   - dggdyh

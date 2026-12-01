@@ -31,6 +31,9 @@ manufacturer: coca cola
 volume:
   - "0.33"
 caffeine: 0
+kcal: 28
+carbs: 6.8
+sugars: 6.8
 alco: 0
 availability: 4
 availability_new: 4

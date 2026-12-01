@@ -28,6 +28,9 @@ manufacturer: kaufland dienstleistung
 volume:
   - "0.5"
 caffeine: 30
+kcal: 44
+carbs: 10
+sugars: 10
 alco: 0
 sponsor:
   - gdgood

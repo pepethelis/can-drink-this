@@ -27,6 +27,9 @@ manufacturer: royal swinkels
 volume:
   - "0.25"
 caffeine: 32
+kcal: 4
+carbs: 0.1
+sugars: 0.1
 alco: 0
 availability: 3
 availability_new: 3

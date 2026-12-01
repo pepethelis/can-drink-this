@@ -27,6 +27,9 @@ manufacturer: foodcare
 volume:
   - "0.5"
 caffeine: 14
+kcal: 11
+carbs: 2.2
+sugars: 2.1
 alco: 0
 availability: 3
 availability_new: 3

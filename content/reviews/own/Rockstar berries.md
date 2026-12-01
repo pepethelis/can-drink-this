@@ -29,6 +29,9 @@ manufacturer: pepsi
 volume:
   - "0.5"
 caffeine: 31
+kcal: 18
+carbs: 4.3
+sugars: 4.2
 alco: 0
 sponsor:
   - gdgood

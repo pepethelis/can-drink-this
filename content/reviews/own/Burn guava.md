@@ -28,6 +28,9 @@ manufacturer: energy beverages
 volume:
   - "0.25"
 caffeine: 31
+kcal: 62
+carbs: 17
+sugars: 15
 alco: 0
 availability: 4
 tags:

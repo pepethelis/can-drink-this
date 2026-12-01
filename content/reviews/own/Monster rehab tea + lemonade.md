@@ -34,6 +34,9 @@ manufacturer: monster energy limited
 volume:
   - "0.5"
 caffeine: 31
+kcal: 11
+carbs: 2.1
+sugars: 1.9
 alco: 0
 sponsor:
   - nastya

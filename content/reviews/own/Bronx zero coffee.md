@@ -29,6 +29,9 @@ manufacturer: оболонь
 volume:
   - "0.33"
 caffeine: 32
+kcal: 35
+carbs: 8.6
+sugars: 8.6
 alco: 0
 availability: 3
 tags:

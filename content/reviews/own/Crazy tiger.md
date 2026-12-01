@@ -27,6 +27,9 @@ manufacturer: royal unibrew
 volume:
   - "0.5"
 caffeine: 20
+kcal: 20
+carbs: 4.4
+sugars: 4.4
 alco: 0
 sponsor:
   - gdgood

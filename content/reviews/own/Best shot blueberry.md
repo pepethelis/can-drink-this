@@ -32,6 +32,9 @@ manufacturer: ПБК «Радомишль»
 volume:
   - "0.25"
 caffeine: 30
+kcal: 46
+carbs: 10.9
+sugars: 10.2
 alco: 0
 availability: 4
 availability_new: 3

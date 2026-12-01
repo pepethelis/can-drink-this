@@ -30,6 +30,9 @@ manufacturer: Bofillex s.r.o.
 volume:
   - "0.25"
 caffeine: 0
+kcal: 54
+carbs:
+sugars:
 alco: 4.5
 sponsor:
   - olexander

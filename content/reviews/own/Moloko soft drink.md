@@ -29,6 +29,9 @@ manufacturer: Moloko Beverage GmbH
 volume:
   - "0.25"
 caffeine: 0
+kcal: 41
+carbs: 9.7
+sugars: 9.7
 alco: 0
 sponsor:
   - gdgood

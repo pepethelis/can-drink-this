@@ -29,6 +29,9 @@ manufacturer: ТОВ "Асканія Бевериджиз"
 volume:
   - "0.33"
 caffeine: 0
+kcal: 29
+carbs: 7
+sugars: 7
 alco: 0
 availability: 3
 availability_new: 3

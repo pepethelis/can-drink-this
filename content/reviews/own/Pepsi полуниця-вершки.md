@@ -31,6 +31,9 @@ manufacturer: Quadrant amroq baverages SRL
 volume:
   - "0.33"
 caffeine: 0
+kcal: 1
+carbs: 0
+sugars: 0
 alco: 0
 availability: 4
 availability_new: 4

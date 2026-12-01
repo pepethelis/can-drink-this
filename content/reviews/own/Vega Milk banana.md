@@ -26,6 +26,9 @@ manufacturer: vitmark
 volume:
   - "0.25"
 caffeine: 0
+kcal: 46
+carbs: 6.7
+sugars: 3.4
 alco: 0
 availability: 4
 favorite:

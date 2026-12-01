@@ -31,6 +31,9 @@ manufacturer: волинський бровар
 volume:
   - "0.33"
 caffeine: 0
+kcal: 27
+carbs: 6.8
+sugars: 6.6
 alco: 0
 availability: 3
 favorite:

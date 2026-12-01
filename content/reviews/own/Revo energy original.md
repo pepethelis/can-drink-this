@@ -27,6 +27,9 @@ manufacturer: new products
 volume:
   - "0.25"
 caffeine: 32
+kcal: 40
+carbs: 9.5
+sugars: 9.5
 alco: 0
 availability: 3
 favorite:

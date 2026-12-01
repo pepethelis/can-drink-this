@@ -30,6 +30,9 @@ manufacturer: KED Krasnodębski Sp. K
 volume:
   - "0.25"
 caffeine: 32
+kcal: 55
+carbs: 13
+sugars: 13
 alco: 0
 sponsor:
   - ritual_huitual

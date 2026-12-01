@@ -32,6 +32,9 @@ manufacturer: Arizona Europe Cooperatief
 volume:
   - "0.33"
 caffeine: 0
+kcal: 21
+carbs: 5.1
+sugars: 4.9
 alco: 0
 sponsor:
   - nastya

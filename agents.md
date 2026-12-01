@@ -85,7 +85,13 @@ container: [Volume, e.g., "0.5L"]
 sweeteners: [List of sweetening agents]
 gas: [List: none | co2 | n2 | n2o]
 canManufacturer: [List, e.g. canpack, ball, amp, bagpak, quality, crown]
+caffeine: [mg / 100 ml]
+kcal: [kcal / 100 ml]
+carbs: [g / 100 ml]
+sugars: [g / 100 ml]
 ```
+
+- `kcal`, `carbs`, `sugars` — numbers per 100 ml (or per 100 g if that is what the label gives), decimal point (`9.7`). Take them from the label; must match the "ТТХ" lines in the review text. If the label gives only kJ, convert: kcal = kJ / 4.184, rounded. US labels give calories per serving — convert to per 100 ml. "<0.5 г" / "сліди" → `0`. Leave empty when not stated; never write `0` for "unknown". Sanity checks: `sugars` ≤ `carbs`; for non-alcoholic drinks without fat/protein, kcal ≈ 4 × carbs.
 
 - `gas` — which gases the drink is saturated with, as stated in the product name / on the label (never from subjective impressions): `co2` (газований / carbonated / вуглецю двоокис), `n2` (nitrogenated / азот), `n2o` (nitrous oxide / закис азоту / E942), `none` (негазований). The second gas depends on the market: e.g. the UK Monster Nitro label says "Carbonated and Nitrogenated Water" (`co2` + `n2`), while the Polish-made cans imported to Ukraine list "закис азоту" (`co2` + `n2o`) — use what the label of the reviewed can says. Carbonation levels (слабо- / середньо- / сильногазований) are not recorded. Leave the field empty when nothing is known; never write `none` for "unknown". Exception: beer, radlers, ciders and beer-based mixes get `co2` by type — their CO₂ comes from fermentation and is usually not listed on the label.
 - `canManufacturer` — list, because different batches/markets may use different can makers. AG and AMP are the same company (Ardagh Metal Packaging) → use `amp`. Only for cans; leave empty when the maker is not marked on the can.

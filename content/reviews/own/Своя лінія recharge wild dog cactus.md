@@ -23,6 +23,9 @@ manufacturer: ОРЛАН
 volume:
   - "1"
 caffeine: 30
+kcal: 48
+carbs: 12
+sugars: 12
 alco: 0
 availability: 4
 availability_new: 4

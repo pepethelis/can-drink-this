@@ -26,6 +26,9 @@ manufacturer: Arizona Europe Cooperatief
 volume:
   - "0.33"
 caffeine: 0
+kcal: 21
+carbs: 4.9
+sugars: 4.8
 alco: 0
 availability: 4
 favorite:

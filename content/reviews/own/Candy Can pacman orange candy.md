@@ -28,6 +28,9 @@ manufacturer: Candy Can
 volume:
   - "0.33"
 caffeine: 0
+kcal: 19
+carbs: 4.4
+sugars: 4.4
 alco: 0
 sponsor:
   - gdgood

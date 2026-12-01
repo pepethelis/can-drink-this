@@ -26,6 +26,9 @@ manufacturer: JSC Cesu Alus
 volume:
   - "0.5"
 caffeine: 0
+kcal: 11
+carbs: 2.1
+sugars: 2
 alco: 5
 availability: 3
 related:

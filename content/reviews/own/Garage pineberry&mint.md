@@ -26,6 +26,9 @@ manufacturer: carlsberg
 volume:
   - "0.44"
 caffeine: 0
+kcal: 59
+carbs: 8.7
+sugars:
 alco: 4.4
 availability: 5
 availability_new: 4

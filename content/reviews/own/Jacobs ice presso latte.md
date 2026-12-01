@@ -26,6 +26,9 @@ manufacturer: Hochwald Foods GmbH
 volume:
   - "0.25"
 caffeine: 0
+kcal: 43
+carbs: 6.5
+sugars: 6.3
 alco: 0
 availability: 4
 availability_new: 4

@@ -29,6 +29,9 @@ manufacturer: чернігівське
 volume:
   - "0.5"
 caffeine: 0
+kcal: 52
+carbs: 7.4
+sugars: 6.2
 alco: 4
 availability: 4
 availability_new: 4

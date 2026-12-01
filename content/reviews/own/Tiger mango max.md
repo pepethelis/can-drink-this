@@ -30,6 +30,9 @@ manufacturer: maspex
 volume:
   - "0.25"
 caffeine: 48
+kcal: 21
+carbs: 4.7
+sugars: 4.7
 alco: 0
 availability: 3
 availability_new: 3

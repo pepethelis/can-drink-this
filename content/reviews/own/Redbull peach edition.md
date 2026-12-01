@@ -26,6 +26,9 @@ manufacturer: redbull
 volume:
   - "0.25"
 caffeine: 32
+kcal: 45
+carbs: 11
+sugars: 11
 alco: 0
 availability: 3
 availability_new: 3

@@ -30,6 +30,9 @@ manufacturer:
 volume:
   - "0.33"
 caffeine: 0
+kcal: 27
+carbs: 6.6
+sugars: 6.5
 alco: 0
 availability: 4
 favorite:

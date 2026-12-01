@@ -24,6 +24,9 @@ manufacturer: van pur
 volume:
   - "0.33"
 caffeine: 0
+kcal: 46
+carbs: 5.2
+sugars: 4.4
 alco: 4.5
 availability: 2
 related:

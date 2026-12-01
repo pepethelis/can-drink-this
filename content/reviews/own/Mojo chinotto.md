@@ -31,6 +31,9 @@ volume:
   - "1"
   - "0.5"
 caffeine: 0
+kcal: 51
+carbs: 12.5
+sugars: 12.5
 alco: 0
 availability: 5
 availability_new: 5

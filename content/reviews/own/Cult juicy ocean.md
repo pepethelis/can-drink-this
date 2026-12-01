@@ -40,6 +40,9 @@ manufacturer: UAB Kalnapilio-Tauro Grupe
 volume:
   - "0.5"
 caffeine: 32
+kcal: 48
+carbs: 10.6
+sugars: 10.6
 alco: 0
 availability: 3
 availability_new: 3

@@ -28,6 +28,9 @@ manufacturer: Veritas Vertriebsges mbH
 volume:
   - "0.33"
 caffeine: 23
+kcal: 42
+carbs: 10.6
+sugars: 10.6
 alco: 0
 sponsor:
   - gdgood

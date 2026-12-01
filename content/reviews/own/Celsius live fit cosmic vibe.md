@@ -29,6 +29,9 @@ manufacturer: Celsius live fit international dac
 volume:
   - "0.355"
 caffeine: 32
+kcal: 3
+carbs: 0
+sugars: 0
 alco: 0
 sponsor:
   - gdgood

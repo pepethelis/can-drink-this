@@ -30,6 +30,9 @@ manufacturer: IDS Borjomi Beverages Co. N.V.
 volume:
   - "0.24"
 caffeine: 30
+kcal: 40
+carbs: 10
+sugars: 9.7
 alco: 0
 sponsor:
   - olexander

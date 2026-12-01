@@ -28,6 +28,9 @@ manufacturer: Exstase Großhandel GmbH
 volume:
   - "0.25"
 caffeine: 32
+kcal: 43
+carbs: 10
+sugars: 10
 alco: 0
 sponsor:
   - gdgood
