@@ -23,7 +23,7 @@ bun run build      # astro check + build + pagefind index + copy to public/
 bun run preview    # Preview production build
 bun run sync       # Regenerate Astro content collection types (run after schema changes)
 bun run typecheck  # tsc --noEmit
-bun run format     # Prettier
+bun run format     # Prettier (write); format:check only checks
 bun run lint       # ESLint
 ```
 
@@ -35,12 +35,19 @@ Build output goes to `dist/`. Pagefind search index is generated post-build and 
 
 **Content is a separate repo.** The `Dockerfile` build fetches `src/data/{posts,reviews,assets}` from the `content` folder of `pepethelis/can-drink-this`'s `main` branch (replacing whatever is checked out locally) before building — matches the GitHub Pages publish workflow. It adds a cache-busting `ADD` of the GitHub commits API so the layer invalidates when the content repo changes. Local `src/data/` content is only a dev-time sample/placeholder.
 
+## Commits
+
+- Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): subject` — e.g. `feat(reviews): …`, `fix(og): …`, `perf(build): …`, `docs(agents): …`, `chore: …`
+- Subject in English, imperative, lowercase, no trailing period; add a body when the reason is not obvious from the subject
+- **No co-author trailer**: do not add `Co-Authored-By:` (or any other attribution) lines to commit messages
+- Keep unrelated changes in separate commits (e.g. a bug fix found along the way gets its own `fix` commit)
+
 ## Features
 
 - **Full-text search**: Pagefind (client-side, no server needed)
 - **Dynamic OG images**: Auto-generated per post and review using Satori + resvg; reviews can include a product photo in the right panel
-- **Client-side review filters**: `/reviews` renders all reviews with `data-*` attributes; `FilterBar.astro` + vanilla JS + `history.pushState` filters by category, author, type, brand, container, sponsor (single-select), taste, color, availability (multi-select, OR logic, comma-separated in URL), favorite and sugar-free (boolean toggles)
-- **Stats/analytics page**: `/stats` uses React (`@astrojs/react@5`) + Recharts 3.x for charts, scoped per category tab (all/own/friendly/subscribers): category, type, brand, author, sponsor, time, publication year/month, posting-gap, taste, container, sweetener, caffeine, alcohol, energy (kcal), sugars, gas, can maker, activity distributions
+- **Client-side review filters**: `/reviews` renders all reviews with `data-*` attributes; `FilterBar.astro` + vanilla JS + `history.pushState` filters by category, author, type, brand, container, gas, can maker, sponsor (single-select), taste, color (multi-select, OR logic, comma-separated in URL), favorite and sugar-free (boolean toggles); secondary filters sit in a collapsible "More filters" panel
+- **Stats/analytics page**: `/stats` uses React 19 (`@astrojs/react@7`) + Recharts 3.x for charts, scoped per category tab (all/own/friendly/subscribers): category, type, brand, author, sponsor, time, publication year/month, posting-gap, taste, container, sweetener, caffeine, alcohol, energy (kcal), sugars, gas, can maker, activity distributions
 - **Comments**: Giscus (GitHub Discussions–backed), dynamically loaded
 - **Dark/light mode**: CSS variable–based, persisted in `localStorage`
 - **Reading progress bar**: `ReadingProgress.astro`, fixed top bar on review/post detail pages
@@ -65,7 +72,7 @@ The `src/data/` directory is an Obsidian vault. Two custom Remark plugins handle
 Both collections are defined in `src/content.config.ts` with Zod schemas in `src/schemas.ts`, loaded from Markdown via glob loaders:
 
 - **`posts`** (`src/data/posts/`) — standard blog articles with a simple schema
-- **`reviews`** (`src/data/reviews/`) — beverage reviews with a rich domain schema (brand, types, volume, caffeine, container, packager, taste, sweeteners, availability, etc.)
+- **`reviews`** (`src/data/reviews/`) — beverage reviews with a rich domain schema (brand, types, volume, caffeine, container, gas, can maker, nutrition, taste, sweeteners, availability, etc.)
 
 ### Remark plugins (Markdown processing)
 - `remark-reading-time` — injects estimated reading time
@@ -108,11 +115,12 @@ Astro copies an image's **original** file into `dist/_astro` when code imports i
 - Check after changes: `find dist/_astro -iname '*.jp*g' | wc -l` and `du -sh dist` on a build with the real content from `main`
 
 ### Rehype plugins (HTML processing)
-- Auto-link headings
-- Link URL rewriting
+Inline in `astro.config.ts`:
+- Heading ids — gives `h2`–`h6` without an `id` a slugified one
+- Link rewriting — prefixes internal links with the base path, resolves wiki links to review URLs and attaches `data-preview-*` attributes (title, summary, `/reviews/<slug>/preview.jpg` cover) used by `LinkPreviewCard.astro`
 
 ### Other integrations
-- `@astrojs/react@5` — React for `StatsCharts.tsx` (Recharts charts on `/stats`)
+- `@astrojs/react@7` (React 19) — React for `StatsCharts.tsx` (Recharts charts on `/stats`)
 - `@astrojs/sitemap` — auto sitemap (filters archive pages)
 - `@astrojs/rss` — RSS feed
 - Shiki syntax highlighting — themes: `min-light` / `night-owl`
@@ -124,7 +132,7 @@ Astro copies an image's **original** file into `dist/_astro` when code imports i
 `src/utils/postFilter.ts` is the single source of truth for whether an entry appears in listings. It must be passed to every `getCollection()` call. Rules:
 
 1. Must have `publishedAt` date
-2. For `category === "власні огляди"`: status must NOT be `prebuild` or `to create`
+2. For `category === "власні огляди"`: status must NOT be `prebuild`, `to create` or `to enrich`
 3. `publishedAt` must be within 15-minute scheduled margin of now
 4. `hidden` must be `false`
 
@@ -153,13 +161,13 @@ Key fields:
 | `brand` | string, nullish | Free-form; uses `base/subline` format (e.g. `monster/ultra`). `brandType` enum in schemas.ts is a reference list only, not enforced |
 | `types` | `beverageType` enum[] | Plural, multi-value field (was singular `type` — renamed). Values: `alco`, `beer`, `cider`, `ayran`, `coffee`, `energy`, `fizzy`, `juice`, `yogurt`, `kvass`, `kombucha`, `plant-based`, `radler`, `tea`, `water`, `pre-workout`, `other` |
 | `manufacturer` | string, nullish | Free-form; `manufacturerType` enum in schemas.ts is a reference list only, not enforced on this field |
-| `volume` | `volumeType` enum[], nullish | Predefined volumes in liters, e.g. `"2"`…`"0.15"` (21 values incl. `"0.3"`) — see `volumeType` in schemas.ts for the full list |
+| `volume` | `volumeType` enum[], nullish | Predefined volumes in liters, `"2"`…`"0.06"` (22 values) — see `volumeType` in schemas.ts for the full list |
 | `container` | `containerType` enum[], nullish | `can`, `glass`, `plastic`, `tetrapak` |
 | `packager` | `packagerType` enum, nullish | Legacy, no review sets it any more; superseded by `canManufacturer` |
 | `canManufacturer` | string[], nullish | Can maker(s): `canpack`, `amp`, `ball`, `bagpak`, `quality`, `crown`, `arnest`, `cpcans`. Only on cans; `[]` = not marked on the can. Display names in `src/utils/drinkFacts.ts` |
 | `gas` | `gasType` enum[], nullish | `co2`, `n2`, `n2o`, `none` (= still). Can hold two values (Monster Nitro: `co2` + `n2o`); build fails if `none` is combined with another gas |
 | `kcal` / `carbs` / `sugars` | number ≥ 0, nullish | Per 100 ml, may be fractional (`44.4`). Empty = not on the label — never treat it as 0. Build fails if `sugars > carbs` (when both are set) |
-| `caffeine` | number (14–100), nullish | mg per 100 ml |
+| `caffeine` | number (0–250), nullish | mg per 100 ml (shots reach 250) |
 | `alco` | number (0–50), nullish | Alcohol % |
 | `taste` | string[], nullish | Flavor descriptors |
 | `sweeteners` | string[], nullish | |
@@ -197,6 +205,7 @@ Key fields:
 /reviews/[...page]         → paginated reviews (fallback / direct access)
 /reviews/[...slug]/        → single review
 /reviews/[...slug]/index.png → generated OG image (Satori + product photo)
+/reviews/[...slug]/preview.jpg → small cover thumbnail for internal-link hover previews
 /reviews/awaited           → reviews finished but awaiting publication elsewhere
 /drinks/                   → drink directory, grouped by letter and brand
 /stats                     → analytics charts (React + Recharts)
@@ -206,7 +215,8 @@ Key fields:
 /rss.xml                   → RSS feed
 /robots.txt                → auto-generated
 /og.png                    → default OG image
-/og/[page].png             → generated OG image per listing/utility page
+/og/[slug].png             → generated OG image per listing/utility page
+/404                       → not-found page
 ```
 
 ## Client-Side Filters (`/reviews`)
@@ -216,8 +226,8 @@ Key fields:
 - **Layout**: primary filters (category, author, type, brand) are always visible; the rest sit in a collapsed "More filters" panel (`MORE_KEYS` in the script). The button shows how many hidden filters are active, and the panel opens by itself whenever one is (it never auto-closes). Keep both rows inside `#filter-bar` — all event handlers delegate from it
 - Dropdown triggers show the option's `data-label` (set by `FilterDropdown`'s `optionLabel`), falling back to the raw value
 - **Single-select** (`SINGLE_KEYS`): category, author, type, brand, container, gas, canmaker (`canManufacturer`), sponsor — custom `<div class="dd-root">` dropdowns with solid CSS panels (no native `<select>` to avoid OS-rendered blur)
-- **Multi-select** (`MULTI_KEYS`): taste, color, availability — checkbox dropdowns. The availability control is temporarily commented out in `FilterBar.astro` (its filtering logic stays, so `?availability=` links still work) (`<div class="ms-root">`), OR matching, comma-separated in URL (e.g. `?taste=citrus,orange`)
-- **Boolean toggles** (`BOOL_KEYS`): favorite (`?favorite=1`), sugar-free (`?sugarfree=1`, matches `sugars === 0` only — reviews without `sugars` never match) — `FilterBoolToggle.astro`; its `activeLabel`/`icon` props drive the button text and the active badge
+- **Multi-select** (`MULTI_KEYS`): taste, color, availability — checkbox dropdowns (`<div class="ms-root">`), OR matching, comma-separated in URL (e.g. `?taste=citrus,orange`). The availability control is temporarily commented out in `FilterBar.astro`; its filtering logic stays, so `?availability=` links still work
+- **Boolean toggles** (`BOOL_KEYS`): favorite (`?favorite=1`), sugar-free (`?sugarfree=1`, matches `sugars === 0` only — reviews without `sugars` never match) — `FilterBoolToggle.astro`; its `icon` (optional, `null` for text-only), `activeLabel` and `badge` props set the button text and the active-chip value
 - **Brand format**: `?brand=monster` matches all monster sub-brands (via `data-brand-base`); `?brand=monster/ultra` matches exactly (via `data-brand`). Brand groups are built server-side into `BrandGroup[]` (`src/types/reviews.ts`)
 - **URL state**: `history.pushState` + `astro:page-load`/`popstate` events for Astro view transitions
 - **Active filter badges**: chip row above results, per filter key, with a "clear all" button
@@ -268,10 +278,10 @@ Pages without frontmatter (`/posts`, `/reviews`, `/reviews/awaited`, `/drinks`, 
 
 `src/components/StatsCharts.tsx` — React component with:
 - A category tab switcher (`CATEGORIES`: all/own/friendly/subscribers) that swaps which `ReviewStatsData` is charted
-- `DonutChart` — category, container, gas distributions
-- `HBarChart` — type, brand, author, sponsor, taste, sweetener, caffeine (mg), alcohol (%), can maker distributions, plus energy (kcal/100ml) and sugars (g/100ml) histograms. The histograms use fixed ranges from `bucketize()` in `getReviewStats.ts` (exact 0 gets its own bar) and skip reviews without the value; the Sugars card title shows the sugar-free count
-- New per-review fields used by the charts must also be added to `serializeReview` in `stats.astro`, because the author selector recomputes stats client-side from `rawReviews`
+- `DonutChart` — category, author, type, sponsor, container, gas distributions
+- `HBarChart` — brand, taste, sweetener, caffeine (mg), alcohol (%), can maker distributions, plus energy (kcal/100ml) and sugars (g/100ml) histograms. The histograms use fixed ranges from `bucketize()` in `getReviewStats.ts` (exact 0 gets its own bar) and skip reviews without the value; the Sugars card title shows the sugar-free count
 - `TimeChart` — reviews over time, publication year/month, posting-gap (days between `createdAt` and `publishedAt`), creation activity
+- New per-review fields used by the charts must also be added to `serializeReview` in `stats.astro`, because the author selector recomputes stats client-side from `rawReviews`
 - `useTheme()` hook reads CSS vars on mount + `MutationObserver` on `data-theme` for dark mode reactivity
 - Recharts 3.x: `fill` in data objects (not `<Cell>`); tooltip `color` must be set explicitly to prevent dark-mode black text
 
@@ -294,11 +304,13 @@ Pages without frontmatter (`/posts`, `/reviews`, `/reviews/awaited`, `/drinks`, 
 | `Breadcrumb.astro` | Breadcrumb navigation |
 | `BackButton.astro` | Back navigation (if `SITE.showBackButton`) |
 | `ReadingProgress.astro` | Fixed top scroll-progress bar on review/post detail pages |
+| `BackToTopButton.astro` | Floating back-to-top button |
+| `LinkPreviewCard.astro` | Hover/focus preview card for internal review links (reads the links' `data-preview-*`) |
 | `reviews/FilterBar.astro` | `/reviews` filter controls + all client-side filtering logic |
-| `reviews/FilterDropdown.astro` | Single-select dropdown (category, author, type, container, sponsor) |
+| `reviews/FilterDropdown.astro` | Single-select dropdown (category, author, type, container, gas, can maker, sponsor); optional `optionLabel` for display names |
 | `reviews/FilterBrandDropdown.astro` | Single-select brand dropdown with base/sub-brand grouping |
-| `reviews/FilterMultiSelect.astro` | Multi-select checkbox dropdown (taste, color, availability) |
-| `reviews/FilterBoolToggle.astro` | Boolean toggle (favorite) |
+| `reviews/FilterMultiSelect.astro` | Multi-select checkbox dropdown (taste, color; availability currently hidden) |
+| `reviews/FilterBoolToggle.astro` | Boolean toggle (favorite, sugar-free) |
 | `drinks/DrinkFilterControls.astro` | `/drinks` search + brand filter, letter nav, scroll-spy |
 | `drinks/DrinkLetterSection.astro` | One alphabet section of `/drinks`, with cosmetic brand clusters |
 | `drinks/DrinkGroupCard.astro` | One drink on `/drinks`, listing every review of it |
@@ -328,4 +340,4 @@ Pages without frontmatter (`/posts`, `/reviews`, `/reviews/awaited`, `/drinks`, 
 - Reviews use `cover` (not `ogImage`) for the product photo; it can reference an asset using Obsidian syntax and falls back to dynamic OG generation. Posts use `ogImage`
 - The content repo also has `tags` (sometimes YAML `null`) and `listexUrls`; the schema ignores both. The old `package/*` tags were removed in favour of `canManufacturer`
 - `AUTHORS` and `SPONSORS` (`src/constants.ts`) map author/sponsor names to profile links, used in `ReviewDetails.astro` byline and sponsor credit
-- A review is only visible when: `publishedAt` is set, `hidden` is `false`, `status` is not `prebuild`/`to create` (for own reviews), and publish time has passed
+- A review is only visible when: `publishedAt` is set, `hidden` is `false`, `status` is not `prebuild`/`to create`/`to enrich` (for own reviews), and publish time has passed
