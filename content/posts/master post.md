@@ -271,23 +271,23 @@ Hell ice coffee:
 
 
 ◾️Effect:
-- [[Effect original|original⚪️🔴]]
-- [[Effect habibi berry|habibi berry🩷]]
-- [[Effect grape mint|grape mint🟢🟣]]
-- [[Effect strawberry apricot|strawberry apricot🟠]]
+- [[Effect original|original]]
+- [[Effect habibi berry|habibi berry]]
+- [[Effect grape mint|grape mint]]
+- [[Effect strawberry apricot|strawberry apricot]]
 
 
 ◾️Crazy wolf:
-- [[Crazy wolf yellow tropical|tropical🟡]]
-- [[Crazy wolf blue kaktus-feigen|kaktus-feigen🔵]]
-- [[Crazy wolf green ginseng-guarana|ginseng-guarana🟢]]
+- [[Crazy wolf yellow tropical|tropical]]
+- [[Crazy wolf blue kaktus-feigen|kaktus-feigen]]
+- [[Crazy wolf green ginseng-guarana|ginseng-guarana]]
 
 
 ◾️Frugo:
-- [[Frugo mango|mango🔵]]
-- [[Frugo wild cherry|wild cherry🟣]]
-- [[Frugo watermelon-strawberry|watermelon-strawberry🩷]]
-- [[Frugo dragonfruit-chilli|dragonfruit-chilli⚫️]]
+- [[Frugo mango|mango]]
+- [[Frugo wild cherry|wild cherry]]
+- [[Frugo watermelon-strawberry|watermelon-strawberry]]
+- [[Frugo dragonfruit-chilli|dragonfruit-chilli]]
 
 
 ◾️Borjomi energia:
@@ -295,6 +295,10 @@ Hell ice coffee:
 - [[content/reviews/own/Borjomi energia citrus mix|citrus mix]]
 - [[Borjomi energia apple-feijoa|apple-feijoa]]
 - [[Borjomi energia cherry|cherry]]
+
+---
+
+Закордонні енергосні напої (продовження):
 
 
 ◾️Cult:
@@ -370,7 +374,6 @@ Hell ice coffee:
 - [[Tiger classic max|Tiger classic max]]
 - [[Dynamit passion star]] - білоруська банка
 
----
 
 Alco-energy:
 
@@ -403,8 +406,8 @@ Alco-energy:
 
 
 ◾️Львівське Radler:
-- [[Львівське радлер яблуко|яблуко-мʼята🟢]]
-- [[Львівське радлер лимон|лимон-мʼята🟡]]
+- [[Львівське радлер яблуко|яблуко-мʼята]]
+- [[Львівське радлер лимон|лимон-мʼята]]
 
 
 ◾️Garage:
