@@ -16,6 +16,7 @@ sweeteners:
 container:
   - can
 gas:
+  - co2
 canManufacturer:
   - ball
 primaryColors:

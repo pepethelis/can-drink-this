@@ -17,6 +17,7 @@ sweeteners:
 container:
   - can
 gas:
+  - co2
 canManufacturer:
   - bagpak
 primaryColors:

@@ -17,6 +17,7 @@ sweeteners:
 container:
   - can
 gas:
+  - co2
 canManufacturer:
   - canpack
 manufacturer: new products
@@ -26,6 +27,8 @@ caffeine: 30
 alco: 8
 availability: 3
 tags:
+listexUrls:
+  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-nekst-barbaris-05l-ua-4820252124257
 ---
 **Who is next alco-enery purple fire**, смак - eccentric barberry
 

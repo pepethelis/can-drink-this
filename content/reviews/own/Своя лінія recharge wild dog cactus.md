@@ -16,6 +16,7 @@ sweeteners:
 container:
   - plastic
 gas:
+  - co2
 primaryColors:
   - green
 manufacturer: ОРЛАН

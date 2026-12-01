@@ -18,6 +18,7 @@ sweeteners:
 container:
   - can
 gas:
+  - co2
 canManufacturer:
   - canpack
 manufacturer: new products

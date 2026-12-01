@@ -17,6 +17,7 @@ sweeteners:
 container:
   - glass
 gas:
+  - co2
 primaryColors:
 manufacturer: carlsberg
 volume:

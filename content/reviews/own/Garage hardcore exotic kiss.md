@@ -21,6 +21,7 @@ sweeteners:
 container:
   - glass
 gas:
+  - co2
 primaryColors:
   - orange
   - black

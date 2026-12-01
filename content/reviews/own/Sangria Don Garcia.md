@@ -17,6 +17,7 @@ sweeteners:
 container:
   - plastic
 gas:
+  - none
 primaryColors:
   - red
   - black

@@ -17,6 +17,7 @@ sweeteners:
 container:
   - glass
 gas:
+  - co2
 primaryColors:
   - green
 manufacturer: van pur

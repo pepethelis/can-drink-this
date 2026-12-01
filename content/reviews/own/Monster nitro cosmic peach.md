@@ -20,7 +20,7 @@ container:
   - can
 gas:
   - co2
-  - n2
+  - n2o
 canManufacturer:
   - amp
 primaryColors:

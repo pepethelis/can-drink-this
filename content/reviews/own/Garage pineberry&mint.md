@@ -18,6 +18,7 @@ container:
   - can
   - glass
 gas:
+  - co2
 canManufacturer:
 primaryColors:
   - pink

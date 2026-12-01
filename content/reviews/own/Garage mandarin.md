@@ -17,6 +17,7 @@ sweeteners:
 container:
   - plastic
 gas:
+  - co2
 primaryColors:
   - orange
 manufacturer: carlsberg

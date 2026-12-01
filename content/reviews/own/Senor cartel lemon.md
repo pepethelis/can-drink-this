@@ -19,6 +19,7 @@ sweeteners:
 container:
   - glass
 gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

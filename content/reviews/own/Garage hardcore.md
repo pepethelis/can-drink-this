@@ -20,6 +20,7 @@ container:
   - can
   - plastic
 gas:
+  - co2
 canManufacturer:
   - canpack
 primaryColors:

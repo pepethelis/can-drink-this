@@ -20,6 +20,7 @@ sweeteners:
 container:
   - can
 gas:
+  - co2
 canManufacturer:
   - amp
 manufacturer: Candy Can
