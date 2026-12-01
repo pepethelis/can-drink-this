@@ -96,6 +96,11 @@ export const manufacturerType = z.enum([
   "vitmark",
 ]);
 
+// Gases the drink is carbonated with, as printed on the label. "none" = still.
+export const gasType = z.enum(["co2", "n2", "n2o", "none"]);
+
+// Legacy single-value field, superseded by the `canManufacturer` list in the
+// content repo (no review sets `packager` any more).
 export const packagerType = z.enum([
   "ag",
   "amp",

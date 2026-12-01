@@ -7,6 +7,7 @@ import {
   beverageType,
   categoryType,
   containerType,
+  gasType,
   packagerType,
   statusType,
   volumeType,
@@ -50,45 +51,71 @@ function reviewsLoader(): Loader {
 const reviews = defineCollection({
   loader: reviewsLoader(),
   schema: ({ image }) =>
-    z.object({
-      // article metadata
-      createdAt: z.date().nullish(),
-      publishedAt: z.date().nullish(),
-      updatedAt: z.date().nullish(),
-      aliases: z.array(z.string()).min(1),
-      summary: z.string().nullish(),
-      category: categoryType.default("власні огляди"),
-      author: z.string().default(SITE.author),
-      sponsor: z.array(z.string()).nullish(),
-      pinned: z.boolean().optional(),
-      canonicalURL: z.string().optional(),
-      hidden: z.boolean().optional(),
-      status: statusType.default("prebuild"),
-      cover: image().nullish(),
-      gallery: z.array(image()).nullish(),
+    z
+      .object({
+        // article metadata
+        createdAt: z.date().nullish(),
+        publishedAt: z.date().nullish(),
+        updatedAt: z.date().nullish(),
+        aliases: z.array(z.string()).min(1),
+        summary: z.string().nullish(),
+        category: categoryType.default("власні огляди"),
+        author: z.string().default(SITE.author),
+        sponsor: z.array(z.string()).nullish(),
+        pinned: z.boolean().optional(),
+        canonicalURL: z.string().optional(),
+        hidden: z.boolean().optional(),
+        status: statusType.default("prebuild"),
+        cover: image().nullish(),
+        gallery: z.array(image()).nullish(),
 
-      // external links
-      externalUrl: z.string().nullish(),
-      contentTgPosts: z.array(z.string()).optional(),
+        // external links
+        externalUrl: z.string().nullish(),
+        contentTgPosts: z.array(z.string()).optional(),
 
-      // taxonomy fields
-      brand: z.string().nullish(), // custom field for drink brand
-      types: z.array(beverageType), // custom field for drink type
-      taste: z.array(z.string()).nullish(), // e.g. orange, tropical, citrus
-      favorite: z.boolean().nullish(), // whether it's a favorite drink
-      container: z.array(containerType).nullish(), // custom field for packaging type
-      sweeteners: z.array(z.string()).nullish(), // e.g. sugar, aspartame, sucralose
-      availability: z.number().min(0).max(5).nullish(), // 0-5 rating for availability in local stores
-      primaryColors: z.array(z.string()).nullish(), // e.g. red, green, blue
-      manufacturer: z.string().nullish(), // custom field for drink manufacturer
-      caffeine: z.number().min(0).max(250).nullish(), // mg per 100ml
-      alco: z.number().min(0).max(50).nullish(), // alcohol percentage
-      volume: z.array(volumeType).nullish(), // liters
-      packager: packagerType.nullish(), // custom field for drink packager
+        // taxonomy fields
+        brand: z.string().nullish(), // custom field for drink brand
+        types: z.array(beverageType), // custom field for drink type
+        taste: z.array(z.string()).nullish(), // e.g. orange, tropical, citrus
+        favorite: z.boolean().nullish(), // whether it's a favorite drink
+        container: z.array(containerType).nullish(), // custom field for packaging type
+        sweeteners: z.array(z.string()).nullish(), // e.g. sugar, aspartame, sucralose
+        availability: z.number().min(0).max(5).nullish(), // 0-5 rating for availability in local stores
+        primaryColors: z.array(z.string()).nullish(), // e.g. red, green, blue
+        manufacturer: z.string().nullish(), // custom field for drink manufacturer
+        caffeine: z.number().min(0).max(250).nullish(), // mg per 100ml
+        alco: z.number().min(0).max(50).nullish(), // alcohol percentage
+        volume: z.array(volumeType).nullish(), // liters
+        packager: packagerType.nullish(), // legacy; superseded by canManufacturer
+        gas: z
+          .array(gasType)
+          .refine(gas => !gas.includes("none") || gas.length === 1, {
+            message: '"none" (still) cannot be combined with other gases',
+          })
+          .nullish(), // co2 / n2 / n2o / none (still)
+        canManufacturer: z.array(z.string()).nullish(), // can maker(s); [] = not marked on the can
 
-      // custom field for related content
-      related: z.array(z.string()).nullish().default([]),
-    }),
+        // nutrition per 100 ml; empty = not on the label (never treat as 0)
+        kcal: z.number().min(0).nullish(),
+        carbs: z.number().min(0).nullish(),
+        sugars: z.number().min(0).nullish(),
+
+        // custom field for related content
+        related: z.array(z.string()).nullish().default([]),
+      })
+      .superRefine((data, ctx) => {
+        // "of which sugars" is part of total carbohydrates
+        if (
+          data.sugars != null &&
+          data.carbs != null &&
+          data.sugars > data.carbs
+        )
+          ctx.addIssue({
+            code: "custom",
+            path: ["sugars"],
+            message: `sugars (${data.sugars}) must not exceed carbs (${data.carbs})`,
+          });
+      }),
 });
 
 // Simple articles collection with rich custom fields set
