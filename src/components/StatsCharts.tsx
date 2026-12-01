@@ -626,6 +626,11 @@ export default function StatsCharts({
     sweetenerData,
     caffeineDistData,
     alcoData,
+    gasData,
+    canManufacturerData,
+    kcalData,
+    sugarsData,
+    sugarFreeCount,
     activityData,
     creationActivityData,
     sponsorData,
@@ -908,6 +913,46 @@ export default function StatsCharts({
               data={alcoData}
               colors={colors}
               height={Math.max(160, alcoData.length * 26)}
+            />
+          </Card>
+        )}
+      </div>
+
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+        {kcalData.length > 0 && (
+          <Card title="Energy, kcal / 100 ml">
+            <HBarChart
+              data={kcalData}
+              mono
+              colors={colors}
+              height={Math.max(160, kcalData.length * 26)}
+            />
+          </Card>
+        )}
+        {sugarsData.length > 0 && (
+          <Card title={`Sugars, g / 100 ml · ${sugarFreeCount} sugar-free`}>
+            <HBarChart
+              data={sugarsData}
+              mono
+              colors={colors}
+              height={Math.max(160, sugarsData.length * 26)}
+            />
+          </Card>
+        )}
+      </div>
+
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+        {gasData.length > 0 && (
+          <Card title="Gas">
+            <DonutChart data={gasData} colors={colors} />
+          </Card>
+        )}
+        {canManufacturerData.length > 0 && (
+          <Card title="Can makers">
+            <HBarChart
+              data={canManufacturerData}
+              colors={colors}
+              height={Math.max(160, canManufacturerData.length * 26)}
             />
           </Card>
         )}

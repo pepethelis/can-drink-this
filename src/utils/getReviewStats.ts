@@ -1,3 +1,5 @@
+import { canManufacturerLabel, gasLabel } from "@/utils/drinkFacts";
+
 export type ReviewItem = {
   data: {
     category: string;
@@ -10,6 +12,10 @@ export type ReviewItem = {
     sweeteners?: string[] | null;
     caffeine?: number | null;
     alco?: number | null;
+    gas?: string[] | null;
+    canManufacturer?: string[] | null;
+    kcal?: number | null;
+    sugars?: number | null;
     favorite?: boolean | null;
     publishedAt?: Date | string | null;
     createdAt?: Date | string | null;
@@ -34,6 +40,12 @@ export type ReviewStatsData = {
   sweetenerData: [string, number][];
   caffeineDistData: [string, number][];
   alcoData: [string, number][];
+  gasData: [string, number][];
+  canManufacturerData: [string, number][];
+  kcalData: [string, number][];
+  sugarsData: [string, number][];
+  /** Reviews with `sugars === 0`; reviews without the value are not counted. */
+  sugarFreeCount: number;
   activityData: [string, number][];
   creationActivityData: [string, number][];
   sponsorData: [string, number][];
@@ -48,6 +60,35 @@ function countValues(
     for (const value of getValues(review))
       counts.set(value, (counts.get(value) ?? 0) + 1);
   return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+}
+
+/**
+ * Histogram over fixed ranges, kept in range order (not by count). Exactly 0
+ * gets its own bar; a value v lands in the first range with v <= edge.
+ * Missing values are skipped: an empty field means "not on the label", not 0.
+ */
+function bucketize(
+  values: (number | null | undefined)[],
+  edges: number[]
+): [string, number][] {
+  const labels = [
+    "0",
+    ...edges.map((edge, i) => `${i === 0 ? 0 : edges[i - 1]}–${edge}`),
+    `${edges[edges.length - 1]}+`,
+  ];
+  const counts = labels.map(() => 0);
+  let any = false;
+  for (const v of values) {
+    if (v == null) continue;
+    any = true;
+    if (v === 0) counts[0]++;
+    else {
+      const i = edges.findIndex(edge => v <= edge);
+      counts[i === -1 ? labels.length - 1 : i + 1]++;
+    }
+  }
+  if (!any) return [];
+  return labels.map((label, i): [string, number] => [label, counts[i]]);
 }
 
 function toDate(d: Date | string | null | undefined): Date | null {
@@ -109,9 +150,7 @@ export default function getReviewStats(
   const postingGapMap = new Map<string, { totalDays: number; count: number }>();
   for (const review of reviews) {
     const caffeineKey =
-      review.data.caffeine != null
-        ? `${review.data.caffeine} mg`
-        : "UNKNOWN";
+      review.data.caffeine != null ? `${review.data.caffeine} mg` : "UNKNOWN";
     caffeineMap.set(caffeineKey, (caffeineMap.get(caffeineKey) ?? 0) + 1);
     const alcoKey =
       review.data.alco != null && review.data.alco !== 0
@@ -198,6 +237,21 @@ export default function getReviewStats(
       .slice(0, 12),
     caffeineDistData: [...caffeineMap.entries()].sort((a, b) => b[1] - a[1]),
     alcoData: [...alcoMap.entries()].sort((a, b) => b[1] - a[1]),
+    gasData: countValues(reviews, review =>
+      (review.data.gas ?? []).map(gasLabel)
+    ),
+    canManufacturerData: countValues(reviews, review =>
+      (review.data.canManufacturer ?? []).map(canManufacturerLabel)
+    ),
+    kcalData: bucketize(
+      reviews.map(review => review.data.kcal),
+      [10, 20, 30, 40, 50]
+    ),
+    sugarsData: bucketize(
+      reviews.map(review => review.data.sugars),
+      [2.5, 5, 7.5, 10, 12.5]
+    ),
+    sugarFreeCount: reviews.filter(review => review.data.sugars === 0).length,
     activityData: [...activityMap.entries()].sort(([a], [b]) =>
       a.localeCompare(b)
     ),
