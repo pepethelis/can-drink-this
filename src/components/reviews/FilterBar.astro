@@ -54,70 +54,101 @@ const ALL_FILTER_KEYS = [
 ---
 
 <!-- Filter bar -->
-<div id="filter-bar" class="mb-4 grid grid-cols-2 gap-2 lg:grid-cols-3">
-  <FilterDropdown
-    filterKey="category"
-    label="Category"
-    tooltip="Категорія огляду"
-    options={categories}
-  />
-  <FilterDropdown
-    filterKey="author"
-    label="Author"
-    tooltip="Автор огляду"
-    options={authors}
-  />
-  <FilterDropdown
-    filterKey="type"
-    label="Type"
-    tooltip="Тип напою"
-    options={types}
-  />
-  <FilterBrandDropdown
-    label="Brand"
-    tooltip="Бренд напою"
-    groups={brandGroups}
-  />
-  <FilterDropdown
-    filterKey="container"
-    label="Container"
-    tooltip="Контейнери, у яких можна знайти конкретний напій. Конкретний напій може бути у кількох видах контейнерів"
-    options={containers}
-  />
-  <FilterDropdown
-    filterKey="gas"
-    label="Gas"
-    tooltip="Газ, яким насичений напій (за етикеткою). still — негазований"
-    options={gases}
-    optionLabel={gasLabel}
-  />
-  <FilterDropdown
-    filterKey="canmaker"
-    label="Can maker"
-    tooltip="Виробник алюмінієвої банки"
-    options={canMakers}
-    optionLabel={canManufacturerLabel}
-  />
-  <FilterDropdown
-    filterKey="sponsor"
-    label="Sponsor"
-    tooltip="Спонсор огляду"
-    options={sponsors}
-  />
-  <FilterMultiSelect
-    filterKey="taste"
-    label="Taste"
-    tooltip="Смак напою"
-    options={tastes}
-  />
-  <FilterMultiSelect
-    filterKey="color"
-    label="Color"
-    tooltip="Основний колір упаковки"
-    options={colors}
-  />
-  {
-    /* Availability filter temporarily hidden. Filtering logic is kept, so
+<div id="filter-bar" class="mb-4">
+  <!-- Primary filters: always visible -->
+  <div class="grid grid-cols-2 gap-2 sm:grid-cols-4">
+    <FilterDropdown
+      filterKey="category"
+      label="Category"
+      tooltip="Категорія огляду"
+      options={categories}
+    />
+    <FilterDropdown
+      filterKey="author"
+      label="Author"
+      tooltip="Автор огляду"
+      options={authors}
+    />
+    <FilterDropdown
+      filterKey="type"
+      label="Type"
+      tooltip="Тип напою"
+      options={types}
+    />
+    <FilterBrandDropdown
+      label="Brand"
+      tooltip="Бренд напою"
+      groups={brandGroups}
+    />
+  </div>
+
+  <div class="mt-2 flex justify-end">
+    <button
+      type="button"
+      id="more-filters-btn"
+      class="more-filters-btn"
+      aria-expanded="false"
+      aria-controls="more-filters"
+    >
+      More filters
+      <span id="more-filters-count" class="more-filters-count" hidden></span>
+      <svg
+        class="more-filters-chevron"
+        width="10"
+        height="6"
+        viewBox="0 0 10 6"
+        aria-hidden="true"
+        ><path d="M0 0l5 6 5-6z" fill="currentColor"></path></svg
+      >
+    </button>
+  </div>
+
+  <!-- Secondary filters: collapsed; auto-expanded while one of them is active -->
+  <div
+    id="more-filters"
+    class="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4"
+    hidden
+  >
+    <FilterDropdown
+      filterKey="container"
+      label="Container"
+      tooltip="Контейнери, у яких можна знайти конкретний напій. Конкретний напій може бути у кількох видах контейнерів"
+      options={containers}
+    />
+    <FilterDropdown
+      filterKey="gas"
+      label="Gas"
+      tooltip="Газ, яким насичений напій (за етикеткою). still — негазований"
+      options={gases}
+      optionLabel={gasLabel}
+    />
+    <FilterDropdown
+      filterKey="canmaker"
+      label="Can maker"
+      tooltip="Виробник алюмінієвої банки"
+      options={canMakers}
+      optionLabel={canManufacturerLabel}
+    />
+    <FilterDropdown
+      filterKey="sponsor"
+      label="Sponsor"
+      tooltip="Спонсор огляду"
+      options={sponsors}
+    />
+    <FilterMultiSelect
+      filterKey="taste"
+      label="Taste"
+      tooltip="Смак напою"
+      options={tastes}
+    />
+    <FilterMultiSelect
+      filterKey="color"
+      label="Color"
+      tooltip="Основний колір упаковки"
+      options={colors}
+    />
+    {
+      /* Availability filter temporarily hidden. Filtering logic is kept, so
        old ?availability= links still apply (and show a removable chip).
        To restore, uncomment:
     <FilterMultiSelect
@@ -127,22 +158,23 @@ const ALL_FILTER_KEYS = [
       options={Astro.props.availValues}
     />
     */
-  }
-  <FilterBoolToggle
-    filterKey="favorite"
-    label="Favorites"
-    tooltip="Тільки улюблені напої"
-    icon="★"
-    activeLabel="Favorites only"
-  />
-  <FilterBoolToggle
-    filterKey="sugarfree"
-    label="Sugar-free"
-    tooltip="Тільки напої з 0 г цукрів на 100 мл. Огляди, де цукри не вказані, не враховуються"
-    icon={null}
-    activeLabel="Sugar-free only"
-    badge="0 g"
-  />
+    }
+    <FilterBoolToggle
+      filterKey="favorite"
+      label="Favorites"
+      tooltip="Тільки улюблені напої"
+      icon="★"
+      activeLabel="Favorites only"
+    />
+    <FilterBoolToggle
+      filterKey="sugarfree"
+      label="Sugar-free"
+      tooltip="Тільки напої з 0 г цукрів на 100 мл. Огляди, де цукри не вказані, не враховуються"
+      icon={null}
+      activeLabel="Sugar-free only"
+      badge="0 g"
+    />
+  </div>
 </div>
 
 <!-- Active filter badges -->
@@ -192,6 +224,17 @@ const ALL_FILTER_KEYS = [
   ] as const;
   const MULTI_KEYS = ["taste", "color", "availability"] as const;
   const BOOL_KEYS = ["favorite", "sugarfree"] as const;
+  // Filters rendered inside the collapsed "More filters" panel
+  const MORE_KEYS = [
+    "container",
+    "gas",
+    "canmaker",
+    "sponsor",
+    "taste",
+    "color",
+    "favorite",
+    "sugarfree",
+  ] as const;
   type SingleKey = (typeof SINGLE_KEYS)[number];
   type MultiKey = (typeof MULTI_KEYS)[number];
 
@@ -311,9 +354,7 @@ const ALL_FILTER_KEYS = [
         `.dd-option[data-value="${CSS.escape(active)}"]`
       );
       const labelText =
-        active && activeOpt
-          ? activeOpt.dataset.label || active
-          : "All";
+        active && activeOpt ? activeOpt.dataset.label || active : "All";
       if (label) label.textContent = labelText;
       if (trigger) trigger.toggleAttribute("data-active", !!active);
       root.querySelectorAll<HTMLElement>(".dd-option").forEach(opt => {
@@ -467,6 +508,33 @@ const ALL_FILTER_KEYS = [
     }
   }
 
+  // ── "More filters" panel ──────────────────────────────────────────────────────
+  function setMoreOpen(open: boolean) {
+    const panel = document.getElementById("more-filters");
+    const btn = document.getElementById("more-filters-btn");
+    if (!panel || !btn) return;
+    panel.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+  }
+
+  // Shows how many hidden filters are active and opens the panel when any is,
+  // so an active filter is never out of sight. Never auto-closes.
+  function updateMoreFilters(params: URLSearchParams) {
+    const active = MORE_KEYS.filter(key => {
+      const v = params.get(key);
+      return (BOOL_KEYS as readonly string[]).includes(key) ? v === "1" : !!v;
+    }).length;
+    const countEl = document.getElementById("more-filters-count");
+    if (countEl) {
+      countEl.textContent = String(active);
+      countEl.hidden = active === 0;
+    }
+    document
+      .getElementById("more-filters-btn")
+      ?.toggleAttribute("data-active", active > 0);
+    if (active > 0) setMoreOpen(true);
+  }
+
   // ── Push state ────────────────────────────────────────────────────────────────
   function pushFilter(params: URLSearchParams) {
     const qs = params.toString();
@@ -479,6 +547,7 @@ const ALL_FILTER_KEYS = [
     updateControls(params);
     updateBadges(params);
     updateAvailability(params);
+    updateMoreFilters(params);
   }
 
   function clearAllFilters() {
@@ -488,6 +557,7 @@ const ALL_FILTER_KEYS = [
     updateControls(empty);
     updateBadges(empty);
     updateAvailability(empty);
+    updateMoreFilters(empty);
   }
 
   function init() {
@@ -496,6 +566,7 @@ const ALL_FILTER_KEYS = [
     updateControls(params);
     updateBadges(params);
     updateAvailability(params);
+    updateMoreFilters(params);
   }
 
   // ── Events ────────────────────────────────────────────────────────────────────
@@ -507,6 +578,14 @@ const ALL_FILTER_KEYS = [
         r.classList.remove("dd-open", "ms-open");
       });
   }
+
+  document.getElementById("filter-bar")?.addEventListener("click", e => {
+    if (!(e.target as HTMLElement).closest("#more-filters-btn")) return;
+    const panel = document.getElementById("more-filters");
+    if (!panel) return;
+    closeAllDropdowns();
+    setMoreOpen(panel.hidden);
+  });
 
   document.getElementById("filter-bar")?.addEventListener("click", e => {
     const trigger = (e.target as HTMLElement).closest<HTMLElement>(
@@ -586,3 +665,49 @@ const ALL_FILTER_KEYS = [
   window.addEventListener("popstate", init);
   document.addEventListener("astro:page-load", init);
 </script>
+
+<style>
+  .more-filters-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.3rem 0.625rem;
+    border-radius: 0.5rem;
+    border: 1px solid transparent;
+    font-size: 0.75rem;
+    color: color-mix(in srgb, var(--foreground) 60%, transparent);
+    cursor: pointer;
+    transition:
+      color 0.15s,
+      background-color 0.15s;
+  }
+  .more-filters-btn:hover,
+  .more-filters-btn[aria-expanded="true"] {
+    background: var(--muted);
+    color: var(--foreground);
+  }
+  .more-filters-btn:focus-visible {
+    outline: none;
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+  }
+  .more-filters-btn[data-active] {
+    color: var(--accent);
+  }
+  .more-filters-count {
+    min-width: 1.1rem;
+    padding: 0 0.3rem;
+    border-radius: 9999px;
+    background: var(--accent);
+    color: var(--background);
+    font-size: 0.65rem;
+    line-height: 1.1rem;
+    text-align: center;
+  }
+  .more-filters-chevron {
+    opacity: 0.6;
+    transition: transform 0.15s;
+  }
+  .more-filters-btn[aria-expanded="true"] .more-filters-chevron {
+    transform: rotate(180deg);
+  }
+</style>

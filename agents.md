@@ -212,6 +212,8 @@ Key fields:
 
 `src/pages/reviews/index.astro` renders all reviews at build time with `data-*` attributes and computes filter option maps server-side. `src/components/reviews/FilterBar.astro` renders the controls and owns all client-side filtering JS; sub-components are `FilterDropdown.astro`, `FilterBrandDropdown.astro`, `FilterMultiSelect.astro`, `FilterBoolToggle.astro` (all in `src/components/reviews/`).
 
+- **Layout**: primary filters (category, author, type, brand) are always visible; the rest sit in a collapsed "More filters" panel (`MORE_KEYS` in the script). The button shows how many hidden filters are active, and the panel opens by itself whenever one is (it never auto-closes). Keep both rows inside `#filter-bar` — all event handlers delegate from it
+- Dropdown triggers show the option's `data-label` (set by `FilterDropdown`'s `optionLabel`), falling back to the raw value
 - **Single-select** (`SINGLE_KEYS`): category, author, type, brand, container, gas, canmaker (`canManufacturer`), sponsor — custom `<div class="dd-root">` dropdowns with solid CSS panels (no native `<select>` to avoid OS-rendered blur)
 - **Multi-select** (`MULTI_KEYS`): taste, color, availability — checkbox dropdowns. The availability control is temporarily commented out in `FilterBar.astro` (its filtering logic stays, so `?availability=` links still work) (`<div class="ms-root">`), OR matching, comma-separated in URL (e.g. `?taste=citrus,orange`)
 - **Boolean toggles** (`BOOL_KEYS`): favorite (`?favorite=1`), sugar-free (`?sugarfree=1`, matches `sugars === 0` only — reviews without `sugars` never match) — `FilterBoolToggle.astro`; its `activeLabel`/`icon` props drive the button text and the active badge
