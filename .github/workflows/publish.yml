@@ -91,6 +91,28 @@ jobs:
         with:
           path: site/dist
 
+  # Updates the master post Telegraph page (same URL, editPage) from
+  # content/posts/master post.md. Separate job so a Telegraph outage never
+  # blocks the site deploy. Skips itself when the TELEGRAPH_TOKEN secret is not
+  # set. One-time setup: create the page with
+  #   python .github/scripts/telegraph_master_post.py . --create
+  # and store the printed path as the TELEGRAPH_PATH repository variable.
+  telegraph:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout content (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update Telegraph master post
+        env:
+          TELEGRAPH_TOKEN: ${{ secrets.TELEGRAPH_TOKEN }}
+          TELEGRAPH_PATH: ${{ vars.TELEGRAPH_PATH }}
+          TELEGRAPH_AUTHOR_NAME: ${{ vars.TELEGRAPH_AUTHOR_NAME }}
+          TELEGRAPH_AUTHOR_URL: ${{ vars.TELEGRAPH_AUTHOR_URL }}
+        run: python3 -I .github/scripts/telegraph_master_post.py .
+
   # Deploy runs as its own job (GitHub's starter-workflow layout) instead of
   # right after the upload in `build`. deploy-pages looks the artifact up
   # through a backend that can lag the upload by a moment; called ~0.3 s after
