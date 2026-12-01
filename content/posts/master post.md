@@ -150,6 +150,7 @@ Battery juiced:
 
 **Best shot:** 
 - [[Best shot blueberry|Best shot blueberry]]
+- [[Best shot original]]
 
 
 **Jett:** 
@@ -429,6 +430,10 @@ Hell ice coffee:
 - [[Pangaia lychee&rose|lychee&rose]]
 - [[Pangaia strawberry&mint|strawberry&mint]]
 
+**Becherovka beton:**
+- [[Becherovka beton original]]
+- [[Becherovka beton grapefruit|Becherovka beton grapefruit]]
+
 
 - [[Johan Freitag gin&tonic]]
 - [[Sangria Don Garcia]]
@@ -610,5 +615,3 @@ Hell ice coffee:
 - [[Молокія йогурт персик+обіпиха]]
 - [[Canada dry ginger ale|Canada dry ginger ale]]
 - [[Otaka комбуча персик|Otaka комбуча персик]]
-
----
