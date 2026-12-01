@@ -119,3 +119,9 @@ Before approving a review:
 - **Subscribers** — Community submissions
 
 All categories follow the same quality standards. Subscriber reviews may need additional fact-checking.
+
+## 🔀 Git Commits
+
+- Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): summary` — e.g. `ci: move publish cron off the top of the hour`, `feat(reviews): add kcal, carbs and sugars fields`.
+- Write commit messages in English.
+- No `Co-Authored-By` trailers or other AI attribution lines.
