@@ -594,6 +594,8 @@ export default function StatsCharts({
 
   const isAuthorFiltered = category === "own" || selectedAuthor !== null;
   const isCategoryFiltered = category !== "all";
+  // Favorites and sponsored items only apply to the owner's reviews
+  const isOwnerStatsDisabled = category !== "all" && category !== "own";
 
   // "By category" chart always shows the full scope (all reviews) but greyed when filtered
   const displayCategoryData = allStats.categoryData;
@@ -757,13 +759,21 @@ export default function StatsCharts({
 
       {/* Summary stats */}
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-        {[
-          [totalReviews, "Reviews"],
-          [brandsCount, "Brands"],
-          [favoritesCount, "Favorite Drinks"],
-          [sponsoredCount, "Sponsored Items"],
-        ].map(([value, label]) => (
-          <div key={label} className="rounded-lg bg-muted p-4 text-center">
+        {(
+          [
+            [totalReviews, "Reviews", false],
+            [brandsCount, "Brands", false],
+            [favoritesCount, "Favorite Drinks", isOwnerStatsDisabled],
+            [sponsoredCount, "Sponsored Items", isOwnerStatsDisabled],
+          ] as const
+        ).map(([value, label, disabled]) => (
+          <div
+            key={label}
+            aria-disabled={disabled || undefined}
+            className={`rounded-lg bg-muted p-4 text-center transition-all duration-300 ${
+              disabled ? "pointer-events-none opacity-35 grayscale select-none" : ""
+            }`}
+          >
             <div className="text-3xl font-bold text-accent">{value}</div>
             <div className="mt-1 text-xs tracking-widest text-foreground/50 uppercase">
               {label}
