@@ -26,7 +26,7 @@ pinned: true
 # Дружні огляди
 Маю цікаві огляди, які я сам навряд чи зроблю, а якщо і зроблю, то не скоро
 
-## ***Сатана:***
+## ***Сатана***
 - [[Pitbull army|PITBULL ARMY]]
 - [[Своя лінія reCharge|Своя лінія reCharge]]
 - [[Monster mega lo-carb|Monster mega lo-carb 0,71]]
@@ -37,13 +37,13 @@ pinned: true
 - [[content/reviews/friendly/Sanb_s/Monster Lando Norris|Monster Lando Norris]]
 - [[Arizona energy watermelon|Arizona energy watermelon]]
 
-## ***Super_skrulling:***
+## ***Super_skrulling***
 - [[content/reviews/friendly/Super_skrull/Monster juiced pipeline punch|Monster juiced pipeline punch]]
 - [[Monster ultra rosa|Monster ultra rosa]]
 - [[Monster java 300 french vanilla]]
 - [[Monster reserve orange dreamsicle|Monster reserve orange dreamsicle]]
 
-## ***Сонічка:***
+## ***Сонічка***
 - [[Monster java 300 mocha]]
 - [[Oshee cyberpunk lychee-jasmine]]
 - [[Oshee cyberpunk bubble gum]]
