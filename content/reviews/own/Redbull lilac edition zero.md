@@ -40,7 +40,7 @@ favorite:
 tags:
 telegram_format: html
 ---
-**Redbull lilac edition zero**. Офіційний смак - рожевий грейпфрут і трав
+**Redbull lilac edition zero**. Офіційний смак - рожевий грейпфрут і трави
 
 Пахне супер класно і супер приємно. І що цікаво, зовсім не пахне як звичайний грейпфрут (тобто по запаху точно не [[content/reviews/own/Monster ultra fantasy ruby red|Monster ultra fantasy ruby red]]). Складно описати, але мені пахне скоріше як якийсь сорт зеленого винограду. Виходить що запах супер унікальний та супер приємний
 
