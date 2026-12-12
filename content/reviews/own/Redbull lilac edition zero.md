@@ -2,9 +2,9 @@
 aliases:
   - Redbull lilac edition zero
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/40693
+publishedAt: 2026-12-12
 createdAt: 2026-11-08
 cover: "[[IMG_9674.jpeg]]"
 types:
@@ -38,6 +38,7 @@ availability: 3.5
 availability_new: 2
 favorite:
 tags:
+telegram_format: html
 ---
 **Redbull lilac edition zero**. Офіційний смак - рожевий грейпфрут і трав
 

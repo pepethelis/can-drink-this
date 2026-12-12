@@ -5,9 +5,9 @@ aliases:
   - Джет ківі-яблуко
   - Джет зелений
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/40701
+publishedAt: 2026-12-12
 createdAt: 2026-11-14
 cover: "[[IMG_9810.jpeg]]"
 types:
@@ -41,6 +41,7 @@ availability_new: 3
 favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-jett-zi-smakom-kivi-ta-yabluka-08l-pet-ua-4820002713991
+telegram_format: html
 ---
 **Jett kivi-apple**, також відомий як джет зелений. Офіційний смак - яблуко-ківі
 
