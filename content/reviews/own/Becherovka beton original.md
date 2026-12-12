@@ -2,9 +2,9 @@
 aliases:
   - Becherovka beton original
 summary: Шок, я пʼю БЕТОН
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/40570
+publishedAt: 2026-12-05
 createdAt: 2026-11-19
 cover: "[[IMG_0014.jpeg]]"
 types:
@@ -41,6 +41,7 @@ availability_new:
 favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-gazovaniy-beton-original-45-250-ml-ua-8594405112113
+telegram_format: html
 ---
 **Becherovka beton original**. Офіційний смак - тонік
 

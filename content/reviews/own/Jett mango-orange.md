@@ -5,9 +5,9 @@ aliases:
   - Джет манго-апельсин
   - Джет помаранчевий
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/40562
+publishedAt: 2026-12-05
 createdAt: 2026-11-07
 cover: "[[IMG_9573.jpeg]]"
 types:
@@ -43,6 +43,7 @@ related:
   - "[[Shake zero orange crush|Shake zero orange crush]]"
 listexUrls:
   - https://listex.info/uk/product/energetichniy-bezalkogolniy-napiy-dzhett-zi-smakom-mango-ta-apelsina-jett-banka-033l-ua-4820002713601
+telegram_format: html
 ---
 **Jett mango-orange**, також відомий як джет помаранчевий. Офіційний смак - манго-апельсин
 
