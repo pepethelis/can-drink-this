@@ -47,7 +47,7 @@ related:
   - "[[Hell classic]]"
   - "[[Battery black]]"
   - "[[Воля червона]]"
-  - "[[content/reviews/own/NS original]]"
+  - "[[content/reviews/own/NS original|NS original]]"
 tags:
 listexUrls:
   - https://listex.info/uk/product/non-stop-napiy-bezalkogolniy-energetichniy-silnogazovaniy-033-l-ua-4820252126633

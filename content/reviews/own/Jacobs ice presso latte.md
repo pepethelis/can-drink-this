@@ -34,7 +34,7 @@ availability: 4
 availability_new: 4
 related:
   - "[[Hell ice coffee latte]]"
-  - "[[content/reviews/own/Hell ice coffee strawberry latte]]"
+  - "[[content/reviews/own/Hell ice coffee strawberry latte|Hell ice coffee strawberry latte]]"
 tags:
 listexUrls:
   - https://listex.info/uk/product/napiy-molochniy-z-kavoyu-ayspresso-latte-sterilizovaniy-250mlx12-ua-8711000710227
