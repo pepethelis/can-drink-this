@@ -1,3 +1,5 @@
+formulas:
+  eff_types: if(types.isEmpty(), product.asFile().properties.types, types)
 views:
   - type: table
     name: own
@@ -23,7 +25,7 @@ views:
     filters:
       and:
         - file.folder.startsWith("content/reviews/friendly")
-        - types.isEmpty()
+        - formula.eff_types.isEmpty()
   - type: table
     name: all
     filters:

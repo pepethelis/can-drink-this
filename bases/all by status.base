@@ -2,6 +2,8 @@ filters:
   and:
     - file.folder.startsWith("content/reviews")
 formulas:
+  eff_types: if(types.isEmpty(), product.asFile().properties.types, types)
+  eff_volume: if(volume.isEmpty(), product.asFile().properties.volume, volume)
   Untitled: if(cover, "", "no cover")
 views:
   - type: table
@@ -13,7 +15,7 @@ views:
         - status == "to publish"
     order:
       - file.name
-      - types
+      - formula.eff_types
       - createdAt
     sort:
       - property: createdAt
@@ -38,8 +40,8 @@ views:
       - file.name
       - related
       - sponsor
-      - volume
-      - types
+      - formula.eff_volume
+      - formula.eff_types
     sort: []
   - type: table
     name: Wait to enrich
@@ -66,7 +68,7 @@ views:
         - status == "published"
     order:
       - file.name
-      - types
+      - formula.eff_types
     sort:
       - property: publishedAt
         direction: DESC

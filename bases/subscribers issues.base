@@ -1,6 +1,10 @@
 filters:
   and:
     - file.folder.startsWith("content/reviews/subscribers")
+formulas:
+  eff_alco: if(alco.isEmpty(), product.asFile().properties.alco, alco)
+  eff_caffeine: if(caffeine.isEmpty(), product.asFile().properties.caffeine, caffeine)
+  eff_types: if(types.isEmpty(), product.asFile().properties.types, types)
 views:
   - type: table
     name: aliases is empty
@@ -12,6 +16,7 @@ views:
     filters:
       and:
         - types.isEmpty()
+        - product.isEmpty()
   - type: table
     name: published, but not full
     filters:
@@ -23,11 +28,11 @@ views:
             - externalUrl.isEmpty()
             - publishedAt.isEmpty()
             - and:
-                - types.containsAny("energy")
-                - caffeine.isEmpty()
+                - formula.eff_types.containsAny("energy")
+                - formula.eff_caffeine.isEmpty()
             - and:
-                - types.containsAny("alco")
-                - alco.isEmpty()
+                - formula.eff_types.containsAny("alco")
+                - formula.eff_alco.isEmpty()
             - externalUrl.isEmpty()
   - type: table
     name: to publish, but not full
@@ -38,8 +43,8 @@ views:
             - cover.isEmpty()
             - cover == link("default.png")
             - and:
-                - types.containsAny("energy")
-                - caffeine.isEmpty()
+                - formula.eff_types.containsAny("energy")
+                - formula.eff_caffeine.isEmpty()
             - and:
-                - types.containsAny("alco")
-                - alco.isEmpty()
+                - formula.eff_types.containsAny("alco")
+                - formula.eff_alco.isEmpty()

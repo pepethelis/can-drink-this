@@ -1,0 +1,67 @@
+# Products (docs/products.md): label data shared by several reviews of one drink.
+# Facts that a review leaves empty come from its product; the "reviews" views
+# show the effective value through formulas (review value first, then product).
+formulas:
+  eff_brand: if(brand.isEmpty(), product.asFile().properties.brand, brand)
+  eff_volume: if(volume.isEmpty(), product.asFile().properties.volume, volume)
+  eff_caffeine: if(caffeine.isEmpty(), product.asFile().properties.caffeine, caffeine)
+  eff_kcal: if(kcal.isEmpty(), product.asFile().properties.kcal, kcal)
+  eff_sugars: if(sugars.isEmpty(), product.asFile().properties.sugars, sugars)
+  eff_sweeteners: if(sweeteners.isEmpty(), product.asFile().properties.sweeteners, sweeteners)
+  reviews: file.backlinks.length
+views:
+  - type: table
+    name: products
+    filters:
+      and:
+        - file.folder.startsWith("content/products")
+    order:
+      - file.name
+      - aliases
+      - brand
+      - volume
+      - caffeine
+      - kcal
+      - carbs
+      - sugars
+      - sweeteners
+      - gas
+      - canManufacturer
+      - availability
+      - formula.reviews
+  - type: table
+    name: products without label data
+    filters:
+      and:
+        - file.folder.startsWith("content/products")
+        - or:
+            - caffeine.isEmpty()
+            - kcal.isEmpty()
+            - sweeteners.isEmpty()
+            - gas.isEmpty()
+    order:
+      - file.name
+      - brand
+      - caffeine
+      - kcal
+      - sweeteners
+      - gas
+  - type: table
+    name: reviews with product
+    filters:
+      and:
+        - file.folder.startsWith("content/reviews")
+        - "!product.isEmpty()"
+    groupBy:
+      property: product
+      direction: ASC
+    order:
+      - file.name
+      - author
+      - product
+      - formula.eff_brand
+      - formula.eff_volume
+      - formula.eff_caffeine
+      - formula.eff_kcal
+      - formula.eff_sugars
+      - formula.eff_sweeteners

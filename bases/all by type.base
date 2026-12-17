@@ -1,6 +1,8 @@
 filters:
   and:
     - file.folder.startsWith("content/reviews")
+formulas:
+  eff_types: if(types.isEmpty(), product.asFile().properties.types, types)
 views:
   - type: table
     name: all
@@ -9,79 +11,79 @@ views:
     name: alco
     filters:
       and:
-        - types.containsAny("alco")
+        - formula.eff_types.containsAny("alco")
   - type: table
     name: alco-energy
     filters:
       and:
-        - types.containsAll("alco", "energy")
+        - formula.eff_types.containsAll("alco", "energy")
   - type: table
     name: ayran
     filters:
       and:
-        - types.containsAny("ayran")
+        - formula.eff_types.containsAny("ayran")
   - type: table
     name: coffee
     filters:
       and:
-        - types.containsAny("coffee")
+        - formula.eff_types.containsAny("coffee")
   - type: table
     name: energy
     filters:
       and:
-        - types.containsAny("energy")
+        - formula.eff_types.containsAny("energy")
   - type: table
     name: energy coffee
     filters:
       and:
-        - types == ["energy","coffee"]
+        - formula.eff_types == ["energy","coffee"]
   - type: table
     name: energy kombucha
     filters:
       and:
-        - types == ["energy","kombucha"]
+        - formula.eff_types == ["energy","kombucha"]
   - type: table
     name: energy tea
     filters:
       and:
-        - types == ["energy","tea"]
+        - formula.eff_types == ["energy","tea"]
   - type: table
     name: fizzy
     filters:
       and:
-        - types.containsAny("fizzy")
+        - formula.eff_types.containsAny("fizzy")
   - type: table
     name: juice
     filters:
       and:
-        - types.containsAny("juice")
+        - formula.eff_types.containsAny("juice")
   - type: table
     name: kombucha
     filters:
       and:
-        - types.containsAny("kombucha")
+        - formula.eff_types.containsAny("kombucha")
   - type: table
     name: kvass
     filters:
       and:
-        - types.containsAny("kvass")
+        - formula.eff_types.containsAny("kvass")
   - type: table
     name: plant-based
     filters:
       and:
-        - types.containsAny("plant-based")
+        - formula.eff_types.containsAny("plant-based")
   - type: table
     name: tea
     filters:
       and:
-        - types.containsAny("tea")
+        - formula.eff_types.containsAny("tea")
   - type: table
     name: water
     filters:
       and:
-        - types.containsAny("water")
+        - formula.eff_types.containsAny("water")
   - type: table
     name: yogurt
     filters:
       and:
-        - types.containsAny("yogurt")
+        - formula.eff_types.containsAny("yogurt")

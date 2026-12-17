@@ -12,6 +12,7 @@ views:
     filters:
       and:
         - types.isEmpty()
+        - product.isEmpty()
   - type: table
     name: published, but not full
     filters:
