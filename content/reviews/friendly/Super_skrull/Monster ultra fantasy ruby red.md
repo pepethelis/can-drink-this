@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-fantasy-ruby-red]]"
 author: super_skrull
 aliases:
   - Monster ultra fantasy ruby red
@@ -6,16 +7,6 @@ summary:
 status: published
 publishedAt: 2026-10-20
 cover: "[[photo_2026-10-20_09-56-20.jpg]]"
-types:
-  - energy
-brand: monster/ultra
-taste:
-  - citrus
-  - grapefruit
-container:
-  - can
-volume:
-  - "0.5"
 externalUrl: https://t.me/super_skrulling/4522
 ---
 M∅NSTER ENERGY ULTRA FANTASY RUBY RED

@@ -1,4 +1,5 @@
 ---
+product: "[[hell-goji-berry]]"
 aliases:
   - Hell goji berry
   - Hell blue

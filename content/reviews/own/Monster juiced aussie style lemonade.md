@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-aussie-style-lemonade]]"
 aliases:
   - Monster juiced aussie style lemonade
   - Монстр пусі лимонад

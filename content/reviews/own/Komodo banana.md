@@ -1,4 +1,5 @@
 ---
+product: "[[komodo-banana]]"
 aliases:
   - Komodo banana
   - Комодо банан

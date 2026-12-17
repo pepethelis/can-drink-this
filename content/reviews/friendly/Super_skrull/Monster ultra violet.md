@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-violet]]"
 author: super_skrull
 aliases:
   - Monster ultra violet
@@ -6,18 +7,7 @@ summary:
 status: published
 publishedAt: 2024-09-06
 cover: "[[photo_2024-09-06_20-01-27.jpg]]"
-types:
-  - energy
-brand: monster/ultra
-taste:
-  - citrus
-  - grape
-container:
-  - can
-volume:
-  - "0.5"
 caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/165
 ---
 **MONSTER ENERGY ULTRA VIOLET**  

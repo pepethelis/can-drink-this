@@ -1,4 +1,5 @@
 ---
+product: "[[burn-fruit-punch]]"
 aliases:
   - Burn fruit punch
   - Бьорн фрут пунш

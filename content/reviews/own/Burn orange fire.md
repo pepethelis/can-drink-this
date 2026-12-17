@@ -1,4 +1,5 @@
 ---
+product: "[[burn-orange-fire]]"
 aliases:
   - Burn orange fire
 status: published

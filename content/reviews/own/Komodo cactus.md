@@ -1,4 +1,5 @@
 ---
+product: "[[komodo-cactus]]"
 aliases:
   - Komodo cactus
   - Комодо кактус

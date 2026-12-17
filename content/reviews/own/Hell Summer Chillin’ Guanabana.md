@@ -1,4 +1,5 @@
 ---
+product: "[[hell-summer-chillin-guanabana]]"
 aliases:
   - Hell Chillin' Guanabana-mango
 status: published

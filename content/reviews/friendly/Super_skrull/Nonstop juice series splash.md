@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-juice-series-splash]]"
 author: super_skrull
 aliases:
   - Nonstop juice series splash
@@ -6,19 +7,8 @@ summary:
 status: published
 publishedAt: 2026-02-26
 cover: "[[photo_2026-02-26_14-57-35.jpg]]"
-types:
-  - energy
-brand: nonstop/juice
 taste:
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/3160
-listexUrls:
-  - https://listex.info/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-sokova-seriya-splesh-05-l-ua-4820252125759
 ---
 **NON STOP SPLASH JUICE SERIES**   
 

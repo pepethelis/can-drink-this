@@ -1,4 +1,5 @@
 ---
+product: "[[mojo-mint-lime]]"
 aliases:
   - Mojo mint-lime
   - Моджо м'ята-лайм

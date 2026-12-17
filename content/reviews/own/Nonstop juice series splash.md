@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-juice-series-splash]]"
 aliases:
   - Nonstop juice series splash
   - Нонстоп сплеш

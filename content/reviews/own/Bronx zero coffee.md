@@ -1,4 +1,5 @@
 ---
+product: "[[bronx-zero-coffee]]"
 aliases:
   - Bronx zero coffee
   - Бронкс зіро кава

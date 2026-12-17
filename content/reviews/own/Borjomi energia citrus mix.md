@@ -1,4 +1,5 @@
 ---
+product: "[[borjomi-energia-citrus-mix]]"
 aliases:
   - Borjomi energia citrus mix
   - Borjomi energia yellow

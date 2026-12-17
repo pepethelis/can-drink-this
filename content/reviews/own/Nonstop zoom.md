@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-zoom]]"
 aliases:
   - Nonstop zoom
   - Нонстоп зум

@@ -1,4 +1,5 @@
 ---
+product: "[[своя-лінія-recharge-wild-dog-cactus]]"
 aliases:
   - Своя лінія recharge wild dog cactus
 status: published

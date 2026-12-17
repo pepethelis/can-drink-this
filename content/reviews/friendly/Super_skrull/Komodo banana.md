@@ -1,21 +1,11 @@
 ---
+product: "[[komodo-banana]]"
 author: super_skrull
 aliases:
   - Komodo banana
 status: published
 publishedAt: 2026-08-29
 cover: "[[photo_2026-08-29_13-24-46.jpg]]"
-types:
-  - energy
-brand: komodo
-taste:
-  - banana
-container:
-  - can
-volume:
-  - "0.25"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/4146
 ---
 **KOMODO BANAN ENERGY DRINK**  

@@ -1,4 +1,5 @@
 ---
+product: "[[mojo-chinotto]]"
 aliases:
   - Mojo chinotto
   - Моджо чінотто

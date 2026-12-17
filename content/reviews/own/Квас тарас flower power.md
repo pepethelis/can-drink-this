@@ -1,4 +1,5 @@
 ---
+product: "[[квас-тарас-flower-power]]"
 aliases:
   - Квас тарас flower power
 status: published

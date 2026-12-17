@@ -1,4 +1,5 @@
 ---
+product: "[[hell-sparkler]]"
 aliases:
   - Hell sparkler
   - Хелл спарклер

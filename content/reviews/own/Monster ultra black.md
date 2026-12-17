@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-black]]"
 aliases:
   - Monster ultra black
   - Монстр ультра чорний

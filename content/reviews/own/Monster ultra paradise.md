@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-paradise]]"
 aliases:
   - Monster ultra paradise
 status: published

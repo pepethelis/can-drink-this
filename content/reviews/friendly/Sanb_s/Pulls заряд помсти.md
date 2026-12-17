@@ -1,4 +1,5 @@
 ---
+product: "[[pulls-заряд-помсти]]"
 author: sanb_s
 aliases:
   - Pulls заряд помсти
@@ -6,19 +7,6 @@ summary:
 status: published
 publishedAt: 2025-06-01
 cover: "[[photo_2026-08-31_18-58-12.jpg]]"
-types:
-  - energy
-brand: pulls
-taste:
-  - barberry
-  - guarana
-  - tutti-frutti
-container:
-  - can
-volume:
-  - "0.25"
-caffeine: 35
-alco: 0
 externalUrl: https://t.me/ukr_satan/5537
 ---
 PULLS заряд помсти⚡️⚡️  

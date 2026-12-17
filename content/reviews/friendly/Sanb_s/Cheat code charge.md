@@ -1,4 +1,5 @@
 ---
+product: "[[cheat-code-charge]]"
 author: sanb_s
 aliases:
   - Cheat code charge
@@ -6,20 +7,7 @@ summary:
 status: published
 publishedAt: 2025-09-26
 cover: "[[photo_2025-09-26_09-54-37.jpg]]"
-types:
-  - energy
-brand: cheat code
-taste:
-  - cherry
-container:
-  - can
-volume:
-  - "0.33"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/6521
-listexUrls:
-  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-cheat-code-charge-zi-smakom-vishni-033l-zb-ua-4820002714004
 ---
 Відразу хочу чирконути про cheat_code з вишневим смаком:  
 

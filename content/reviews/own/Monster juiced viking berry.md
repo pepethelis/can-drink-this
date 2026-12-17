@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-viking-berry]]"
 aliases:
   - Monster juiced viking berry
 summary:

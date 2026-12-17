@@ -1,4 +1,5 @@
 ---
+product: "[[burn-white-gummy-bear]]"
 author: super_skrull
 aliases:
   - Burn white gummy bear
@@ -6,20 +7,7 @@ summary:
 status: published
 publishedAt: 2026-09-07
 cover: "[[photo_2026-09-07_09-56-30.jpg]]"
-types:
-  - energy
-brand: burn
-taste:
-  - gummy bear
-container:
-  - can
-volume:
-  - "0.25"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/4212
-listexUrls:
-  - https://listex.info/uk/product/burn-biliy-zheleyniy-medvedik-napiy-bezalkogolniy-silnoazovaniy-energetichniy-ua-5061013966498
 ---
 **BURN WHITE GUMMY BEAR**  
 

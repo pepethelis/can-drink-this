@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-bad-apple]]"
 author: sanb_s
 aliases:
   - Monster juiced bad apple
@@ -6,20 +7,7 @@ summary:
 status: published
 publishedAt: 2024-11-18
 cover: "[[photo_2024-11-18_09-35-15.jpg]]"
-types:
-  - energy
-brand: monster/juiced
-taste:
-  - apple
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/2775
-listexUrls:
-  - https://listex.info/uk/product/napiy-energetichniy-monster-energy-bad-apple-zb-ua-5061013944830
 ---
 MФNSTER ПОДВІЙНЕ ЯБЛУЧКО😈🍎🍏🤙💨
 

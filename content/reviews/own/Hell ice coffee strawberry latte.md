@@ -1,4 +1,5 @@
 ---
+product: "[[hell-ice-coffee-strawberry-latte]]"
 aliases:
   - Hell ice coffee strawberry latte
 status: published

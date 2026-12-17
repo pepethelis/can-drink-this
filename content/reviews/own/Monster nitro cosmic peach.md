@@ -1,4 +1,5 @@
 ---
+product: "[[monster-nitro-cosmic-peach]]"
 aliases:
   - Monster nitro cosmic peach
   - Monster nitro orange

@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-viking-berry]]"
 author: ritual_huitual
 aliases:
   - Monster juiced viking berry
@@ -6,19 +7,6 @@ status: published
 externalUrl: https://t.me/kallection/37044
 publishedAt: 2026-06-30
 cover: "[[photo_2026-06-30_23-48-15.jpg]]"
-types:
-  - energy
-brand: monster/juiced
-taste:
-  - berries
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
-listexUrls:
-  - https://listex.info/uk/product/napiy-energ-monster-energy-juice-viking-berry-zb-ua-70847898320
 ---
 Огляд на Monster Juiced Viking Berry
 

@@ -1,4 +1,5 @@
 ---
+product: "[[borjomi-energia-citrus-mix]]"
 author: ritual_huitual
 aliases:
   - Borjomi energia citrus mix
@@ -7,21 +8,10 @@ externalUrl: https://t.me/kallection/38271
 publishedAt: 2026-08-22
 createdAt: 2026-08-19
 cover: "[[photo_2026-08-19_18-55-01.jpg]]"
-types:
-  - energy
-brand: borjomi/energia
-taste:
-  - citrus
-container:
-  - can
 primaryColors:
   - orange
   - blue
   - white
-volume:
-  - "0.24"
-caffeine: 30
-alco: 0
 related:
   - "[[Воля червона]]"
   - "[[content/reviews/own/Воля жовта|Воля жовта]]"

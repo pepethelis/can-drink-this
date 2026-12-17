@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-stalker-violet]]"
 author: sanb_s
 aliases:
   - Nonstop stalker violet
@@ -6,22 +7,7 @@ summary:
 status: published
 publishedAt: 2024-07-19
 cover: "[[photo_2024-07-29_22-10-09.jpg]]"
-types:
-  - energy
-brand: nonstop/stalker
-taste:
-  - mango
-  - orange
-container:
-  - can
-volume:
-  - "0.25"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/1300
-listexUrls:
-  - https://listex.info/uk/product/non-stop-stalker-munlayt-napiy-bezalkogolniy-energetichniy-silnogazovaniy-05l-ua-4820252122901
-  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-stalker-munlayt-025l-ua-4820252122895
 ---
 #енергохарчування  
 

@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-violet]]"
 aliases:
   - Monster ultra violet
 summary:

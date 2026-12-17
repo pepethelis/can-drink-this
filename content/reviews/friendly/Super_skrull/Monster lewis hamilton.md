@@ -1,4 +1,5 @@
 ---
+product: "[[monster-lewis-hamilton]]"
 author: super_skrull
 aliases:
   - Monster lewis hamilton
@@ -6,22 +7,7 @@ summary:
 status: published
 publishedAt: 2024-09-14
 cover: "[[photo_2024-09-14_18-47-56.jpg]]"
-types:
-  - energy
-brand: monster/racing
-taste:
-  - peach
-  - nectarine
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/196
-listexUrls:
-  - https://listex.info/product/monster-energy-ful-trotl-nul-cukru-napiy-bezalkogolniy-silnogazovaniy-energetichniy-ua-5056784913123
-  - https://listex.info/uk/product/napiy-energetichniy-monster-hamilton-zero-ba-zb-ua-5060896625461
 ---
 **MONSTER ENERGY LEWIS HAMILTON ZERO SUGAR**  
 Смак: точно не вказано, я визначив як тропічний мультифрукт.  

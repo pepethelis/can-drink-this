@@ -1,4 +1,5 @@
 ---
+product: "[[hell-peach-lemon]]"
 aliases:
   - Hell peach-lemon
   - Hell yellow

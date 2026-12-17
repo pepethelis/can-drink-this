@@ -1,4 +1,5 @@
 ---
+product: "[[battery-juiced-sour-apple]]"
 aliases:
   - Battery juiced sour apple
   - Батарейка яблучна

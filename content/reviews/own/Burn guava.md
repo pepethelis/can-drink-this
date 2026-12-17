@@ -1,4 +1,5 @@
 ---
+product: "[[burn-guava]]"
 aliases:
   - Burn guava
   - Бьорн гуава

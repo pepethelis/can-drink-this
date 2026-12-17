@@ -1,4 +1,5 @@
 ---
+product: "[[redbull-peach-edition]]"
 aliases:
   - Redbull peach edition
 summary:

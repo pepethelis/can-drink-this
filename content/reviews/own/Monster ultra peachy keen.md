@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-peachy-keen]]"
 aliases:
   - Monster ultra peachy keen
 summary:

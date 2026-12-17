@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-20-years-edition]]"
 author: super_skrull
 aliases:
   - Nonstop 20 years edition
@@ -6,19 +7,8 @@ summary:
 status: published
 publishedAt: 2025-10-31
 cover: "[[photo_2025-10-31_09-04-15.jpg]]"
-types:
-  - energy
-brand: nonstop
 taste:
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/2466
-listexUrls:
-  - https://listex.info/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-non-stop-20-rokiv-limitovana-seriya-05-ua-4820252125636
 ---
 **NON STOP 20 YEARS EDITION LIMITED**  
 

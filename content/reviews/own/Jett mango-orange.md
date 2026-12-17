@@ -1,4 +1,5 @@
 ---
+product: "[[jett-mango-orange]]"
 aliases:
   - Jett mango-orange
   - Jett orange

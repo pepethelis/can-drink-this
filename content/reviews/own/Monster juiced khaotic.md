@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-khaotic]]"
 aliases:
   - Monster juiced khaotic
   - Монстр хаотік

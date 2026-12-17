@@ -1,4 +1,5 @@
 ---
+product: "[[jett-kivi-apple]]"
 aliases:
   - Jett kivi-apple
   - Jett green

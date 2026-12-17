@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-pacific-punch]]"
 aliases:
   - Monster juiced pacific punch
 status: published

@@ -1,4 +1,5 @@
 ---
+product: "[[redbull-green-edition]]"
 aliases:
   - Redbull green edition
   - Редбул зелений

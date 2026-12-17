@@ -1,4 +1,5 @@
 ---
+product: "[[battery-unicorn]]"
 aliases:
   - Battery unicorn
   - Батарейка юнікорн

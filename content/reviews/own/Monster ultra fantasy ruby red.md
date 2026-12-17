@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-fantasy-ruby-red]]"
 aliases:
   - Monster ultra fantasy ruby red
 status: published

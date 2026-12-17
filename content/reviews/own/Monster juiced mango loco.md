@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-mango-loco]]"
 aliases:
   - Monster juiced mango loco
   - Монстр манго локо

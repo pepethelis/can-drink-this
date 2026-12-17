@@ -1,4 +1,5 @@
 ---
+product: "[[hell-spritz-lime]]"
 aliases:
   - Hell Spritz Lime
 summary: ватахеел, хелл мохіто

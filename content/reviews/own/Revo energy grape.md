@@ -1,4 +1,5 @@
 ---
+product: "[[revo-energy-grape]]"
 aliases:
   - Revo energy grape
 status: published

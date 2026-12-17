@@ -1,4 +1,5 @@
 ---
+product: "[[своя-лінія-recharge-wild-dog-cactus]]"
 author: sanb_s
 aliases:
   - Своя лінія recharge wild dog cactus
@@ -6,17 +7,7 @@ summary:
 status: published
 publishedAt: 2025-04-23
 cover: "[[photo_2025-04-23_10-01-22.jpg]]"
-types:
-  - energy
-brand: своя лінія
-taste:
-  - cactus
-container:
-  - plastic
-volume:
-  - "1"
 caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/5319
 ---
 Огляд який я заборгував...  

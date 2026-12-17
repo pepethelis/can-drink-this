@@ -1,4 +1,5 @@
 ---
+product: "[[cult-juicy-ocean]]"
 aliases:
   - Cult juicy ocean
 summary:

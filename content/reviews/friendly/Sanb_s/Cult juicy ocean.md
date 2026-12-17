@@ -1,4 +1,5 @@
 ---
+product: "[[cult-juicy-ocean]]"
 author: sanb_s
 aliases:
   - Cult juicy ocean
@@ -6,22 +7,9 @@ summary:
 status: published
 publishedAt: 2025-10-08
 cover:
-types:
-  - energy
-brand: cult
-taste:
-  - ORIGINAL
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/6682
 contentTgPosts:
   - https://t.me/ukr_satan/6682
-listexUrls:
-  - https://listex.info/uk/product/energ-napiy-can-juicy-ocean-zhb-05l-cult-ua-4770477232421
 ---
 CULT juicy ocean🌊  
   

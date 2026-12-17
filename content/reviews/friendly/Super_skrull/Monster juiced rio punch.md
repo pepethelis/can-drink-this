@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-rio-punch]]"
 author: super_skrull
 aliases:
   - Monster juiced rio punch
@@ -6,24 +7,9 @@ summary:
 status: published
 publishedAt: 2025-10-03
 cover: "[[photo_2025-10-03_19-14-09.jpg]]"
-types:
-  - energy
-brand: monster/juiced
-taste:
-  - papaya
-  - blackcurrant
-  - vanilla icecream
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/2299
 contentTgPosts:
   - https://t.me/super_skrulling/2303
-listexUrls:
-  - https://listex.info/product/500-can-x12-monster-rio-punch-2025-ua-ua-5056784903476
 ---
 **PUNCH M∅NSTER RIO PUNCH**  
 

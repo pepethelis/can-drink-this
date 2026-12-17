@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-monarch]]"
 aliases:
   - Monster juiced monarch
   - Монстр монарх

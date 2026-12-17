@@ -1,4 +1,5 @@
 ---
+product: "[[tiger-classic-max]]"
 aliases:
   - Tiger classic max
 summary:

@@ -1,4 +1,5 @@
 ---
+product: "[[monster-lando-norris]]"
 aliases:
   - Monster lando norris
   - Монстр лендо норріс

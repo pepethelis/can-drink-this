@@ -1,4 +1,5 @@
 ---
+product: "[[battery-unicorn]]"
 author: super_skrull
 aliases:
   - Battery unicorn
@@ -6,22 +7,7 @@ summary:
 status: published
 publishedAt: 2024-09-05
 cover: "[[photo_2024-09-05_08-57-16.jpg]]"
-types:
-  - energy
-brand: battery
-taste:
-  - ORIGINAL
-  - cotton candy
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/154
-listexUrls:
-  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-unicorn-05-zb-ua-4820250943904
-  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-battery-unicorn-033-zb-ua-4820250943928
 ---
 **BATTERY UNICRON** від Карлсберг Україна  
   

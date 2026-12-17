@@ -1,4 +1,5 @@
 ---
+product: "[[ns-bubblegum]]"
 author: dggdyh
 aliases:
   - NS bubblegum
@@ -6,17 +7,6 @@ status: published
 externalUrl: https://t.me/kallection/38209
 publishedAt: 2026-08-19
 cover: "[[photo_2026-08-16_14-30-30.jpg]]"
-types:
-  - energy
-brand: ns
-taste:
-  - bubblegum
-container:
-  - can
-volume:
-  - "0.45"
-caffeine: 33
-alco: 0
 ---
 "NS BUBBLEGUM" закос на баблгам "NON-STOP" (якщо таке є взагалі), від російського бренду "World's best drinks"
 

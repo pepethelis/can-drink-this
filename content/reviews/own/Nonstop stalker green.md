@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-stalker-green]]"
 aliases:
   - Nonstop stalker green
   - Нонстоп сталкер зелений

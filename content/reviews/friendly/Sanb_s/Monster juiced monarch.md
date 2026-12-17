@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-monarch]]"
 author: sanb_s
 aliases:
   - Monster juiced monarch
@@ -6,17 +7,7 @@ summary:
 status: published
 publishedAt: 2025-10-10
 cover: "[[photo_2025-10-10_19-20-16.jpg]]"
-types:
-  - energy
-brand: monster/juiced
-taste:
-  - peach
-  - nectarine
 container:
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/6727
 ---
 #енергохарчування Monster Monarch  

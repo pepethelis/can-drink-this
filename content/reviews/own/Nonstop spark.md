@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-spark]]"
 aliases:
   - Nonstop spark
   - Нонстоп спарк

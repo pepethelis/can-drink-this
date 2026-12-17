@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-peachy-keen]]"
 author: super_skrull
 aliases:
   - Monster ultra peachy keen
@@ -6,22 +7,9 @@ summary: Спонсор огляду ЯНМУНД. Прислав дві бан�
 status: published
 publishedAt: 2026-04-21
 cover: "[[photo_2026-04-17_09-24-50.jpg]]"
-types:
-  - energy
-brand: monster/ultra
-taste:
-  - peach
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 30
-alco: 0
 externalUrl: https://t.me/super_skrulling/3432
 contentTgPosts:
   - https://t.me/super_skrulling/3434
-listexUrls:
-  - https://listex.info/uk/product/napiy-energetichniy-monster-energy-peachy-keen-zb-ua-5060947546332
 ---
 M∅NSTER ENERGY ULTRA PEACHY KEEN
 

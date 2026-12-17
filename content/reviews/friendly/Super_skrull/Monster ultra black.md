@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-black]]"
 author: super_skrull
 aliases:
   - Monster ultra black
@@ -6,17 +7,6 @@ summary:
 status: published
 publishedAt: 2026-09-04
 cover: "[[photo_2026-09-04_08-30-57.jpg]]"
-types:
-  - energy
-brand: monster/ultra
-taste:
-  - black cherry
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 30
-alco: 0
 externalUrl: https://t.me/super_skrulling/4189
 ---
 **M∅NSTER ENERGY ULTRA BLACK**  

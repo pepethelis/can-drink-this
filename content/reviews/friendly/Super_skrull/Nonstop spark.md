@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-spark]]"
 author: super_skrull
 aliases:
   - Nonstop spark
@@ -6,20 +7,7 @@ summary:
 status: published
 publishedAt: 2025-11-02
 cover: "[[photo_2025-11-02_12-40-31.jpg]]"
-types:
-  - energy
-brand: nonstop
-taste:
-  - pineapple
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/2476
-listexUrls:
-  - https://listex.info/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-z-pidsolodzhuvachami-non-stop-spark-bez-cukru-05-ua-4820252125612
 ---
 **NON STOP SPARK ZERO SUGAR**  
 

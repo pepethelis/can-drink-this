@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-strawberry-dreams]]"
 aliases:
   - Monster ultra strawberry dreams
 summary: Я рожевий єдиногір серед цукрових хмар

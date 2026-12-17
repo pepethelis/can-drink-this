@@ -1,4 +1,5 @@
 ---
+product: "[[ns-original]]"
 aliases:
   - NS original
 summary:

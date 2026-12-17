@@ -1,4 +1,5 @@
 ---
+product: "[[bronx-zero]]"
 aliases:
   - Bronx zero
   - Брокс зіро

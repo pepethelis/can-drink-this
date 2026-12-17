@@ -1,4 +1,5 @@
 ---
+product: "[[monster-black-zero]]"
 aliases:
   - Monster black zero
   - Монстр чорний зіро

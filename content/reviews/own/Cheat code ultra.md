@@ -1,4 +1,5 @@
 ---
+product: "[[cheat-code-ultra]]"
 aliases:
   - Cheat code ultra
   - Чіт-код ультра

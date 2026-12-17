@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-stalker-violet]]"
 aliases:
   - Nonstop stalker violet
   - Nonstop stalker moonlight

@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-pipeline-punch]]"
 author: super_skrull
 aliases:
   - Monster juiced pipleine punch
@@ -6,19 +7,6 @@ summary:
 status: published
 publishedAt: 2025-03-10
 cover: "[[photo_2025-03-10_11-41-26.jpg]]"
-types:
-  - energy
-brand: monster/juiced
-taste:
-  - orange
-  - passion fruit
-  - guava
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/813
 ---
 **M∅NSTER ENERGY PIPELINE PUNCH**

@@ -1,4 +1,5 @@
 ---
+product: "[[hell-spritz-maracuja]]"
 aliases:
   - Hell spritz maracuja
 status: published

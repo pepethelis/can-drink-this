@@ -1,4 +1,5 @@
 ---
+product: "[[ns-original]]"
 author: dggdyh
 aliases:
   - NS original
@@ -6,17 +7,6 @@ status: published
 externalUrl: https://t.me/kallection/38145
 publishedAt: 2026-08-17
 cover: "[[photo_2026-08-17_13-28-44.jpg]]"
-types:
-  - energy
-brand: ns
-taste:
-  - CLASSIC
-container:
-  - can
-volume:
-  - "0.45"
-caffeine: 33
-alco: 0
 related:
   - "[[Nonstop original]]"
   - "[[Nonstop original zero|Nonstop original zero]]"

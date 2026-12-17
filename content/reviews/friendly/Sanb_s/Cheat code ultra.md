@@ -1,4 +1,5 @@
 ---
+product: "[[cheat-code-ultra]]"
 author: sanb_s
 aliases:
   - Cheat code ultra
@@ -6,21 +7,7 @@ summary:
 status: published
 publishedAt: 2025-09-25
 cover: "[[photo_2025-09-25_15-51-21.jpg]]"
-types:
-  - energy
-brand: cheat code
-taste:
-  - elderflower
-  - lemon
-container:
-  - can
-volume:
-  - "0.33"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/6519
-listexUrls:
-  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-silnogazovaniy-cheat-code-ultra-zi-smakom-buzina-limon-033l-zb-ua-4820002714011
 ---
 І так несподіване #енергохарчування cheat_code бузина та лимон  
 

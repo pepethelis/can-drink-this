@@ -1,4 +1,5 @@
 ---
+product: "[[battery-juiced-sour-apple]]"
 author: sanb_s
 aliases:
   - Battery juiced sour apple
@@ -6,20 +7,7 @@ summary:
 status: published
 publishedAt: 2025-05-01
 cover: "[[photo_2025-05-01_15-48-05.jpg]]"
-types:
-  - energy
-brand: battery/juiced
-taste:
-  - apple
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/5391
-listexUrls:
-  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-sokoviy-serednogazovaniy-battery-juiced-sour-apple-ua-4820250944253
 ---
 Огляд на кисленьке яблучне 🍏🍎 #енергохарчування  
 

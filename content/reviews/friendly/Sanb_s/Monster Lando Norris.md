@@ -1,4 +1,5 @@
 ---
+product: "[[monster-lando-norris]]"
 author: sanb_s
 aliases:
   - Monster Lando Norris
@@ -6,18 +7,6 @@ summary:
 status: published
 publishedAt: 2025-10-25
 cover: "[[photo_2025-10-25_16-04-14.jpg]]"
-types:
-  - energy
-brand: monster/racing
-taste:
-  - melon
-  - citrus
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/6831
 ---
 Mфnster Lando Norris без цукру  

@@ -1,4 +1,5 @@
 ---
+product: "[[hell-carnival-cotton-candy]]"
 aliases:
   - Hell carnival cotton candy
 summary:

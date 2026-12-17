@@ -1,4 +1,5 @@
 ---
+product: "[[battery-electric]]"
 aliases:
   - Battery electric
   - Батарейка електрік

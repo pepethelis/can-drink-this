@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-bad-apple]]"
 aliases:
   - Monster juiced bad apple
 status: published

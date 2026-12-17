@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-military]]"
 aliases:
   - Nonstop military
   - Нонстоп мілітарі

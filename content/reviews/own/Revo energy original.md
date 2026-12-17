@@ -1,4 +1,5 @@
 ---
+product: "[[revo-energy-original]]"
 aliases:
   - Revo energy original
 status: published

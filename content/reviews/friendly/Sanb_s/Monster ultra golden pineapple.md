@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-golden-pineapple]]"
 author: sanb_s
 aliases:
   - Monster ultra golden pineapple
@@ -6,16 +7,6 @@ summary:
 status: published
 publishedAt: 2025-03-01
 cover: "[[photo_2025-03-01_20-56-36.jpg]]"
-types:
-  - energy
-brand: monster/ultra
-taste:
-  - pineapple
-container:
-  - can
-volume:
-  - "0.5"
-alco: 0
 externalUrl: https://t.me/ukr_satan/4705
 ---
 Вечірнє #енергохарчування  

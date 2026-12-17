@@ -1,4 +1,5 @@
 ---
+product: "[[monster-ultra-peachy-keen]]"
 author: sanb_s
 aliases:
   - Monster ultra peachy keen
@@ -6,20 +7,8 @@ summary:
 status: published
 publishedAt: 2025-02-01
 cover: "[[photo_2025-02-01_21-01-34.jpg]]"
-types:
-  - energy
-brand: monster/ultra
-taste:
-  - peach
-container:
-  - can
-volume:
-  - "0.5"
 caffeine: 32
-alco: 0
 externalUrl: https://t.me/ukr_satan/4318
-listexUrls:
-  - https://listex.info/uk/product/napiy-energetichniy-monster-energy-peachy-keen-zb-ua-5060947546332
 ---
 Mфnster ultra peachy keen  
 

@@ -1,4 +1,5 @@
 ---
+product: "[[cheat-code-charge]]"
 aliases:
   - Cheat code charge
   - Чіт-код чардж

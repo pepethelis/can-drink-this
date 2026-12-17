@@ -1,4 +1,5 @@
 ---
+product: "[[hell-strawberry-banana]]"
 aliases:
   - Hell strawberry-banana
 summary: я шукав цю падлу місяцями

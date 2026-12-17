@@ -1,4 +1,5 @@
 ---
+product: "[[battery-frsh]]"
 aliases:
   - Battery frsh
   - Батарейка фреш

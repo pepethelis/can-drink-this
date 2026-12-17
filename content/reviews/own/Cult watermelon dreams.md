@@ -1,4 +1,5 @@
 ---
+product: "[[cult-watermelon-dreams]]"
 aliases:
   - Cult watermelon dreams
 summary:

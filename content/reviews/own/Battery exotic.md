@@ -1,4 +1,5 @@
 ---
+product: "[[battery-exotic]]"
 aliases:
   - Battery exotic
   - Батарейка екзотік

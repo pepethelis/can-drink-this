@@ -1,4 +1,5 @@
 ---
+product: "[[nonstop-20-years-edition]]"
 aliases:
   - Nonstop 20 years edition
   - Нонстоп лімітка до двадцятиріччя

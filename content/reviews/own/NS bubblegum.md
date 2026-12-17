@@ -1,4 +1,5 @@
 ---
+product: "[[ns-bubblegum]]"
 aliases:
   - NS bubblegum
 summary:

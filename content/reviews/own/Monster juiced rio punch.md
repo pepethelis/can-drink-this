@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-rio-punch]]"
 aliases:
   - Monster juiced rio punch
   - Монстр ріо пунш

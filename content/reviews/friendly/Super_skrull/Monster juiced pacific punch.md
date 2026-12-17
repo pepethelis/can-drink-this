@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-pacific-punch]]"
 author: super_skrull
 aliases:
   - Monster juiced pacific punch
@@ -6,17 +7,6 @@ summary:
 status: published
 publishedAt: 2024-09-14
 cover: "[[photo_2024-09-14_17-44-50.jpg]]"
-types:
-  - energy
-brand: monster/juiced
-taste:
-  - fruit punch
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 32
-alco: 0
 externalUrl: https://t.me/super_skrulling/194
 ---
 **MONSTER ENERGY PACIFIC PUNCH**  

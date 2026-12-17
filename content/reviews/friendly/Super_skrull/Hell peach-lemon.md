@@ -1,4 +1,5 @@
 ---
+product: "[[hell-peach-lemon]]"
 author: super_skrull
 aliases:
   - Hell peach-lemon
@@ -6,21 +7,7 @@ summary:
 status: published
 publishedAt: 2024-09-06
 cover: "[[photo_2024-09-06_07-21-28.jpg]]"
-types:
-  - energy
-brand: hell
-taste:
-  - peach
-  - lemon
-container:
-  - can
-volume:
-  - "0.5"
-caffeine: 30
-alco: 0
 externalUrl: https://t.me/super_skrulling/162
-listexUrls:
-  - https://listex.info/uk/product/napiy-bezalkogolniy-energetichniy-gazovaniy-hell-peach-lemon-500-ml-ua-5999571051878
 ---
 **HELL PEACH-LEMON** від HELL ENERGY  
 Смак: червоний персик, лимон, лайм та тутті-фрутті  

@@ -1,4 +1,5 @@
 ---
+product: "[[monster-juiced-pipeline-punch]]"
 aliases:
   - Monster juiced pipeline punch
 summary:

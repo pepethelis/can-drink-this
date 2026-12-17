@@ -1,4 +1,5 @@
 ---
+product: "[[monster-lewis-hamilton]]"
 aliases:
   - Monster lewis hamilton
   - Monster full throttle

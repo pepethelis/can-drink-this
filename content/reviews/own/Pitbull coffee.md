@@ -1,4 +1,5 @@
 ---
+product: "[[pitbull-coffee]]"
 aliases:
   - Pitbull coffee
   - Pitbull brown

@@ -1,4 +1,5 @@
 ---
+product: "[[redbull-red-edition]]"
 aliases:
   - Redbull red edition
   - Редбул червоний

@@ -1,4 +1,5 @@
 ---
+product: "[[battery-juiced-peach-lemonade]]"
 aliases:
   - Battery juiced peach lemonade
   - Батарейка персикова
