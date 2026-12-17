@@ -97,13 +97,26 @@ sugars: [g / 100 ml]
 - `canManufacturer` — list, because different batches/markets may use different can makers. AG and AMP are the same company (Ardagh Metal Packaging) → use `amp`. Only for cans; leave empty when the maker is not marked on the can.
 - `listexUrls` — links to the same product on listex.info, including other packaging and volumes (e.g. a 0.5 l can review may also link the 1.5 l PET bottle). Do not link a different line of the same brand (e.g. regular vs premium water) or a different recipe (e.g. with/without sweeteners).
 
-For friendly and subscriber reviews, the minimum required fields are: `aliases`, `author`, and `types`. Other fields are optional unless needed for a specific review.
+For friendly and subscriber reviews, the minimum required fields are: `aliases`, `author`, and `types` (`types` may come from the linked product). Other fields are optional unless needed for a specific review.
+
+## 🥫 Products (shared drink data)
+
+When a drink has two or more reviews, its label data lives once in a **product** note instead of being copied into every review (design: `docs/products.md`).
+
+- **Where**: `content/products/[brand]/[slug].md`, frontmatter only (template `templates/продукт.md`). The file name is a lowercase slug (`monster-juiced-viking-berry`) so it never clashes with review names; the human name goes into `aliases`.
+- **What a product is**: one market version / recipe of a drink (one label). Other volumes of the same recipe are the same product (list them all in `volume` and `listexUrls`). A different recipe (zero vs sugar) is a separate product. The same drink sold in another market with a slightly different label (US 0.473 l, 33 mg vs UA 0.5 l, 32 mg) stays **one** product: the product holds the version most reviews are about (usually the Ukrainian one), and the review of the other version overrides the fields that differ (see Linking).
+- **Product fields**: `brand`, `types`, `taste`, `manufacturer`, `container`, `volume`, `caffeine`, `kcal`, `carbs`, `sugars`, `alco`, `sweeteners`, `gas`, `canManufacturer`, `primaryColors`, `availability`, `listexUrls`, `externalUrl` (brand/product page, not inherited by reviews). Same rules as the review fields above.
+- **Linking**: a review sets `product: "[[slug]]"`. Every product field the review leaves empty is taken from the product; a non-empty review field overrides it (lists are replaced whole). Override only when the reviewed can really differs (another market version, another batch, another can maker). A review of another market version must fill **every** label field of its own can (`volume`, `caffeine`, `kcal`, `carbs`, `sugars`, `sweeteners`, `canManufacturer`, …): any field left empty is taken from the product, i.e. from the other version. Example: `own/Monster juiced viking berry.md` (US can) links `[[monster-juiced-viking-berry]]` (UA can) and keeps its own US values. Review-only fields stay in the review: `aliases`, `author`, `status`, dates, `summary`, `cover`, `gallery`, `externalUrl` (Telegram post), `contentTgPosts`, `sponsor`, `favorite`, `related`.
+- **When**: create a product when a drink gets its second review. Single reviews may keep their data inline.
+- **Source of truth**: the product is filled from the label / listex by the editor, not from whichever review came first. Own reviews of a product currently keep their inline fields too.
+- **Lint**: `python -I .github/scripts/products_lint.py` lists groups of reviews of one drink whose facts differ, broken `product` links, overrides (review values that differ from the product, with a ⚠ when a review overriding `volume` or several label fields still inherits other label fields from the product; a single overridden field such as caffeine 30 vs 32 is a batch difference and is fine) and review fields that just repeat the product (`--strip` removes those). It also runs as the non-blocking `products-lint` job of the publish workflow (report in the run summary). The site build fails on a `product` link that does not resolve and on an unknown key in a product (the products schema is strict).
 
 ## 🔍 Editorial Checklist
 
 Before approving a review:
 - [ ] All mandatory sections present
-- [ ] Specifications match official sources (packaging, manufacturer website)
+- [ ] Specifications match official sources (packaging, manufacturer website); for a review linked to a product, check the facts in the product note
+- [ ] A drink with ≥2 reviews has a product, and every review of it links to the product
 - [ ] Flavor name matches official branding
 - [ ] Availability rating justified with reasoning
 - [ ] At least one related review linked
