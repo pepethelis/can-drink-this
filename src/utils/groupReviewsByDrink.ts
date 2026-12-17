@@ -27,6 +27,10 @@ const getFilenameStem = (filePath: string | undefined): string | null => {
 
 const getReviewKeys = (review: CollectionEntry<"reviews">): string[] => {
   const keys = review.data.aliases.map(normalizeKey);
+  // Reviews linked to one product are the same drink even when their names
+  // differ (`Jett green` / `Jett kivi-apple`). The prefix keeps product ids
+  // from colliding with aliases.
+  if (review.data.product) keys.push(`product:${review.data.product}`);
   const filenameStem = getFilenameStem(review.filePath);
   if (filenameStem) keys.push(filenameStem);
   return keys.filter(Boolean);
@@ -79,8 +83,8 @@ class UnionFind {
 /**
  * Groups reviews of the same physical drink together, even when written by
  * different reviewers with differently-ordered aliases. Two reviews are
- * merged if they share any normalized alias OR the same normalized filename
- * stem — matches chain transitively, so A+B via a shared alias and B+C via
+ * merged if they share any normalized alias, the same normalized filename
+ * stem OR the same `product` — matches chain transitively, so A+B via a shared alias and B+C via
  * a shared filename puts A, B and C in one group.
  */
 const groupReviewsByDrink = (
