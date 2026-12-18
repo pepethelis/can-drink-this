@@ -4,6 +4,7 @@ export type ReviewItem = {
   data: {
     category: string;
     author: string;
+    product?: string | null;
     brand?: string | null;
     sponsor?: string[] | null;
     types?: string[] | null;
@@ -91,6 +92,22 @@ function bucketize(
   return labels.map((label, i): [string, number] => [label, counts[i]]);
 }
 
+/**
+ * One entry per drink for label-fact charts: reviews linked to the same
+ * product count once (the first one wins), so a drink with three reviews does
+ * not weigh three times. Reviews without `product` count individually.
+ */
+function uniqueByProduct(reviews: ReviewItem[]): ReviewItem[] {
+  const seen = new Set<string>();
+  return reviews.filter(review => {
+    const product = review.data.product;
+    if (!product) return true;
+    if (seen.has(product)) return false;
+    seen.add(product);
+    return true;
+  });
+}
+
 function toDate(d: Date | string | null | undefined): Date | null {
   if (!d) return null;
   const date = d instanceof Date ? d : new Date(d);
@@ -110,6 +127,10 @@ export default function getReviewStats(
     return brand?.includes("/") ? brand.slice(0, brand.indexOf("/")) : brand;
   };
   const brands = new Set(reviews.map(brandName).filter(Boolean));
+  // Label facts (container, sweeteners, caffeine, alcohol, gas, can maker,
+  // kcal, sugars) are counted per product; review/author counters stay per
+  // review.
+  const drinks = uniqueByProduct(reviews);
   const sponsorData = countValues(reviews, review => review.data.sponsor ?? []);
   const categoryData = countValues(reviews, review => [review.data.category]);
   const authorData = countValues(reviews, review => [review.data.author]);
@@ -123,13 +144,13 @@ export default function getReviewStats(
     review => review.data.taste ?? []
   ).slice(0, 15);
   const containerData = countValues(
-    reviews,
+    drinks,
     review => review.data.container ?? []
   );
 
   const sweetenerMap = new Map<string, number>();
   for (const [value, count] of countValues(
-    reviews,
+    drinks,
     review => review.data.sweeteners ?? []
   )) {
     const lowerValue = value.toLowerCase();
@@ -148,7 +169,7 @@ export default function getReviewStats(
   const publicationMonthMap = new Map<number, number>();
   const activityMap = new Map<string, number>();
   const postingGapMap = new Map<string, { totalDays: number; count: number }>();
-  for (const review of reviews) {
+  for (const review of drinks) {
     const caffeineKey =
       review.data.caffeine != null ? `${review.data.caffeine} mg` : "UNKNOWN";
     caffeineMap.set(caffeineKey, (caffeineMap.get(caffeineKey) ?? 0) + 1);
@@ -157,7 +178,8 @@ export default function getReviewStats(
         ? `${review.data.alco}%`
         : "No alcohol";
     alcoMap.set(alcoKey, (alcoMap.get(alcoKey) ?? 0) + 1);
-
+  }
+  for (const review of reviews) {
     const publishedAt = toDate(review.data.publishedAt);
     if (publishedAt) {
       const key = dateKey(publishedAt);
@@ -237,21 +259,21 @@ export default function getReviewStats(
       .slice(0, 12),
     caffeineDistData: [...caffeineMap.entries()].sort((a, b) => b[1] - a[1]),
     alcoData: [...alcoMap.entries()].sort((a, b) => b[1] - a[1]),
-    gasData: countValues(reviews, review =>
+    gasData: countValues(drinks, review =>
       (review.data.gas ?? []).map(gasLabel)
     ),
-    canManufacturerData: countValues(reviews, review =>
+    canManufacturerData: countValues(drinks, review =>
       (review.data.canManufacturer ?? []).map(canManufacturerLabel)
     ),
     kcalData: bucketize(
-      reviews.map(review => review.data.kcal),
+      drinks.map(review => review.data.kcal),
       [10, 20, 30, 40, 50]
     ),
     sugarsData: bucketize(
-      reviews.map(review => review.data.sugars),
+      drinks.map(review => review.data.sugars),
       [2.5, 5, 7.5, 10, 12.5]
     ),
-    sugarFreeCount: reviews.filter(review => review.data.sugars === 0).length,
+    sugarFreeCount: drinks.filter(review => review.data.sugars === 0).length,
     activityData: [...activityMap.entries()].sort(([a], [b]) =>
       a.localeCompare(b)
     ),

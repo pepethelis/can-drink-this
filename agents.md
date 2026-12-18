@@ -33,7 +33,7 @@ Docker is also available: `docker compose up -d` runs the site on port 8080.
 
 Build output goes to `dist/`. Pagefind search index is generated post-build and copied into `public/pagefind/`.
 
-**Content is a separate repo.** The `Dockerfile` build fetches `src/data/{posts,reviews,assets}` from the `content` folder of `pepethelis/can-drink-this`'s `main` branch (replacing whatever is checked out locally) before building — matches the GitHub Pages publish workflow. It adds a cache-busting `ADD` of the GitHub commits API so the layer invalidates when the content repo changes. Local `src/data/` content is only a dev-time sample/placeholder.
+**Content is a separate repo.** The `Dockerfile` build fetches `src/data/{posts,reviews,assets,products}` from the `content` folder of `pepethelis/can-drink-this`'s `main` branch (replacing whatever is checked out locally) before building — matches the GitHub Pages publish workflow. It adds a cache-busting `ADD` of the GitHub commits API so the layer invalidates when the content repo changes. Local `src/data/` content is only a dev-time sample/placeholder.
 
 ## Commits
 
@@ -186,7 +186,17 @@ Key fields:
 | `canonicalURL` | string, optional | |
 | `externalUrl` | string, nullish | Rendered as an "External" link in the taxonomy section |
 | `related` | string[], default `[]` | |
+| `product` | string, nullish | Normalized product id; empty product fields of the review were filled from it (see `products` collection) |
 | `contentTgPosts` | string[], optional | Telegram post embed URLs |
+
+### `products` collection
+
+- **Source**: `src/data/products/**/*.md` (vault `content/products/<brand>/<slug>.md`, copied by the publish workflow / Dockerfile when present; the folder may be empty). Design: `docs/products.md` in the content repo
+- A product holds the label facts shared by several reviews of one drink (one recipe; a review of another market version overrides the fields that differ): the `productFacts` fields of the review schema plus `aliases`, `externalUrl` (brand page) and `listexUrls`. Same validation as reviews, including `sugars ≤ carbs`, but the schema is **strict**: an unknown key (typically a typo such as `caffein`) fails the build, because it would otherwise silently leave the fact empty on every linked review
+- **Id** = file name stem, lowercased (`monster-juiced-viking-berry`); duplicate stems fail the build
+- **Linking**: a review sets `product: "[[slug]]"` (also `[[slug|text]]`, `[[folder/slug.md]]` or a bare slug). The `reviews` loader wraps `parseData` and, before validation, fills every empty `PRODUCT_FIELDS` field (`src/utils/products.ts`) from the product — so `review.data` is already merged for every consumer (details page, filters, stats, OG images, cache keys). A non-empty review value overrides; lists are replaced whole; empty = YAML null / missing / blank (`[]` is a value). `review.data.product` becomes the normalized id
+- A `product` link that does not resolve fails `astro sync`/`build`
+- The loader reads product files directly (`readProducts()`), not via `getCollection("products")`, because it runs before the content layer is ready; the `products` collection only validates them. In `astro dev`, product edits reach reviews after a restart
 
 ### `posts` collection
 
@@ -241,7 +251,7 @@ Key fields:
 
 Reviews are merged into a `DrinkGroup` when they describe the same physical drink, even if different reviewers ordered their `aliases` differently:
 
-- Match keys are every normalized alias plus the normalized filename stem (lowercased, whitespace-collapsed)
+- Match keys are every normalized alias plus the normalized filename stem (lowercased, whitespace-collapsed), plus `product:<id>` for reviews linked to a product (so differently named reviews of one product merge)
 - Merging is transitive via union-find — A+B sharing an alias and B+C sharing a filename put all three in one group
 - The **representative** review (source of title, cover and brand) is picked by `compareReviews`: own reviews first, then most recently updated/published. Subscriber and friendly reviews therefore never displace an own review's cover
 - `aliases`, `types` are unioned across members; `cover` and `brand` fall back to the first member that has one
@@ -281,6 +291,7 @@ Pages without frontmatter (`/posts`, `/reviews`, `/reviews/awaited`, `/drinks`, 
 - `DonutChart` — category, author, type, sponsor, container, gas distributions
 - `HBarChart` — brand, taste, sweetener, caffeine (mg), alcohol (%), can maker distributions, plus energy (kcal/100ml) and sugars (g/100ml) histograms. The histograms use fixed ranges from `bucketize()` in `getReviewStats.ts` (exact 0 gets its own bar) and skip reviews without the value; the Sugars card title shows the sugar-free count
 - `TimeChart` — reviews over time, publication year/month, posting-gap (days between `createdAt` and `publishedAt`), creation activity
+- Label-fact charts (container, sweetener, caffeine, alcohol, gas, can maker, kcal, sugars, sugar-free count) count **one entry per product** (`uniqueByProduct`): reviews linked to the same `product` count once; reviews without `product` count individually. Review/author/brand/taste/time counters stay per review
 - New per-review fields used by the charts must also be added to `serializeReview` in `stats.astro`, because the author selector recomputes stats client-side from `rawReviews`
 - `useTheme()` hook reads CSS vars on mount + `MutationObserver` on `data-theme` for dark mode reactivity
 - Recharts 3.x: `fill` in data objects (not `<Cell>`); tooltip `color` must be set explicitly to prevent dark-mode black text
