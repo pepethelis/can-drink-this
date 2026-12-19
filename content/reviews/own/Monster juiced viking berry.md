@@ -3,9 +3,9 @@ product: "[[monster-juiced-viking-berry]]"
 aliases:
   - Monster juiced viking berry
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/40813
+publishedAt: 2026-12-19
 createdAt: 2026-11-15
 cover: "[[IMG_9921.jpeg]]"
 types:
@@ -45,6 +45,7 @@ sponsor:
 availability: 3
 availability_new: 2
 favorite:
+telegram_format: html
 ---
 **Monster juiced viking berry**. Офіційний смак - вікінгові ягідки😋, але якщо без рофлу, то на сайті вказано «BERRY FLAVORS WITH A UNIQUE TWIST»
 
