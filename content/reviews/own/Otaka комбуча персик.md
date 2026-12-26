@@ -2,9 +2,9 @@
 aliases:
   - Otaka комбуча персик
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/40952
+publishedAt: 2026-12-26
 createdAt: 2026-11-19
 cover: "[[IMG_0009.jpeg]]"
 types:
@@ -35,6 +35,7 @@ availability_new: 3
 favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-bezalkogolniy-slabogazovaniy-kombucha-stigliy-persik-ua-4820252124998
+telegram_format: html
 ---
 **Otaka комбуча**. Офіційний смак - стиглий персик
 
