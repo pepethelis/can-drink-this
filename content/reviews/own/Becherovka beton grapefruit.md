@@ -2,9 +2,9 @@
 aliases:
   - Becherovka beton grapefruit
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/40961
+publishedAt: 2026-12-26
 createdAt: 2026-11-22
 cover: "[[IMG_0121.jpeg]]"
 types:
@@ -42,6 +42,7 @@ availability_new:
 favorite:
 listexUrls:
   - https://listex.info/uk/product/napiy-slaboalkogolniy-gazovaniy-beton-grapefruit-45-250-ml-ua-8594405112137
+telegram_format: html
 ---
 **Becherovka beton grapefruit**. Офіційний смак - тонік та грейпфрутовий лимонад
 
