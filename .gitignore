@@ -1,3 +1,4 @@
 # Vault-internal files — only content/ is synced/published
 .obsidian/
+.claude/
 *.stackdump
