@@ -5,6 +5,11 @@ Wiki links ([[Review]] / [[path/Review|alias]]) are resolved to the review's
 `externalUrl` (the Telegram post). Reviews without an externalUrl (not yet
 published) are rendered as plain text with a ⏳ marker.
 
+Markdown images (![alt](https://...)) are embedded as-is. Obsidian image
+embeds (![[image.png]] / ![[folder/image.png|alias]]) are resolved inside
+`content/assets` and published with the raw GitHub URL (override with
+TELEGRAPH_ASSET_BASE_URL).
+
 Usage:
   telegraph_master_post.py VAULT_ROOT --dry-run [--out preview.html]
       Build the page and print stats; nothing is sent.
@@ -15,7 +20,8 @@ Usage:
       TELEGRAPH_PATH; without a token it exits 0 and does nothing.
 
 Environment: TELEGRAPH_TOKEN, TELEGRAPH_PATH, TELEGRAPH_TITLE (optional),
-TELEGRAPH_AUTHOR_NAME, TELEGRAPH_AUTHOR_URL (optional).
+TELEGRAPH_AUTHOR_NAME, TELEGRAPH_AUTHOR_URL (optional),
+TELEGRAPH_ASSET_BASE_URL (optional).
 """
 import argparse
 import html
@@ -29,14 +35,22 @@ from pathlib import Path
 
 MASTER_POST = Path("content/posts/master post.md")
 REVIEWS_DIR = Path("content/reviews")
+ASSETS_DIR = Path("content/assets")
+DEFAULT_ASSET_BASE_URL = (
+    "https://raw.githubusercontent.com/pepethelis/can-drink-this/main/content/assets"
+)
 MAX_CONTENT_BYTES = 64 * 1024  # Telegraph limit for `content`
 PENDING = " ⏳"
 BRAND_MARK = "◾️"
 
 WIKILINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]")
 MDLINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+WIKI_EMBED = re.compile(r"!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]")
+IMAGE_MD = re.compile(r"!\[([^\]]*)\]\((https?://[^)\s]+)\)")
 INLINE = re.compile(
-    r"(?P<wiki>\[\[[^\]]+\]\])"
+    r"(?P<embed>!\[\[[^\]]+\]\])"
+    r"|(?P<img>!\[[^\]]*\]\(https?://[^)\s]+\))"
+    r"|(?P<wiki>\[\[[^\]]+\]\])"
     r"|(?P<md>\[[^\]]+\]\(https?://[^)\s]+\))"
     r"|`(?P<code>[^`]+)`"
     r"|\*\*\*(?P<bi>[^*]+)\*\*\*"
@@ -86,12 +100,85 @@ def load_targets(root: Path) -> dict[str, str | None]:
     return urls
 
 
+def load_asset_index(root: Path) -> dict[str, list[str]]:
+    """Map asset basenames to paths relative to content/assets."""
+    assets_root = root / ASSETS_DIR
+    index: dict[str, list[str]] = {}
+    if not assets_root.is_dir():
+        return index
+    for path in sorted(assets_root.rglob("*")):
+        if path.is_file():
+            index.setdefault(path.name, []).append(
+                path.relative_to(assets_root).as_posix()
+            )
+    return index
+
+
 class Converter:
-    def __init__(self, urls: dict[str, str | None]):
+    def __init__(
+        self,
+        urls: dict[str, str | None],
+        assets_root: Path,
+        asset_index: dict[str, list[str]],
+    ):
         self.urls = urls
+        self.assets_root = assets_root
+        self.asset_index = asset_index
+        self.asset_base_url = os.environ.get(
+            "TELEGRAPH_ASSET_BASE_URL", DEFAULT_ASSET_BASE_URL
+        ).rstrip("/")
         self.linked = 0
         self.pending = 0
         self.missing: list[str] = []
+        self.images = 0
+        self.local_images = 0
+        self.missing_images: list[str] = []
+
+    def local_image_url(self, target: str) -> str | None:
+        trimmed = target.strip().replace("\\", "/")
+        if trimmed.startswith(("http://", "https://")):
+            return trimmed
+        if trimmed.startswith("content/assets/"):
+            trimmed = trimmed[len("content/assets/") :]
+        trimmed = trimmed.lstrip("/")
+        if not trimmed:
+            return None
+        if "/" in trimmed:
+            direct = self.assets_root / trimmed
+            try:
+                relative = (
+                    direct.resolve().relative_to(self.assets_root.resolve()).as_posix()
+                )
+            except ValueError:
+                return None
+            if direct.is_file():
+                return f"{self.asset_base_url}/{urllib.parse.quote(relative, safe='/')}"
+        else:
+            matches = self.asset_index.get(trimmed, [])
+            if len(matches) == 1:
+                return f"{self.asset_base_url}/{urllib.parse.quote(matches[0], safe='/')}"
+        return None
+
+    def image(self, raw: str):
+        if raw.startswith("![["):
+            m = WIKI_EMBED.fullmatch(raw)
+            target, alias = m.group(1), m.group(2)
+            label = (
+                alias.strip()
+                if alias and alias.strip()
+                else target.strip().replace("\\", "/").split("/")[-1]
+            )
+            url = self.local_image_url(target)
+            if not url:
+                self.missing_images.append(target)
+                return label
+            self.images += 1
+            if not target.strip().startswith(("http://", "https://")):
+                self.local_images += 1
+            return {"tag": "img", "attrs": {"src": url}}
+        m = IMAGE_MD.fullmatch(raw)
+        self.images += 1
+        return {"tag": "img", "attrs": {"src": m.group(2)}}
 
     def wiki(self, raw: str):
         m = WIKILINK.fullmatch(raw)
@@ -114,7 +201,9 @@ class Converter:
         for m in INLINE.finditer(text):
             if m.start() > pos:
                 out.append(text[pos : m.start()])
-            if m.group("wiki"):
+            if m.group("embed") or m.group("img"):
+                out.append(self.image(m.group(0)))
+            elif m.group("wiki"):
                 out.append(self.wiki(m.group("wiki")))
             elif m.group("md"):
                 mm = MDLINK.fullmatch(m.group("md"))
@@ -170,6 +259,15 @@ class Converter:
                 flush()
                 nodes.append({"tag": "hr"})
                 prev_kind = "hr"
+                continue
+            if WIKI_EMBED.fullmatch(s) or IMAGE_MD.fullmatch(s):
+                flush()
+                image = self.image(s)
+                if isinstance(image, dict):
+                    nodes.append({"tag": "figure", "children": [image]})
+                else:
+                    nodes.append({"tag": "p", "children": [image]})
+                prev_kind = "figure"
                 continue
             if s.startswith("- "):
                 if para:
@@ -254,16 +352,26 @@ def main() -> int:
     alias = re.search(r"^aliases:\s*\n\s*-\s*(.+)$", fm, re.M)
     title = os.environ.get("TELEGRAPH_TITLE") or (alias.group(1).strip() if alias else "Майстер-пост")
 
-    conv = Converter(load_targets(args.root))
+    conv = Converter(
+        load_targets(args.root),
+        args.root / ASSETS_DIR,
+        load_asset_index(args.root),
+    )
     nodes = conv.convert(body)
     content = json.dumps(nodes, ensure_ascii=False, separators=(",", ":"))
     size = len(content.encode("utf-8"))
 
     print(f"title: {title}")
-    print(f"links: {conv.linked}, pending ⏳: {conv.pending}, unresolved: {len(conv.missing)}")
+    print(
+        f"links: {conv.linked}, pending ⏳: {conv.pending}, unresolved: {len(conv.missing)}, "
+        f"images: {conv.images} (local: {conv.local_images}), "
+        f"unresolved images: {len(conv.missing_images)}"
+    )
     print(f"content size: {size} / {MAX_CONTENT_BYTES} bytes ({size * 100 // MAX_CONTENT_BYTES}%)")
     for target in conv.missing:
         print(f"::warning::unresolved wiki link [[{target}]] (rendered as plain text)")
+    for target in conv.missing_images:
+        print(f"::warning::unresolved local image [[{target}]] (rendered as plain text)")
     if size > MAX_CONTENT_BYTES:
         raise SystemExit("content exceeds the Telegraph 64 KB limit; split the page")
 
