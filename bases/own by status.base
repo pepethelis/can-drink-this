@@ -13,6 +13,7 @@ views:
       - file.name
       - types
       - createdAt
+      - sponsor
     sort:
       - property: createdAt
         direction: ASC
@@ -47,6 +48,7 @@ views:
     order:
       - file.name
       - createdAt
+      - sponsor
   - type: table
     name: Needs update
     filters:
@@ -59,6 +61,7 @@ views:
         - status == "prebuild"
     order:
       - file.name
+      - sponsor
   - type: table
     name: Published
     filters:
@@ -67,6 +70,7 @@ views:
     order:
       - file.name
       - types
+      - sponsor
     sort:
       - property: publishedAt
         direction: DESC
