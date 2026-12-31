@@ -38,13 +38,9 @@ cover: "[[Catalog.png]]"
 - [[Monster mega lo-carb|Monster mega lo-carb 0,71]]
 - [[Monster rehab green tea|Monster Rehab зелений]]
 - [[Brainer|Brainer]]
-- [[content/reviews/friendly/Sanb_s/Cult juicy ocean|Cult juicy ocean]]
-- [[Cult bubble gum|Cult bubble gum]]
-- [[content/reviews/friendly/Sanb_s/Monster Lando Norris|Monster Lando Norris]]
 - [[Arizona energy watermelon|Arizona energy watermelon]]
 
 ## ***Super_skrulling***
-- [[content/reviews/friendly/Super_skrull/Monster juiced pipeline punch|Monster juiced pipeline punch]]
 - [[Monster ultra rosa|Monster ultra rosa]]
 - [[Monster java 300 french vanilla]]
 - [[Monster reserve orange dreamsicle|Monster reserve orange dreamsicle]]
@@ -55,9 +51,8 @@ cover: "[[Catalog.png]]"
 - [[Oshee cyberpunk bubble gum]]
 - [[Pitbull X]]
 - [[Fanta white peach 0.3]]
-- [[Hell summer cool elderflower]]
-- [[Jett orange|Jett orange]]
-- [[Jett green|Jett green]]
+- [[Hell summer cool elderflower]] 
+- [[Hell jungle treasure|Hell jungle treasure]]
 
 
 # Дописи з роздумами щодо теми
@@ -248,6 +243,8 @@ cover: "[[Catalog.png]]"
 - [[Hell watermelon|watermelon]]
 - [[Hell melon-prickly pear|melon-prickly pear]]
 - [[content/reviews/own/Hell sparkler|sparkler]]
+- [[Hell big bubbles|big bubbles]]
+- [[Hell tropical ride|tropical ride]]
 ### Hell plus
 - [[Hell classic plus|Hell classic+]]
 - [[Hell focus plus|focus+]]
