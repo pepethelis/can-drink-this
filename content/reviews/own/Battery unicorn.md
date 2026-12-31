@@ -1,8 +1,8 @@
 ---
-product: "[[battery-unicorn]]"
 aliases:
   - Battery unicorn
   - Батарейка юнікорн
+product: "[[battery-unicorn]]"
 status: published
 externalUrl: https://t.me/kallection/38842
 publishedAt: 2026-09-13

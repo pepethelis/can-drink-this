@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-pacific-punch]]"
 author: super_skrull
 aliases:
   - Monster juiced pacific punch
 summary:
+product: "[[monster-juiced-pacific-punch]]"
 status: published
 publishedAt: 2024-09-14
 cover: "[[photo_2024-09-14_17-44-50.jpg]]"

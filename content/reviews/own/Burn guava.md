@@ -1,8 +1,8 @@
 ---
-product: "[[burn-guava]]"
 aliases:
   - Burn guava
   - Бьорн гуава
+product: "[[burn-guava]]"
 status: published
 externalUrl: https://t.me/kallection/27096
 publishedAt: 2025-03-19

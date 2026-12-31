@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-stalker-red]]"
 aliases:
   - Nonstop stalker red
   - Нонстоп сталкер червоний
 summary:
+product: "[[nonstop-stalker-red]]"
 status: published
 externalUrl: https://t.me/kallection/36919
 publishedAt: 2026-06-25

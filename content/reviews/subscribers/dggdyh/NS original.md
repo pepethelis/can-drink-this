@@ -1,8 +1,8 @@
 ---
-product: "[[ns-original]]"
 author: dggdyh
 aliases:
   - NS original
+product: "[[ns-original]]"
 status: published
 externalUrl: https://t.me/kallection/38145
 publishedAt: 2026-08-17

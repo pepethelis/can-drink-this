@@ -1,8 +1,8 @@
 ---
-product: "[[cheat-code-charge]]"
 aliases:
   - Cheat code charge
   - Чіт-код чардж
+product: "[[cheat-code-charge]]"
 status: published
 externalUrl: https://t.me/kallection/33917
 publishedAt: 2025-12-31

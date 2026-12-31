@@ -1,8 +1,8 @@
 ---
-product: "[[ns-bubblegum]]"
 aliases:
   - NS bubblegum
 summary:
+product: "[[ns-bubblegum]]"
 status: published
 externalUrl: https://t.me/kallection/38764
 publishedAt: 2026-09-11

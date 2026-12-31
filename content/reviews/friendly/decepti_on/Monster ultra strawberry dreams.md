@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-strawberry-dreams]]"
 author: decepti_on
 aliases:
   - Monster ultra strawberry dreams
 summary: Огляд на пікмі полуничний монстер
+product: "[[monster-ultra-strawberry-dreams]]"
 status: published
 publishedAt: 2026-04-04
 cover:

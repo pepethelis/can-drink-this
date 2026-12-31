@@ -1,9 +1,9 @@
 ---
-product: "[[revo-energy-grape]]"
 author: decepti_on
 aliases:
   - Revo energy grape
 summary: Огляд на колінці на БЕЗАЛКОГОЛЬНЕ рево з виноградом
+product: "[[revo-energy-grape]]"
 status: published
 publishedAt: 2025-12-12
 cover:

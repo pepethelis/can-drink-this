@@ -1,8 +1,8 @@
 ---
-product: "[[redbull-green-edition]]"
 aliases:
   - Redbull green edition
   - Редбул зелений
+product: "[[redbull-green-edition]]"
 status: published
 externalUrl: https://t.me/kallection/38442
 publishedAt: 2026-08-29

@@ -1,9 +1,9 @@
 ---
-product: "[[redbull-red-edition]]"
 author: sanb_s
 aliases:
   - Redbull red edition
 summary:
+product: "[[redbull-red-edition]]"
 status: published
 publishedAt: 2025-02-10
 cover: "[[photo_2025-02-10_10-56-55.jpg]]"

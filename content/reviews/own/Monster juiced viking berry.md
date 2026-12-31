@@ -1,8 +1,8 @@
 ---
-product: "[[monster-juiced-viking-berry]]"
 aliases:
   - Monster juiced viking berry
 summary:
+product: "[[monster-juiced-viking-berry]]"
 status: published
 externalUrl: https://t.me/kallection/40813
 publishedAt: 2026-12-19

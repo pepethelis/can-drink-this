@@ -1,9 +1,9 @@
 ---
-product: "[[hell-peach-lemon]]"
 author: super_skrull
 aliases:
   - Hell peach-lemon
 summary:
+product: "[[hell-peach-lemon]]"
 status: published
 publishedAt: 2024-09-06
 cover: "[[photo_2024-09-06_07-21-28.jpg]]"

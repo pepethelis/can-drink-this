@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-zoom]]"
 author: decepti_on
 aliases:
   - Nonstop zoom
 summary: Огляд на нонстоп зум
+product: "[[nonstop-zoom]]"
 status: published
 publishedAt: 2024-08-22
 cover:

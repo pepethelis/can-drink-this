@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-juice-series-splash]]"
 author: super_skrull
 aliases:
   - Nonstop juice series splash
 summary:
+product: "[[nonstop-juice-series-splash]]"
 status: published
 publishedAt: 2026-02-26
 cover: "[[photo_2026-02-26_14-57-35.jpg]]"

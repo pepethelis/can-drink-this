@@ -1,9 +1,9 @@
 ---
-product: "[[bronx-zero]]"
 author: decepti_on
 aliases:
   - Bronx zero
 summary: Огляд на Бронкс блакитний написано що зі сливою насправді хуй його знає 👀
+product: "[[bronx-zero]]"
 status: published
 publishedAt: 2026-01-15
 cover:

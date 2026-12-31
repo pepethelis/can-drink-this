@@ -1,9 +1,9 @@
 ---
-product: "[[cult-juicy-ocean]]"
 author: sanb_s
 aliases:
   - Cult juicy ocean
 summary:
+product: "[[cult-juicy-ocean]]"
 status: published
 publishedAt: 2025-10-08
 cover:

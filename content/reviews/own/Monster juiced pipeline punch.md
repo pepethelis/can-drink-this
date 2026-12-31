@@ -1,8 +1,8 @@
 ---
-product: "[[monster-juiced-pipeline-punch]]"
 aliases:
   - Monster juiced pipeline punch
 summary:
+product: "[[monster-juiced-pipeline-punch]]"
 status: published
 externalUrl: https://t.me/kallection/36126
 publishedAt: 2026-05-16

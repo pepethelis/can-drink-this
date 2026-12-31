@@ -1,9 +1,9 @@
 ---
-product: "[[jett-kivi-apple]]"
 author: decepti_on
 aliases:
   - Jett green
 summary: Ранковий огляд на ноунейм енергетик з тайстри
+product: "[[jett-kivi-apple]]"
 status: published
 publishedAt: 2025-10-03
 cover:

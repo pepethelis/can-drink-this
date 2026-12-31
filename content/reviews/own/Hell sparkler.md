@@ -1,9 +1,9 @@
 ---
-product: "[[hell-sparkler]]"
 aliases:
   - Hell sparkler
   - Хелл спарклер
 summary:
+product: "[[hell-sparkler]]"
 status: published
 externalUrl: https://t.me/kallection/34570
 publishedAt: 2026-02-11

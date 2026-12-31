@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-stalker-violet]]"
 author: sanb_s
 aliases:
   - Nonstop stalker violet
 summary:
+product: "[[nonstop-stalker-violet]]"
 status: published
 publishedAt: 2024-07-19
 cover: "[[photo_2024-07-29_22-10-09.jpg]]"

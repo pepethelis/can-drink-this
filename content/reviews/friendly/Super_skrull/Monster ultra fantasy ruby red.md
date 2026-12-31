@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-fantasy-ruby-red]]"
 author: super_skrull
 aliases:
   - Monster ultra fantasy ruby red
 summary:
+product: "[[monster-ultra-fantasy-ruby-red]]"
 status: published
 publishedAt: 2026-10-20
 cover: "[[photo_2026-10-20_09-56-20.jpg]]"

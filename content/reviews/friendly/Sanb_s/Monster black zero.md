@@ -1,9 +1,9 @@
 ---
-product: "[[monster-black-zero]]"
 author: sanb_s
 aliases:
   - Monster black zero
 summary:
+product: "[[monster-black-zero]]"
 status: published
 publishedAt: 2025-05-22
 cover: "[[photo_2025-05-22_10-02-07.jpg]]"

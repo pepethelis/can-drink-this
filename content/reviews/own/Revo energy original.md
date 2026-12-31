@@ -1,7 +1,7 @@
 ---
-product: "[[revo-energy-original]]"
 aliases:
   - Revo energy original
+product: "[[revo-energy-original]]"
 status: published
 externalUrl: https://t.me/kallection/34428
 publishedAt: 2026-02-01

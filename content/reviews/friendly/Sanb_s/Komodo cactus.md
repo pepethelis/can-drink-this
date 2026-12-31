@@ -1,9 +1,9 @@
 ---
-product: "[[komodo-cactus]]"
 author: sanb_s
 aliases:
   - Komodo cactus
 summary:
+product: "[[komodo-cactus]]"
 status: published
 publishedAt: 2025-11-04
 cover:

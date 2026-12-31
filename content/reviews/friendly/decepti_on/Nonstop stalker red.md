@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-stalker-red]]"
 author: decepti_on
 aliases:
   - Nonstop stalker red
 summary: Огляд!!!! Нонстоп сталкер червоний 🥵
+product: "[[nonstop-stalker-red]]"
 status: published
 publishedAt: 2026-06-12
 cover:

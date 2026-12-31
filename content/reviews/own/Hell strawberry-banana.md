@@ -1,8 +1,8 @@
 ---
-product: "[[hell-strawberry-banana]]"
 aliases:
   - Hell strawberry-banana
 summary: я шукав цю падлу місяцями
+product: "[[hell-strawberry-banana]]"
 status: published
 externalUrl: https://t.me/kallection/33472
 publishedAt: 2025-12-13

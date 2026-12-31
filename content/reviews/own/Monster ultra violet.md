@@ -1,8 +1,8 @@
 ---
-product: "[[monster-ultra-violet]]"
 aliases:
   - Monster ultra violet
 summary:
+product: "[[monster-ultra-violet]]"
 status: published
 externalUrl: https://t.me/kallection/37954
 publishedAt: 2026-08-08

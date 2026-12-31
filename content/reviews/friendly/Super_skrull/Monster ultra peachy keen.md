@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-peachy-keen]]"
 author: super_skrull
 aliases:
   - Monster ultra peachy keen
 summary: Спонсор огляду ЯНМУНД. Прислав дві баночки на огляд, за що йому велике дякую ❤️
+product: "[[monster-ultra-peachy-keen]]"
 status: published
 publishedAt: 2026-04-21
 cover: "[[photo_2026-04-17_09-24-50.jpg]]"

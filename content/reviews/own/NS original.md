@@ -1,8 +1,8 @@
 ---
-product: "[[ns-original]]"
 aliases:
   - NS original
 summary:
+product: "[[ns-original]]"
 status: published
 externalUrl: https://t.me/kallection/38690
 publishedAt: 2026-09-06

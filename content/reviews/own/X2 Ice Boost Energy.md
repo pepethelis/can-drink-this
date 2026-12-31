@@ -28,6 +28,9 @@ primaryColors:
 manufacturer: bitburger graugruppe
 volume:
   - "0.5"
+kcal: 67
+carbs: 9.5
+sugars: 5.9
 alco: 5
 sponsor:
   - gdgood
@@ -36,9 +39,6 @@ availability_new: 1
 favorite:
 tags:
   - country/germany
-kcal: 67
-carbs: 9.5
-sugars: 5.9
 ---
 Бірмікс пиво + енергос **X2 Ice Boost Energy**. Офіційний смак - мікс пива
 

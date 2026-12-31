@@ -1,9 +1,9 @@
 ---
-product: "[[hell-sparkler]]"
 author: decepti_on
 aliases:
   - Hell sparkler
 summary: Огляд на хелл спарклер
+product: "[[hell-sparkler]]"
 status: published
 publishedAt: 2025-12-02
 cover:

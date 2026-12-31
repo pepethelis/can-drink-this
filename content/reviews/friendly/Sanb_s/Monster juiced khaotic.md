@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-khaotic]]"
 author: sanb_s
 aliases:
   - Monster juiced khaotic
 summary:
+product: "[[monster-juiced-khaotic]]"
 status: published
 publishedAt: 2025-02-13
 cover: "[[photo_2025-02-13_11-25-19.jpg]]"

@@ -1,9 +1,9 @@
 ---
-product: "[[квас-тарас-flower-power]]"
 author: decepti_on
 aliases:
   - Квас тарас flower power
 summary: ОГЛЯД на квітковий квас Тарас 8/10
+product: "[[квас-тарас-flower-power]]"
 status: published
 publishedAt: 2024-05-15
 cover:

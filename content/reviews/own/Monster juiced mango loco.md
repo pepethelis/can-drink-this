@@ -1,8 +1,8 @@
 ---
-product: "[[monster-juiced-mango-loco]]"
 aliases:
   - Monster juiced mango loco
   - Монстр манго локо
+product: "[[monster-juiced-mango-loco]]"
 status: published
 externalUrl: https://t.me/kallection/35223
 publishedAt: 2026-03-21

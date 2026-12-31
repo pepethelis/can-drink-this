@@ -1,10 +1,10 @@
 ---
-product: "[[hell-goji-berry]]"
 aliases:
   - Hell goji berry
   - Hell blue
   - Хелл ягоди годжі
   - Хелл синій
+product: "[[hell-goji-berry]]"
 status: published
 externalUrl: https://t.me/kallection/32160
 publishedAt: 2025-10-12

@@ -1,9 +1,9 @@
 ---
-product: "[[jett-mango-orange]]"
 author: decepti_on
 aliases:
   - Jett orange
 summary: Огляд на джетт манго апельсин
+product: "[[jett-mango-orange]]"
 status: published
 publishedAt: 2025-10-08
 cover:

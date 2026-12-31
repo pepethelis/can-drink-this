@@ -1,8 +1,8 @@
 ---
-product: "[[nonstop-stalker-orange]]"
 aliases:
   - Nonstop stalker orange
   - Нонстоп сталкер помаранчевий
+product: "[[nonstop-stalker-orange]]"
 status: published
 externalUrl: https://t.me/kallection/21821
 publishedAt: 2024-08-14

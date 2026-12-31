@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-golden-pineapple]]"
 author: super_skrull
 aliases:
   - Monster ultra golden pineapple
 summary:
+product: "[[monster-ultra-golden-pineapple]]"
 status: published
 publishedAt: 2025-03-08
 cover: "[[photo_2025-03-08_17-35-00.jpg]]"

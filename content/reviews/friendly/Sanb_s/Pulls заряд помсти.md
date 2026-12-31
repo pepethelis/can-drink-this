@@ -1,9 +1,9 @@
 ---
-product: "[[pulls-заряд-помсти]]"
 author: sanb_s
 aliases:
   - Pulls заряд помсти
 summary:
+product: "[[pulls-заряд-помсти]]"
 status: published
 publishedAt: 2025-06-01
 cover: "[[photo_2026-08-31_18-58-12.jpg]]"

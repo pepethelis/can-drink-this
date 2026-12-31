@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-spark]]"
 author: super_skrull
 aliases:
   - Nonstop spark
 summary:
+product: "[[nonstop-spark]]"
 status: published
 publishedAt: 2025-11-02
 cover: "[[photo_2025-11-02_12-40-31.jpg]]"

@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-black]]"
 author: decepti_on
 aliases:
   - Monster ultra black
 summary: Огляд на монстер чорна вишня
+product: "[[monster-ultra-black]]"
 status: published
 publishedAt: 2026-04-16
 cover:

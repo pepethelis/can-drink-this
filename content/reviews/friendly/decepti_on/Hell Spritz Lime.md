@@ -1,9 +1,9 @@
 ---
-product: "[[hell-spritz-lime]]"
 author: decepti_on
 aliases:
   - Hell Spritz Lime
 summary: Огляд на хелл лайм
+product: "[[hell-spritz-lime]]"
 status: published
 publishedAt: 2025-07-10
 cover:

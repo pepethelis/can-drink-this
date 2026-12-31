@@ -1,9 +1,9 @@
 ---
-product: "[[monster-nitro-cosmic-peach]]"
 aliases:
   - Monster nitro cosmic peach
   - Monster nitro orange
   - Монстр нітро помаранчевий
+product: "[[monster-nitro-cosmic-peach]]"
 status: published
 externalUrl: https://t.me/kallection/28724
 publishedAt: 2025-05-25

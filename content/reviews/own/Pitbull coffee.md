@@ -1,11 +1,11 @@
 ---
-product: "[[pitbull-coffee]]"
 aliases:
   - Pitbull coffee
   - Pitbull brown
   - Пітбуль кава
   - Пітбуль коричневий
 summary:
+product: "[[pitbull-coffee]]"
 status: published
 externalUrl: https://t.me/kallection/39921
 publishedAt: 2026-11-07

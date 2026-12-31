@@ -1,9 +1,9 @@
 ---
-product: "[[redbull-peach-edition-zero]]"
 author: decepti_on
 aliases:
   - Redbull peach edition zero
 summary: Огляд на пікмі редбулл білий персик 🥺
+product: "[[redbull-peach-edition-zero]]"
 status: published
 publishedAt: 2026-03-07
 cover:

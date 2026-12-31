@@ -1,9 +1,9 @@
 ---
-product: "[[burn-guava]]"
 author: decepti_on
 aliases:
   - Burn guava
 summary: Огляд на Берн гуава
+product: "[[burn-guava]]"
 status: published
 publishedAt: 2025-06-12
 cover:

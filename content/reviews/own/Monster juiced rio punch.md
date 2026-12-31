@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-rio-punch]]"
 aliases:
   - Monster juiced rio punch
   - Монстр ріо пунш
 summary: Згадував ще кілька днів потому цей смак
+product: "[[monster-juiced-rio-punch]]"
 status: published
 externalUrl: https://t.me/kallection/32812
 publishedAt: 2025-11-13

@@ -1,22 +1,22 @@
 ---
-product:
 author: decepti_on
 aliases:
   - Hell jungle treasure
-publishedAt: 2026-12-11
+summary: Огляд на хелл новий зелений
+product:
 status: published
+publishedAt: 2026-12-11
+cover:
+types:
+  - energy
 brand: hell
+taste:
+  - lime
+  - mint
 container:
   - can
 volume:
   - "0.5"
-summary: Огляд на хелл новий зелений
-taste:
-  - lime
-  - mint
-types:
-  - energy
-cover:
 externalUrl: https://t.me/sonechkin_rzekich/34221
 contentTgPosts:
   - https://t.me/sonechkin_rzekich/34220

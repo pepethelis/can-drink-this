@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-monarch]]"
 author: sanb_s
 aliases:
   - Monster juiced monarch
 summary:
+product: "[[monster-juiced-monarch]]"
 status: published
 publishedAt: 2025-10-10
 cover: "[[photo_2025-10-10_19-20-16.jpg]]"

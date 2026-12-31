@@ -1,8 +1,8 @@
 ---
-product: "[[battery-juiced-peach-lemonade]]"
 aliases:
   - Battery juiced peach lemonade
   - Батарейка персикова
+product: "[[battery-juiced-peach-lemonade]]"
 status: published
 externalUrl: https://t.me/kallection/28018
 publishedAt: 2025-04-27

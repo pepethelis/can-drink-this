@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-rio-punch]]"
 author: decepti_on
 aliases:
   - Monster juiced rio punch
 summary: Огляд монстер ріо пунш
+product: "[[monster-juiced-rio-punch]]"
 status: published
 publishedAt: 2025-08-19
 cover:

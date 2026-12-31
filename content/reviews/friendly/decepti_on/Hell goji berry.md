@@ -1,9 +1,9 @@
 ---
-product: "[[hell-goji-berry]]"
 author: decepti_on
 aliases:
   - Hell goji berry
 summary: "Огляд на енергетик хелл з ягодами годжі:"
+product: "[[hell-goji-berry]]"
 status: published
 publishedAt: 2025-02-12
 cover:

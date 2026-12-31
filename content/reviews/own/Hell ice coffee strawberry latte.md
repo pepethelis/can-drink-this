@@ -1,7 +1,7 @@
 ---
-product: "[[hell-ice-coffee-strawberry-latte]]"
 aliases:
   - Hell ice coffee strawberry latte
+product: "[[hell-ice-coffee-strawberry-latte]]"
 status: published
 externalUrl: https://t.me/kallection/22267
 publishedAt: 2024-08-30

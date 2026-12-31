@@ -1,8 +1,8 @@
 ---
-product: "[[burn-fruit-punch]]"
 aliases:
   - Burn fruit punch
   - Бьорн фрут пунш
+product: "[[burn-fruit-punch]]"
 status: published
 externalUrl: https://t.me/kallection/26901
 publishedAt: 2025-03-11

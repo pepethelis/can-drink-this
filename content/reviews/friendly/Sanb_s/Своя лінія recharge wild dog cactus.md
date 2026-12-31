@@ -1,9 +1,9 @@
 ---
-product: "[[своя-лінія-recharge-wild-dog-cactus]]"
 author: sanb_s
 aliases:
   - Своя лінія recharge wild dog cactus
 summary:
+product: "[[своя-лінія-recharge-wild-dog-cactus]]"
 status: published
 publishedAt: 2025-04-23
 cover: "[[photo_2025-04-23_10-01-22.jpg]]"

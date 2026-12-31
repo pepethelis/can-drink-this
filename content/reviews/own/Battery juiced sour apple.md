@@ -1,8 +1,8 @@
 ---
-product: "[[battery-juiced-sour-apple]]"
 aliases:
   - Battery juiced sour apple
   - Батарейка яблучна
+product: "[[battery-juiced-sour-apple]]"
 status: published
 externalUrl: https://t.me/kallection/28112
 publishedAt: 2025-05-01

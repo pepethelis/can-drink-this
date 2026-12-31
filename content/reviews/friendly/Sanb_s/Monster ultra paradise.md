@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-paradise]]"
 author: sanb_s
 aliases:
   - Monster ultra paradise
 summary:
+product: "[[monster-ultra-paradise]]"
 status: published
 publishedAt: 2025-03-05
 cover: "[[photo_2025-03-05_12-01-24.jpg]]"

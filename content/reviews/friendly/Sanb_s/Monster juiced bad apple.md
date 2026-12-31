@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-bad-apple]]"
 author: sanb_s
 aliases:
   - Monster juiced bad apple
 summary:
+product: "[[monster-juiced-bad-apple]]"
 status: published
 publishedAt: 2024-11-18
 cover: "[[photo_2024-11-18_09-35-15.jpg]]"

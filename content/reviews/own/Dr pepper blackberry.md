@@ -35,9 +35,9 @@ alco: 0
 availability: 3.5
 availability_new: 3
 favorite:
-telegram_format: html
 listexUrls:
   - https://listex.info/uk/product/napiy-drpepper-blackberry-gazovaniy-zb-ua-78000040654
+telegram_format: html
 ---
 **Dr pepper blackberry**. Офіційний смак - ожина
 

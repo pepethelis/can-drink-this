@@ -1,9 +1,9 @@
 ---
-product: "[[battery-juiced-peach-lemonade]]"
 author: decepti_on
 aliases:
   - Battery juiced peach lemonade
 summary: Огляд на енергетик баттері лимон персик та сирочок лимонний
+product: "[[battery-juiced-peach-lemonade]]"
 status: published
 publishedAt: 2025-09-12
 cover:

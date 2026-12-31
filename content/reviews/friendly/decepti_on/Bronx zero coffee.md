@@ -1,9 +1,9 @@
 ---
-product: "[[bronx-zero-coffee]]"
 author: decepti_on
 aliases:
   - Bronx zero coffee
 summary: Огляд на Бронкс кола кофє
+product: "[[bronx-zero-coffee]]"
 status: published
 publishedAt: 2026-02-07
 cover:

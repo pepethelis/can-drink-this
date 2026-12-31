@@ -1,8 +1,8 @@
 ---
-product: "[[cult-watermelon-dreams]]"
 aliases:
   - Cult watermelon dreams
 summary:
+product: "[[cult-watermelon-dreams]]"
 status: published
 externalUrl: https://t.me/kallection/38997
 publishedAt: 2026-09-19

@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-bad-apple]]"
 author: decepti_on
 aliases:
   - Monster juiced bad apple
 summary: Огляд на монстр з яблуком оцінка 7/10 ракових жоп, смачний, приємний післясмак я б взяла його ще раз (ціна 80грн)
+product: "[[monster-juiced-bad-apple]]"
 status: published
 publishedAt: 2025-02-03
 cover:

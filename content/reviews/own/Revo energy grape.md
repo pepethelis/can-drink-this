@@ -1,7 +1,7 @@
 ---
-product: "[[revo-energy-grape]]"
 aliases:
   - Revo energy grape
+product: "[[revo-energy-grape]]"
 status: published
 externalUrl: https://t.me/kallection/34436
 publishedAt: 2026-02-01

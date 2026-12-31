@@ -1,8 +1,8 @@
 ---
-product: "[[hell-spritz-lime]]"
 aliases:
   - Hell Spritz Lime
 summary: ватахеел, хелл мохіто
+product: "[[hell-spritz-lime]]"
 status: published
 externalUrl: https://t.me/kallection/33657
 publishedAt: 2025-12-21

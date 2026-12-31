@@ -1,10 +1,10 @@
 ---
-product: "[[mojo-mint-lime]]"
 aliases:
   - Mojo mint-lime
   - Моджо м'ята-лайм
   - Моджо зелене
 summary:
+product: "[[mojo-mint-lime]]"
 status: published
 externalUrl: https://t.me/kallection/36156
 publishedAt: 2026-05-17

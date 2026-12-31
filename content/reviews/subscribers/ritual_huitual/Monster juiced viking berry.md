@@ -1,8 +1,8 @@
 ---
-product: "[[monster-juiced-viking-berry]]"
 author: ritual_huitual
 aliases:
   - Monster juiced viking berry
+product: "[[monster-juiced-viking-berry]]"
 status: published
 externalUrl: https://t.me/kallection/37044
 publishedAt: 2026-06-30

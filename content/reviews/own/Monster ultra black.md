@@ -1,8 +1,8 @@
 ---
-product: "[[monster-ultra-black]]"
 aliases:
   - Monster ultra black
   - Монстр ультра чорний
+product: "[[monster-ultra-black]]"
 status: published
 externalUrl: https://t.me/kallection/29168
 publishedAt: 2025-06-08

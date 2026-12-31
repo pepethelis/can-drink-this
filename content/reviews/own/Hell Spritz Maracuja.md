@@ -1,7 +1,7 @@
 ---
-product: "[[hell-spritz-maracuja]]"
 aliases:
   - Hell spritz maracuja
+product: "[[hell-spritz-maracuja]]"
 status: published
 externalUrl: https://t.me/kallection/31362
 publishedAt: 2025-09-06

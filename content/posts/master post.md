@@ -2,10 +2,10 @@
 aliases:
   - Майстер-пост
 summary: Тут є все (але здебільшого це для телеграму)
-publishedAt: 2025-12-20
-pinned: true
 externalUrl: https://telegra.ph/Majster-post-12-01
+publishedAt: 2025-12-20
 cover: "[[Catalog.png]]"
+pinned: true
 ---
 Рубрика оглядів продовжує рости, і вже вкотре переростає можливості минулих майстер-постів. Тому новий рік - кращий час для оновлень
 

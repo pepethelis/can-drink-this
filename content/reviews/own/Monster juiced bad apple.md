@@ -1,7 +1,7 @@
 ---
-product: "[[monster-juiced-bad-apple]]"
 aliases:
   - Monster juiced bad apple
+product: "[[monster-juiced-bad-apple]]"
 status: published
 externalUrl: https://t.me/kallection/27294
 publishedAt: 2025-03-26

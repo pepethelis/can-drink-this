@@ -1,9 +1,9 @@
 ---
-product: "[[burn-white-gummy-bear]]"
 author: decepti_on
 aliases:
   - Burn white gummy bear
 summary: Огляд на енергєтічєскій напіток Берн з ведмедиками гаммі
+product: "[[burn-white-gummy-bear]]"
 status: published
 publishedAt: 2026-07-11
 cover:

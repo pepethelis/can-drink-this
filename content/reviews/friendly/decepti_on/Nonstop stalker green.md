@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-stalker-green]]"
 author: decepti_on
 aliases:
   - Nonstop stalker green
 summary: Огляд на нон стоп сталкер зелений
+product: "[[nonstop-stalker-green]]"
 status: published
 publishedAt: 2025-07-05
 cover:

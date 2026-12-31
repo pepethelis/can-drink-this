@@ -1,9 +1,9 @@
 ---
-product: "[[monster-nitro-cosmic-peach]]"
 author: super_skrull
 aliases:
   - Monster nitro cosmic peach
 summary:
+product: "[[monster-nitro-cosmic-peach]]"
 status: published
 publishedAt: 2025-09-28
 cover: "[[photo_2025-09-28_11-45-15.jpg]]"

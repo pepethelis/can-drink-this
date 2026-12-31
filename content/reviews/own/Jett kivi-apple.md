@@ -1,11 +1,11 @@
 ---
-product: "[[jett-kivi-apple]]"
 aliases:
   - Jett kivi-apple
   - Jett green
   - Джет ківі-яблуко
   - Джет зелений
 summary:
+product: "[[jett-kivi-apple]]"
 status: published
 externalUrl: https://t.me/kallection/40701
 publishedAt: 2026-12-12

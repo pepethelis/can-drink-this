@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-zoom]]"
 aliases:
   - Nonstop zoom
   - Нонстоп зум
   - Нонстоп кавунячий
+product: "[[nonstop-zoom]]"
 status: published
 externalUrl: https://t.me/kallection/30452
 publishedAt: 2025-07-26

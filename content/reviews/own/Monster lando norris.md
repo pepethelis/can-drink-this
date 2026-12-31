@@ -1,9 +1,9 @@
 ---
-product: "[[monster-lando-norris]]"
 aliases:
   - Monster lando norris
   - Монстр лендо норріс
 summary:
+product: "[[monster-lando-norris]]"
 status: published
 externalUrl: https://t.me/kallection/39096
 publishedAt: 2026-09-23

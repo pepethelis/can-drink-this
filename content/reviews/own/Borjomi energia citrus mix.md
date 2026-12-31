@@ -1,9 +1,9 @@
 ---
-product: "[[borjomi-energia-citrus-mix]]"
 aliases:
   - Borjomi energia citrus mix
   - Borjomi energia yellow
 summary: Це скоріше гараж, ніж енергос
+product: "[[borjomi-energia-citrus-mix]]"
 status: published
 externalUrl: https://t.me/kallection/40393
 publishedAt: 2026-11-28

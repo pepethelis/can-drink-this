@@ -1,10 +1,10 @@
 ---
-product: "[[hell-peach-lemon]]"
 aliases:
   - Hell peach-lemon
   - Hell yellow
   - Хелл персик-лимон
   - Хелл жовтий
+product: "[[hell-peach-lemon]]"
 status: published
 externalUrl: https://t.me/kallection/37109
 publishedAt: 2026-07-04

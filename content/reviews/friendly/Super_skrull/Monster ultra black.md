@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-black]]"
 author: super_skrull
 aliases:
   - Monster ultra black
 summary:
+product: "[[monster-ultra-black]]"
 status: published
 publishedAt: 2026-09-04
 cover: "[[photo_2026-09-04_08-30-57.jpg]]"

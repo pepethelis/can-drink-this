@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-fantasy-ruby-red]]"
 author: decepti_on
 aliases:
   - Monster ultra fantasy ruby red
 summary: Огляд на монстер ультра фентезі рубі ред
+product: "[[monster-ultra-fantasy-ruby-red]]"
 status: published
 publishedAt: 2025-08-04
 cover:

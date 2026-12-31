@@ -1,9 +1,9 @@
 ---
-product: "[[monster-lewis-hamilton]]"
 aliases:
   - Monster lewis hamilton
   - Monster full throttle
   - Monster top speed
+product: "[[monster-lewis-hamilton]]"
 status: published
 externalUrl: https://t.me/kallection/37826
 publishedAt: 2026-08-01

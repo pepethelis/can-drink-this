@@ -1,8 +1,8 @@
 ---
-product: "[[battery-exotic]]"
 aliases:
   - Battery exotic
   - Батарейка екзотік
+product: "[[battery-exotic]]"
 status: published
 externalUrl: https://t.me/kallection/22846
 publishedAt: 2024-09-24

@@ -1,9 +1,9 @@
 ---
-product: "[[revo-energy-original]]"
 author: decepti_on
 aliases:
   - Revo energy original
 summary: Огляд на рево БЕЗАЛКОГОЛЬНЕ
+product: "[[revo-energy-original]]"
 status: published
 publishedAt: 2025-11-22
 cover:

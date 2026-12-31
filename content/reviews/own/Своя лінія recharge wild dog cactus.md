@@ -1,7 +1,7 @@
 ---
-product: "[[своя-лінія-recharge-wild-dog-cactus]]"
 aliases:
   - Своя лінія recharge wild dog cactus
+product: "[[своя-лінія-recharge-wild-dog-cactus]]"
 status: published
 externalUrl: https://t.me/kallection/30001
 publishedAt: 2025-07-06

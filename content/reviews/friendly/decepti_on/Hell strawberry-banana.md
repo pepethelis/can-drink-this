@@ -1,9 +1,9 @@
 ---
-product: "[[hell-strawberry-banana]]"
 author: decepti_on
 aliases:
   - Hell strawberry-banana
 summary: Огляд на хелл полуниця банан
+product: "[[hell-strawberry-banana]]"
 status: published
 publishedAt: 2025-07-31
 cover:

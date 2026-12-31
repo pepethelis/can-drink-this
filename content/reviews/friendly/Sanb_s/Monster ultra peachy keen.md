@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-peachy-keen]]"
 author: sanb_s
 aliases:
   - Monster ultra peachy keen
 summary:
+product: "[[monster-ultra-peachy-keen]]"
 status: published
 publishedAt: 2025-02-01
 cover: "[[photo_2025-02-01_21-01-34.jpg]]"

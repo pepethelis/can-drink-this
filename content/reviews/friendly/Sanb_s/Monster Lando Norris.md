@@ -1,9 +1,9 @@
 ---
-product: "[[monster-lando-norris]]"
 author: sanb_s
 aliases:
   - Monster Lando Norris
 summary:
+product: "[[monster-lando-norris]]"
 status: published
 publishedAt: 2025-10-25
 cover: "[[photo_2025-10-25_16-04-14.jpg]]"

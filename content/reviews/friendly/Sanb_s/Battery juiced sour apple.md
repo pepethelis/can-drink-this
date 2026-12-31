@@ -1,9 +1,9 @@
 ---
-product: "[[battery-juiced-sour-apple]]"
 author: sanb_s
 aliases:
   - Battery juiced sour apple
 summary:
+product: "[[battery-juiced-sour-apple]]"
 status: published
 publishedAt: 2025-05-01
 cover: "[[photo_2025-05-01_15-48-05.jpg]]"

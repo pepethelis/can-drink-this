@@ -1,9 +1,9 @@
 ---
-product: "[[battery-exotic]]"
 author: decepti_on
 aliases:
   - Battery exotic
 summary: Огляд на баттері екзотік
+product: "[[battery-exotic]]"
 status: published
 publishedAt: 2025-09-10
 cover:

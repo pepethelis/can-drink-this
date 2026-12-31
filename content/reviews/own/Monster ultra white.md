@@ -1,8 +1,8 @@
 ---
-product: "[[monster-ultra-white]]"
 aliases:
   - Monster ultra white
   - Білий монстр
+product: "[[monster-ultra-white]]"
 status: published
 externalUrl: https://t.me/kallection/32120
 publishedAt: 2025-10-12

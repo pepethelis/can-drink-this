@@ -1,8 +1,8 @@
 ---
-product: "[[komodo-banana]]"
 author: super_skrull
 aliases:
   - Komodo banana
+product: "[[komodo-banana]]"
 status: published
 publishedAt: 2026-08-29
 cover: "[[photo_2026-08-29_13-24-46.jpg]]"

@@ -1,9 +1,9 @@
 ---
-product: "[[battery-unicorn]]"
 author: super_skrull
 aliases:
   - Battery unicorn
 summary:
+product: "[[battery-unicorn]]"
 status: published
 publishedAt: 2024-09-05
 cover: "[[photo_2024-09-05_08-57-16.jpg]]"

@@ -1,11 +1,12 @@
 ---
-product: "[[redbull-peach-edition]]"
 aliases:
   - Redbull peach edition
 summary:
-status: prebuild
+product: "[[redbull-peach-edition]]"
+status: to enrich
 externalUrl:
-publishedAt: 2026-12-28
+publishedAt:
+createdAt: 2026-12-28
 cover:
 types:
   - energy

@@ -1,9 +1,9 @@
 ---
-product: "[[monster-black-zero]]"
 aliases:
   - Monster black zero
   - Монстр чорний зіро
   - Монстр чорний без цукру
+product: "[[monster-black-zero]]"
 status: published
 externalUrl: https://t.me/kallection/36145
 publishedAt: 2026-05-17

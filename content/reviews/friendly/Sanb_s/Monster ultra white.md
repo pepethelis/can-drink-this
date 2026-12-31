@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-white]]"
 author: sanb_s
 aliases:
   - Monster ultra white
 summary:
+product: "[[monster-ultra-white]]"
 status: published
 publishedAt: 2025-01-23
 externalUrl: https://t.me/ukr_satan/4172

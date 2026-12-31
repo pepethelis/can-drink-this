@@ -1,8 +1,8 @@
 ---
-product:
 aliases:
   - Hell tropical ride
 summary: Пʼю tropical ride взимку😋😎
+product:
 status: to enrich
 externalUrl:
 publishedAt:

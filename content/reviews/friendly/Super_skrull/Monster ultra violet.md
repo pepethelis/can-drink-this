@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-violet]]"
 author: super_skrull
 aliases:
   - Monster ultra violet
 summary:
+product: "[[monster-ultra-violet]]"
 status: published
 publishedAt: 2024-09-06
 cover: "[[photo_2024-09-06_20-01-27.jpg]]"

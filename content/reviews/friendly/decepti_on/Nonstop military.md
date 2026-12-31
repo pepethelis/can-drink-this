@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-military]]"
 author: decepti_on
 aliases:
   - Nonstop military
 summary: Огляд нонстоп мілітарі ✨
+product: "[[nonstop-military]]"
 status: published
 publishedAt: 2025-08-24
 cover:

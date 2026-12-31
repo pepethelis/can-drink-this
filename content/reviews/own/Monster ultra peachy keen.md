@@ -1,8 +1,8 @@
 ---
-product: "[[monster-ultra-peachy-keen]]"
 aliases:
   - Monster ultra peachy keen
 summary:
+product: "[[monster-ultra-peachy-keen]]"
 status: published
 externalUrl: https://t.me/kallection/37510
 publishedAt: 2026-07-19

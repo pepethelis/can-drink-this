@@ -1,8 +1,8 @@
 ---
-product: "[[monster-ultra-strawberry-dreams]]"
 aliases:
   - Monster ultra strawberry dreams
 summary: Я рожевий єдиногір серед цукрових хмар
+product: "[[monster-ultra-strawberry-dreams]]"
 status: published
 externalUrl: https://t.me/kallection/38901
 publishedAt: 2026-09-16

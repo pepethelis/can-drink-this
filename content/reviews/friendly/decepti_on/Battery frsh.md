@@ -1,9 +1,9 @@
 ---
-product: "[[battery-frsh]]"
 author: decepti_on
 aliases:
   - Battery frsh
 summary: Ранковий огляд на батері фреш (хтось просив я зробила)
+product: "[[battery-frsh]]"
 status: published
 publishedAt: 2025-09-08
 cover:

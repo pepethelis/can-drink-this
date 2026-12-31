@@ -1,8 +1,8 @@
 ---
-product: "[[cult-juicy-ocean]]"
 aliases:
   - Cult juicy ocean
 summary:
+product: "[[cult-juicy-ocean]]"
 status: published
 externalUrl: https://t.me/kallection/39006
 publishedAt: 2026-09-19

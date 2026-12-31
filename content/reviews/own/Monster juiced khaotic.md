@@ -1,8 +1,8 @@
 ---
-product: "[[monster-juiced-khaotic]]"
 aliases:
   - Monster juiced khaotic
   - Монстр хаотік
+product: "[[monster-juiced-khaotic]]"
 status: published
 externalUrl: https://t.me/kallection/30774
 publishedAt: 2025-08-10

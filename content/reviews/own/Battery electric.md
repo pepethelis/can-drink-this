@@ -1,10 +1,10 @@
 ---
-product: "[[battery-electric]]"
 aliases:
   - Battery electric
   - Батарейка електрік
   - Батарейка синя
 summary:
+product: "[[battery-electric]]"
 status: published
 externalUrl: https://t.me/kallection/34950
 publishedAt: 2026-03-05

@@ -1,8 +1,8 @@
 ---
-product: "[[bronx-zero]]"
 aliases:
   - Bronx zero
   - Брокс зіро
+product: "[[bronx-zero]]"
 status: published
 externalUrl: https://t.me/kallection/28462
 publishedAt: 2025-05-14

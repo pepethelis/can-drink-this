@@ -1,8 +1,8 @@
 ---
-product: "[[hell-carnival-cotton-candy]]"
 aliases:
   - Hell carnival cotton candy
 summary:
+product: "[[hell-carnival-cotton-candy]]"
 status: published
 externalUrl: https://t.me/kallection/38849
 publishedAt: 2026-09-13

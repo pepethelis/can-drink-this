@@ -1,8 +1,8 @@
 ---
-product: "[[battery-frsh]]"
 aliases:
   - Battery frsh
   - Батарейка фреш
+product: "[[battery-frsh]]"
 status: published
 externalUrl: https://t.me/kallection/36375
 publishedAt: 2026-05-30

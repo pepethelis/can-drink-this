@@ -1,9 +1,9 @@
 ---
-product: "[[hell-ice-coffee-strawberry-latte]]"
 author: decepti_on
 aliases:
   - Hell ice coffee strawberry latte
 summary: Швидкий огляд на лате з полуницею, на смак цікаво прикольно мені сподобалось 7/10
+product: "[[hell-ice-coffee-strawberry-latte]]"
 status: published
 publishedAt: 2024-07-19
 cover:

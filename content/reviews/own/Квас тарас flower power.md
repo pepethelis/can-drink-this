@@ -1,7 +1,7 @@
 ---
-product: "[[квас-тарас-flower-power]]"
 aliases:
   - Квас тарас flower power
+product: "[[квас-тарас-flower-power]]"
 status: published
 externalUrl: https://t.me/kallection/21928
 publishedAt: 2024-08-18

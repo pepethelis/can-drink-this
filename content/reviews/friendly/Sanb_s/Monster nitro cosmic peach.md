@@ -1,9 +1,9 @@
 ---
-product: "[[monster-nitro-cosmic-peach]]"
 author: sanb_s
 aliases:
   - Monster nitro cosmic peach
 summary:
+product: "[[monster-nitro-cosmic-peach]]"
 status: published
 publishedAt: 2025-05-29
 cover: "[[photo_2025-05-29_18-31-06.jpg]]"

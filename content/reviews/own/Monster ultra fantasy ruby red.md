@@ -1,7 +1,7 @@
 ---
-product: "[[monster-ultra-fantasy-ruby-red]]"
 aliases:
   - Monster ultra fantasy ruby red
+product: "[[monster-ultra-fantasy-ruby-red]]"
 status: published
 externalUrl: https://t.me/kallection/32366
 publishedAt: 2025-10-21

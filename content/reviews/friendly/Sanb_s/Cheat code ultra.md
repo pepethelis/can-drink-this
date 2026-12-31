@@ -1,9 +1,9 @@
 ---
-product: "[[cheat-code-ultra]]"
 author: sanb_s
 aliases:
   - Cheat code ultra
 summary:
+product: "[[cheat-code-ultra]]"
 status: published
 publishedAt: 2025-09-25
 cover: "[[photo_2025-09-25_15-51-21.jpg]]"

@@ -1,8 +1,8 @@
 ---
-product: "[[bronx-zero-coffee]]"
 aliases:
   - Bronx zero coffee
   - Бронкс зіро кава
+product: "[[bronx-zero-coffee]]"
 status: published
 externalUrl: https://t.me/kallection/29304
 publishedAt: 2025-06-11

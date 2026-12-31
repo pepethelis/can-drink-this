@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-spark]]"
 aliases:
   - Nonstop spark
   - Нонстоп спарк
   - Нонстоп жовтий
+product: "[[nonstop-spark]]"
 status: published
 externalUrl: https://t.me/kallection/32543
 publishedAt: 2025-10-30

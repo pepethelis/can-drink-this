@@ -1,9 +1,9 @@
 ---
-product: "[[battery-juiced-peach-lemonade]]"
 author: sanb_s
 aliases:
   - Battery juiced peach lemonade
 summary:
+product: "[[battery-juiced-peach-lemonade]]"
 status: published
 publishedAt: 2025-04-27
 cover: "[[photo_2025-04-27_16-21-27.jpg]]"

@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-golden-pineapple]]"
 author: decepti_on
 aliases:
   - Monster ultra golden pineapple
 summary: Огляд на монстер ананасовий гарна банка
+product: "[[monster-ultra-golden-pineapple]]"
 status: published
 publishedAt: 2025-08-21
 cover:

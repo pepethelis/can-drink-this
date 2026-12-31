@@ -1,9 +1,9 @@
 ---
-product: "[[tiger-classic-max]]"
 author: sanb_s
 aliases:
   - Tiger classic max
 summary:
+product: "[[tiger-classic-max]]"
 status: published
 publishedAt: 2025-03-17
 cover: "[[photo_2025-03-17_20-36-04.jpg]]"

@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-mango-loco]]"
 author: decepti_on
 aliases:
   - Monster juiced mango loco
 summary: Чутчут такая сонна вирішила зробить огляд на монстер фіеста манго
+product: "[[monster-juiced-mango-loco]]"
 status: published
 publishedAt: 2025-08-22
 cover:

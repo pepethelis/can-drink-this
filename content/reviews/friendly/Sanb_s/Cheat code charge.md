@@ -1,9 +1,9 @@
 ---
-product: "[[cheat-code-charge]]"
 author: sanb_s
 aliases:
   - Cheat code charge
 summary:
+product: "[[cheat-code-charge]]"
 status: published
 publishedAt: 2025-09-26
 cover: "[[photo_2025-09-26_09-54-37.jpg]]"

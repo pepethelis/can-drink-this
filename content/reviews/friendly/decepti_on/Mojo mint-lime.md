@@ -1,9 +1,9 @@
 ---
-product: "[[mojo-mint-lime]]"
 author: decepti_on
 aliases:
   - Mojo mint-lime
 summary: Огляд на моджо!!!!!!!
+product: "[[mojo-mint-lime]]"
 status: published
 publishedAt: 2024-03-23
 cover:

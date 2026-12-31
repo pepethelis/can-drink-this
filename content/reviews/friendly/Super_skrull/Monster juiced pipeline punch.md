@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-pipeline-punch]]"
 author: super_skrull
 aliases:
   - Monster juiced pipleine punch
 summary:
+product: "[[monster-juiced-pipeline-punch]]"
 status: published
 publishedAt: 2025-03-10
 cover: "[[photo_2025-03-10_11-41-26.jpg]]"

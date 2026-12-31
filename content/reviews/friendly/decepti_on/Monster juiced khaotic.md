@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-khaotic]]"
 author: decepti_on
 aliases:
   - Monster juiced khaotic
 summary: Огляд на монстер хаотік з метеликами 🦋🦋🦋
+product: "[[monster-juiced-khaotic]]"
 status: published
 publishedAt: 2025-08-16
 cover:

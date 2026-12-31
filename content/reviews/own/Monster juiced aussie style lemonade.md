@@ -1,8 +1,8 @@
 ---
-product: "[[monster-juiced-aussie-style-lemonade]]"
 aliases:
   - Monster juiced aussie style lemonade
   - Монстр пусі лимонад
+product: "[[monster-juiced-aussie-style-lemonade]]"
 status: published
 externalUrl: https://t.me/kallection/24292
 publishedAt: 2024-11-19

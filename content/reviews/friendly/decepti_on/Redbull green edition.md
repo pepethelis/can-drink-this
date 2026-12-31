@@ -1,9 +1,9 @@
 ---
-product: "[[redbull-green-edition]]"
 author: decepti_on
 aliases:
   - Redbull green edition
 summary: Огляд на редбулл кактус 🥺
+product: "[[redbull-green-edition]]"
 status: published
 publishedAt: 2026-03-06
 cover:

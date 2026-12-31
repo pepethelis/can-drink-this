@@ -1,8 +1,8 @@
 ---
-product: "[[borjomi-energia-citrus-mix]]"
 author: ritual_huitual
 aliases:
   - Borjomi energia citrus mix
+product: "[[borjomi-energia-citrus-mix]]"
 status: published
 externalUrl: https://t.me/kallection/38271
 publishedAt: 2026-08-22

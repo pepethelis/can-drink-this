@@ -27,13 +27,13 @@ primaryColors:
 manufacturer: coca cola
 volume:
   - "0.5"
+kcal: 42
+carbs: 10.6
+sugars: 10.6
 alco: 0
 availability: 5
 availability_new: 5
 tags:
-kcal: 42
-carbs: 10.6
-sugars: 10.6
 ---
 **Coca cola**, тобто звичайна кола. Офіційний смак - кола лол
 

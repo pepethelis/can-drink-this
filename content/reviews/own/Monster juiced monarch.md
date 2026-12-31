@@ -1,8 +1,8 @@
 ---
-product: "[[monster-juiced-monarch]]"
 aliases:
   - Monster juiced monarch
   - Монстр монарх
+product: "[[monster-juiced-monarch]]"
 status: needs update
 externalUrl: https://t.me/kallection/24500
 publishedAt: 2024-11-29

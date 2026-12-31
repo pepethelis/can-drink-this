@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-stalker-orange]]"
 author: decepti_on
 aliases:
   - Nonstop stalker orange
 summary: Огляд на нон стоп сталкер зі смаком риготи (кавуна) 3,5/10 він в трійці самих не смачних енергетиків
+product: "[[nonstop-stalker-orange]]"
 status: published
 publishedAt: 2024-03-21
 externalUrl: https://t.me/sonechkin_rzekich/32206

@@ -1,9 +1,9 @@
 ---
-product: "[[burn-fruit-punch]]"
 author: decepti_on
 aliases:
   - Burn fruit punch
 summary: Огляд на Берн фруктовий пунш. Ціна +- 40 грн, моя оцінка 7/10
+product: "[[burn-fruit-punch]]"
 status: published
 publishedAt: 2024-10-26
 cover:

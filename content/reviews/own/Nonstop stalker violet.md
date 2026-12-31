@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-stalker-violet]]"
 aliases:
   - Nonstop stalker violet
   - Nonstop stalker moonlight
   - Нонстоп манго фіолетовий
+product: "[[nonstop-stalker-violet]]"
 status: published
 externalUrl: https://t.me/kallection/30454
 publishedAt: 2025-07-27

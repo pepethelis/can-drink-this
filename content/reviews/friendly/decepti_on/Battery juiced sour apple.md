@@ -1,9 +1,9 @@
 ---
-product: "[[battery-juiced-sour-apple]]"
 author: decepti_on
 aliases:
   - Battery juiced sour apple
 summary: Огляд на баттері з яблуком
+product: "[[battery-juiced-sour-apple]]"
 status: published
 publishedAt: 2025-09-24
 cover:

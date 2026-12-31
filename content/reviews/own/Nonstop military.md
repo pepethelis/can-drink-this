@@ -1,8 +1,8 @@
 ---
-product: "[[nonstop-military]]"
 aliases:
   - Nonstop military
   - Нонстоп мілітарі
+product: "[[nonstop-military]]"
 status: published
 externalUrl: https://t.me/kallection/24611
 publishedAt: 2024-12-03

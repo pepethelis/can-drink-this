@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-stalker-violet]]"
 author: decepti_on
 aliases:
   - Nonstop stalker violet
 summary: Огляд на сталкер фіолетовий моя оцінка 7/10 (я не люблю манго)
+product: "[[nonstop-stalker-violet]]"
 status: published
 publishedAt: 2024-08-11
 cover:

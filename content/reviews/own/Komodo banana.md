@@ -1,9 +1,9 @@
 ---
-product: "[[komodo-banana]]"
 aliases:
   - Komodo banana
   - Комодо банан
 summary:
+product: "[[komodo-banana]]"
 status: published
 externalUrl: https://t.me/kallection/37628
 publishedAt: 2026-07-22

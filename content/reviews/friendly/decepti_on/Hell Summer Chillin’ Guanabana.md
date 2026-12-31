@@ -1,9 +1,9 @@
 ---
-product: "[[hell-summer-chillin-guanabana]]"
 author: decepti_on
 aliases:
   - Hell Summer Chillin’ Guanabana
 summary: Огляд на хелл з манго 5/10 (надто солодке для мене)
+product: "[[hell-summer-chillin-guanabana]]"
 status: published
 publishedAt: 2024-08-19
 cover:

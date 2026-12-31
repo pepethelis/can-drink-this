@@ -1,8 +1,8 @@
 ---
-product: "[[nonstop-stalker-green]]"
 aliases:
   - Nonstop stalker green
   - Нонстоп сталкер зелений
+product: "[[nonstop-stalker-green]]"
 status: published
 externalUrl: https://t.me/kallection/31592
 publishedAt: 2025-09-14

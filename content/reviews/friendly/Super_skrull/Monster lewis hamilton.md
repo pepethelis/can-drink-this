@@ -1,9 +1,9 @@
 ---
-product: "[[monster-lewis-hamilton]]"
 author: super_skrull
 aliases:
   - Monster lewis hamilton
 summary:
+product: "[[monster-lewis-hamilton]]"
 status: published
 publishedAt: 2024-09-14
 cover: "[[photo_2024-09-14_18-47-56.jpg]]"

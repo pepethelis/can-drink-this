@@ -1,9 +1,9 @@
 ---
-product: "[[hell-carnival-cotton-candy]]"
 author: decepti_on
 aliases:
   - Hell carnival cotton candy
 summary: Огляд на хелл солодка вата 😄
+product: "[[hell-carnival-cotton-candy]]"
 status: published
 publishedAt: 2026-08-06
 related:

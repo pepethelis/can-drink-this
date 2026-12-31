@@ -1,9 +1,9 @@
 ---
-product: "[[cult-watermelon-dreams]]"
 author: sanb_s
 aliases:
   - Cult watermelon dreams
 summary:
+product: "[[cult-watermelon-dreams]]"
 status: published
 publishedAt: 2025-10-20
 cover:

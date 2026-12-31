@@ -1,8 +1,8 @@
 ---
-product: "[[ns-bubblegum]]"
 author: dggdyh
 aliases:
   - NS bubblegum
+product: "[[ns-bubblegum]]"
 status: published
 externalUrl: https://t.me/kallection/38209
 publishedAt: 2026-08-19

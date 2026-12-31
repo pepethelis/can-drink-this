@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-rio-punch]]"
 author: super_skrull
 aliases:
   - Monster juiced rio punch
 summary:
+product: "[[monster-juiced-rio-punch]]"
 status: published
 publishedAt: 2025-10-03
 cover: "[[photo_2025-10-03_19-14-09.jpg]]"

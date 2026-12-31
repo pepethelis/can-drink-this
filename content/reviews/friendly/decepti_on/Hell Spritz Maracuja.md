@@ -1,9 +1,9 @@
 ---
-product: "[[hell-spritz-maracuja]]"
 author: decepti_on
 aliases:
   - Hell Spritz Maracuja
 summary: Огляд на хелл шприц маракуя 🤕
+product: "[[hell-spritz-maracuja]]"
 status: published
 publishedAt: 2025-08-18
 cover:

@@ -1,11 +1,11 @@
 ---
-product: "[[jett-mango-orange]]"
 aliases:
   - Jett mango-orange
   - Jett orange
   - Джет манго-апельсин
   - Джет помаранчевий
 summary:
+product: "[[jett-mango-orange]]"
 status: published
 externalUrl: https://t.me/kallection/40562
 publishedAt: 2026-12-05

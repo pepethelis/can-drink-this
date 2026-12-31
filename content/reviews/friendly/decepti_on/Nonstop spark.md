@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-spark]]"
 author: decepti_on
 aliases:
   - Nonstop spark
 summary: Огляд на нон стоп спарк 🐱
+product: "[[nonstop-spark]]"
 status: published
 publishedAt: 2025-12-15
 cover:

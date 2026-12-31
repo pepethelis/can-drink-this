@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-20-years-edition]]"
 author: super_skrull
 aliases:
   - Nonstop 20 years edition
 summary:
+product: "[[nonstop-20-years-edition]]"
 status: published
 publishedAt: 2025-10-31
 cover: "[[photo_2025-10-31_09-04-15.jpg]]"

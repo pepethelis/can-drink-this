@@ -1,10 +1,10 @@
 ---
-product: "[[mojo-chinotto]]"
 aliases:
   - Mojo chinotto
   - Моджо чінотто
   - Моджо помаранчеве
 summary:
+product: "[[mojo-chinotto]]"
 status: published
 externalUrl: https://t.me/kallection/36242
 publishedAt: 2026-05-22

@@ -1,7 +1,7 @@
 ---
-product: "[[monster-ultra-paradise]]"
 aliases:
   - Monster ultra paradise
+product: "[[monster-ultra-paradise]]"
 status: published
 externalUrl: https://t.me/kallection/32398
 publishedAt: 2025-10-22

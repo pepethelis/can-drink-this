@@ -1,8 +1,8 @@
 ---
-product: "[[tiger-classic-max]]"
 aliases:
   - Tiger classic max
 summary:
+product: "[[tiger-classic-max]]"
 status: to create
 externalUrl:
 publishedAt:

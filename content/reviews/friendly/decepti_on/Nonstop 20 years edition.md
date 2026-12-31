@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-20-years-edition]]"
 author: decepti_on
 aliases:
   - Nonstop 20 years edition
 summary: Огляд на нонстоп лімітований з вишнею
+product: "[[nonstop-20-years-edition]]"
 status: published
 publishedAt: 2025-11-21
 cover:

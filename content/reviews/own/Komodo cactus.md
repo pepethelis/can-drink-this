@@ -1,9 +1,9 @@
 ---
-product: "[[komodo-cactus]]"
 aliases:
   - Komodo cactus
   - Комодо кактус
 summary:
+product: "[[komodo-cactus]]"
 status: published
 externalUrl: https://t.me/kallection/38434
 publishedAt: 2026-08-29

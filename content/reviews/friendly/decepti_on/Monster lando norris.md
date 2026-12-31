@@ -1,9 +1,9 @@
 ---
-product: "[[monster-lando-norris]]"
 author: decepti_on
 aliases:
   - Monster lando norris
 summary:
+product: "[[monster-lando-norris]]"
 status: published
 publishedAt: 2026-07-15
 cover:

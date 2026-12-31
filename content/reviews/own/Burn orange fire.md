@@ -1,7 +1,7 @@
 ---
-product: "[[burn-orange-fire]]"
 aliases:
   - Burn orange fire
+product: "[[burn-orange-fire]]"
 status: published
 externalUrl: https://t.me/kallection/28331
 publishedAt: 2025-05-10

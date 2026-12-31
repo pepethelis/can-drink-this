@@ -1,9 +1,9 @@
 ---
-product: "[[battery-electric]]"
 author: decepti_on
 aliases:
   - Battery electric
 summary: Огляд на баттері синя малина
+product: "[[battery-electric]]"
 status: published
 publishedAt: 2026-03-25
 cover:

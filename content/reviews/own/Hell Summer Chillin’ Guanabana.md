@@ -1,7 +1,7 @@
 ---
-product: "[[hell-summer-chillin-guanabana]]"
 aliases:
   - Hell Chillin' Guanabana-mango
+product: "[[hell-summer-chillin-guanabana]]"
 status: published
 externalUrl: https://t.me/kallection/30924
 publishedAt: 2025-08-16

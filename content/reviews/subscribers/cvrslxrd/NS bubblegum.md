@@ -1,8 +1,8 @@
 ---
-product: "[[ns-bubblegum]]"
 author: cvrslxrd
 aliases:
   - NS BUBBLEGUM
+product: "[[ns-bubblegum]]"
 status: published
 externalUrl: https://t.me/kallection/38371
 publishedAt: 2026-08-26

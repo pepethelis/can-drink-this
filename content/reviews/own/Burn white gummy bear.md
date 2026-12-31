@@ -1,8 +1,8 @@
 ---
-product: "[[burn-white-gummy-bear]]"
 aliases:
   - Burn white gummy bear
 summary:
+product: "[[burn-white-gummy-bear]]"
 status: published
 externalUrl: https://t.me/kallection/36773
 publishedAt: 2026-06-17

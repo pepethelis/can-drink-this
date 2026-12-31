@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-20-years-edition]]"
 aliases:
   - Nonstop 20 years edition
   - Нонстоп лімітка до двадцятиріччя
   - лімітка нонстопа до двадцятиріччя
+product: "[[nonstop-20-years-edition]]"
 status: published
 externalUrl: https://t.me/kallection/32526
 publishedAt: 2025-10-29

@@ -1,8 +1,8 @@
 ---
-product: "[[cheat-code-ultra]]"
 aliases:
   - Cheat code ultra
   - Чіт-код ультра
+product: "[[cheat-code-ultra]]"
 status: published
 externalUrl: https://t.me/kallection/32518
 publishedAt: 2025-10-29

@@ -1,9 +1,9 @@
 ---
-product: "[[monster-ultra-paradise]]"
 author: decepti_on
 aliases:
   - Monster ultra paradise
 summary: Перший огляд в 2024 році я допиваю це диво природи і йду єбашити в кіберпанк ви от думаєте шо я така зайнята шо не пощу а я просто єбашу в ігри мені кайфа 🥸
+product: "[[monster-ultra-paradise]]"
 status: published
 publishedAt: 2024-01-15
 cover:

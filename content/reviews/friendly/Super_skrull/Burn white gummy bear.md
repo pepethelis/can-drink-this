@@ -1,9 +1,9 @@
 ---
-product: "[[burn-white-gummy-bear]]"
 author: super_skrull
 aliases:
   - Burn white gummy bear
 summary:
+product: "[[burn-white-gummy-bear]]"
 status: published
 publishedAt: 2026-09-07
 cover: "[[photo_2026-09-07_09-56-30.jpg]]"

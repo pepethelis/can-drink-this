@@ -1,7 +1,7 @@
 ---
-product: "[[monster-juiced-pacific-punch]]"
 aliases:
   - Monster juiced pacific punch
+product: "[[monster-juiced-pacific-punch]]"
 status: published
 externalUrl: https://t.me/kallection/24228
 publishedAt: 2024-11-16

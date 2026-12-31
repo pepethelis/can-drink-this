@@ -1,9 +1,9 @@
 ---
-product: "[[monster-juiced-aussie-style-lemonade]]"
 author: decepti_on
 aliases:
   - Monster juiced aussie style lemonade
 summary: Огляд на монстер оссі (пуссі) стайл лимонад
+product: "[[monster-juiced-aussie-style-lemonade]]"
 status: published
 publishedAt: 2025-09-09
 cover:

@@ -1,9 +1,9 @@
 ---
-product: "[[burn-orange-fire]]"
 author: decepti_on
 aliases:
   - Burn orange fire
 summary: Огляд на Берн з апельсином
+product: "[[burn-orange-fire]]"
 status: published
 publishedAt: 2025-06-20
 cover:

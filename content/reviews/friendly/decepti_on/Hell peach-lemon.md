@@ -1,9 +1,9 @@
 ---
-product: "[[hell-peach-lemon]]"
 author: decepti_on
 aliases:
   - Hell peach-lemon
 summary: Огляд на хелл персик лимон (перепрошую на фоні єбашать в кампютєр)
+product: "[[hell-peach-lemon]]"
 status: published
 publishedAt: 2025-08-06
 cover:

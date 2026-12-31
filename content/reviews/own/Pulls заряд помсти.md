@@ -1,9 +1,9 @@
 ---
-product: "[[pulls-заряд-помсти]]"
 aliases:
   - Pulls заряд помсти
   - Окко пульс
 summary:
+product: "[[pulls-заряд-помсти]]"
 status: published
 externalUrl: https://t.me/kallection/37466
 publishedAt: 2026-07-18

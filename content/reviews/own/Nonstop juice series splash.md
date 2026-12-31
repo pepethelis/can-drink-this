@@ -1,9 +1,9 @@
 ---
-product: "[[nonstop-juice-series-splash]]"
 aliases:
   - Nonstop juice series splash
   - Нонстоп сплеш
 summary:
+product: "[[nonstop-juice-series-splash]]"
 status: published
 externalUrl: https://t.me/kallection/35434
 publishedAt: 2026-04-02
