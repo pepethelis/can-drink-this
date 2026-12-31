@@ -7,7 +7,7 @@ status: to enrich
 externalUrl:
 publishedAt:
 createdAt: 2026-12-28
-cover:
+cover: "[[IMG_1040.jpeg]]"
 types:
   - energy
 brand: redbull/edition
