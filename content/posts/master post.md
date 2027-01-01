@@ -41,7 +41,7 @@ pinned: true
 - [[Arizona energy watermelon|Arizona energy watermelon]]
 
 ## ***Super_skrulling***
-- [[Monster ultra rosa|Monster ultra rosa]]
+- [[content/reviews/friendly/Super_skrull/Monster ultra rosa|Monster ultra rosa]]
 - [[Monster java 300 french vanilla]]
 - [[Monster reserve orange dreamsicle|Monster reserve orange dreamsicle]]
 

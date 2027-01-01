@@ -1,6 +1,5 @@
 ### monster
 - Monster ultra golden pineapple
-- Monster ultra rosa
 - Monster ultra red
 - [[Monster ultra blue hawaii]]
 - [[Monster juiced mixxd punch]]
@@ -9,14 +8,8 @@
 - [[Monster rehab raspberry tea]]
 - [[Monster rehab peach tea]]
 
-### borjomi
-- [[Borjomi energia cherry]] - torba, silpo
-- [[Borjomi energia apple-feijoa]] - torba, silpo
-
 ### best shot
 - [[Best shot mango coconut]]
-- [[Best shot kivi cactus]]
-- [[Best shot og]]
 - [[Best shot zero]] - torba
 - [[Best shot acai]] - torba
 - [[Best shot watermelon melon]]
