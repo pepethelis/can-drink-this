@@ -2,9 +2,9 @@
 aliases:
   - Hell ice coffee salted caramel
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/41100
+publishedAt: 2027-01-02
 createdAt: 2026-11-22
 cover: "[[IMG_0097.jpeg]]"
 types:
@@ -36,6 +36,7 @@ availability_new: 3
 favorite:
 listexUrls:
   - https://listex.info/uk/product/holodna-kava-z-molokom-ice-coffee-salted-caramel-ua-5999571050611
+telegram_format: html
 ---
 **Hell ice coffee salted caramel**. Офіційний смак - кава солона карамель
 

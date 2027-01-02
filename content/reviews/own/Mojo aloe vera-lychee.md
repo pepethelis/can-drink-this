@@ -4,9 +4,9 @@ aliases:
   - Mojo pink-green
   - Моджо алое-лічі
 summary:
-status: to publish
-externalUrl:
-publishedAt:
+status: published
+externalUrl: https://t.me/kallection/41104
+publishedAt: 2027-01-02
 createdAt: 2026-11-27
 cover: "[[IMG_9905.jpeg]]"
 types:
@@ -38,6 +38,7 @@ alco: 0
 availability: 3
 availability_new: 3
 favorite:
+telegram_format: html
 ---
 **Mojo aloe vera-lychee**. Офіційний смак - алое та лічі. Один з кількох нових смаків, що з'явилися у моджо після оновлення лінійки 
 
